@@ -2,18 +2,18 @@
 
 ## 시작하기 전에
 
-NHN Cloud는 서비스와 리소스를 외부 시스템이나 사용자 애플리케이션에서 제어하고 연동할 수 있도록 Public API를 제공합니다. Public API를 호출하려면 요청자가 정당한 사용자임을 증명하는 인증 절차가 필요합니다. NHN Cloud는 용도에 따라 User Access Key 토큰, IaaS 토큰, User Access Key, Appkey, 프로젝트 통합 Appkey, S3 API 자격 증명을 인증 방식으로 지원합니다.
+NHN Cloud는 서비스와 리소스를 외부 시스템이나 사용자 애플리케이션에서 제어하고 연동할 수 있도록 Public API를 제공합니다. Public API를 호출하려면 요청자가 정당한 사용자임을 증명하는 인증 절차가 필요하며, NHN Cloud는 API 인증 방법으로 목적에 따라 User Access Key 토큰, IaaS 토큰, User Access Key, Appkey, 프로젝트 통합 Appkey, S3 API 자격 증명을 지원합니다.
 
-서비스마다 지원하는 인증 방식이 다릅니다. 사용할 API가 어떤 방식을 지원하는지 [인증 방식 지원 현황](https://docs.nhncloud.com/ko/nhncloud/ko/public-api/supported-authentication-methods)에서 먼저 확인하세요.
+서비스마다 지원하는 인증 방식이 다르므로, 사용할 API가 어떤 인증 방식을 지원하는지 [인증 방식 지원 현황](https://docs.nhncloud.com/ko/nhncloud/ko/public-api/supported-authentication-methods)에서 먼저 확인해야 합니다.
 
-여기에서는 NHN Cloud의 키 관리 서비스 Secure Key Manager에 기밀 데이터를 등록하고, User Access Key 토큰으로 인증해 Secure Key Manager API v1.3으로 그 데이터를 조회하는 과정을 살펴봅니다. 토큰을 발급받아 인증하는 방법은 User Access Key 토큰을 지원하는 다른 서비스에도 그대로 적용할 수 있습니다.
+여기에서는 NHN Cloud의 키 관리 서비스 Secure Key Manager에 기밀 데이터를 등록한 뒤 Secure Key Manager API v1.3을 사용해 이를 조회하기 위해 User Access Key 토큰을 발급받고 API 인증을 수행하는 시나리오를 진행합니다. 토큰 발급과 API 인증 방법은 User Access Key 토큰을 지원하는 다른 서비스에도 동일하게 적용할 수 있습니다.
 
 ![](images/skm-api-call-with-user-access-key-token-flow.svg)
 
 ## 사전 준비하기
 
 - Secure Key Manager 서비스가 활성화되어 있어야 합니다. 서비스 활성화 방법은 [프로젝트 서비스 활성화 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#guide-to-enabling-project-services)를 참고하세요.
-- API를 호출하려면 `curl`이 설치된 터미널 환경이 필요합니다.
+- API 호출을 위해 `curl`이 설치된 터미널 환경이 필요합니다.
 
 {% stepper %}
 
