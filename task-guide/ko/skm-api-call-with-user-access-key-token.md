@@ -24,7 +24,7 @@ NHN Cloud는 서비스와 리소스를 외부 시스템이나 사용자 애플�
 
 1. NHN Cloud 콘솔에서 **Security > Secure Key Manager**를 클릭하세요.
 
-2. **키 저장소** 탭의 검색창 오른쪽에 있는 **+** 버튼을 클릭하세요.
+2. **키 저장소** 탭에서 **+** 버튼을 클릭하세요.
 
 3. **키 저장소 추가** 창에서 다음과 같이 입력합니다.
     - **이름**: 키 저장소를 식별할 이름을 입력합니다. 이 가이드에서는 `my-keystore`를 입력합니다.
@@ -81,7 +81,7 @@ Secure Key Manager API를 호출하려면 서비스 Appkey가 필요합니다. A
 
 1. NHN Cloud 콘솔에서 **Security > Secure Key Manager**를 클릭하세요.
 
-2. 콘솔 왼쪽의 서비스 이름 아래에 있는 **URL & Appkey**를 클릭하세요.
+2. 콘솔 왼쪽 메뉴에서 **URL & Appkey**를 클릭하세요.
 
 3. **URL & Appkey - Secure Key Manager** 창에서 **Appkey** 오른쪽의 **복사**를 클릭하세요. 이후 API 호출 시 이 값을 `{appkey}`로 사용합니다.
 
@@ -92,11 +92,11 @@ Secure Key Manager API를 호출하려면 서비스 Appkey가 필요합니다. A
 
 User Access Key는 토큰 발급에 필요한 인증 키입니다. Secret Access Key와 함께 사용합니다.
 
-1. NHN Cloud 콘솔 왼쪽 상단의 메뉴(☰) 아이콘을 클릭한 뒤 **역할 및 관리 > API 보안 설정**을 클릭하세요.
+1. NHN Cloud 콘솔 왼쪽 상단의 메뉴(☰)를 클릭한 뒤 **역할 및 관리 > API 보안 설정**을 클릭하세요.
 
 2. **+ User Access Key 생성**을 클릭하세요.
 
-3. **User Access Key 생성** 창에서 **토큰 형식**과 **토큰 유효 시간**을 설정합니다. 이 가이드에서는 기본값을 그대로 사용합니다. **토큰 형식**은 **기본**이고, **토큰 유효 시간**의 **Opaque**는 24시간입니다. **생성**을 클릭하세요.
+3. **User Access Key 생성** 창에서 토큰 형식과 토큰 유효 시간을 설정합니다. 이 가이드에서는 기본값인 **Opaque** 타입과 **24시간**을 그대로 사용합니다. **생성**을 클릭하세요.
 
 4. **Secret Access Key**를 반드시 복사해 두세요. 창을 닫은 뒤에는 다시 확인할 수 없습니다.
 
@@ -132,7 +132,7 @@ curl -X POST "https://oauth.api.nhncloudservice.com/oauth2/token/create" \
 `access_token` 값을 복사해 두세요. 다음 단계에서 API 호출 시 인증 헤더에 사용합니다.
 
 > [!NOTE]
-> Opaque 토큰의 유효 시간은 기본값이 86,400초(24시간)이며, **API 보안 설정** 페이지의 **토큰 유효 시간** 열에서 **수정**을 클릭해 60초에서 86,400초 사이로 변경할 수 있습니다. Fernet 토큰의 유효 시간은 12시간으로 고정입니다.
+> 토큰의 유효 시간은 기본 86,400초(24시간)이며, **API 보안 설정** 페이지에서 60초~86,400초 범위 내에서 변경할 수 있습니다.
 
 {% endstep %}
 
@@ -161,7 +161,7 @@ curl -X GET "https://api-keymanager.nhncloudservice.com/keymanager/v1.3/appkey/{
 }
 ```
 
-`body.secret` 값이 앞서 등록한 기밀 데이터와 같으면 정상적으로 조회된 것입니다.
+`body.secret`에 앞서 등록한 기밀 데이터가 포함되어 있으면 정상적으로 조회된 것입니다.
 
 > [!NOTE]
 > Secure Key Manager API의 전체 파라미터 명세는 [Secure Key Manager API v1.3 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/)를 참고하세요. User Access Key 토큰 인증은 API v1.3에서만 지원합니다.
@@ -172,23 +172,23 @@ curl -X GET "https://api-keymanager.nhncloudservice.com/keymanager/v1.3/appkey/{
 ## 응용하기
 
 - **다른 인증 방법 사용**: MAC 주소나 클라이언트 인증서를 인증 방법으로 선택해 환경에 맞게 접근을 제어할 수 있습니다. [인증 정보 등록](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#register-authentication-information)
-- **인증 방법 조합**: 인증 방법을 여러 개 선택하고 **모두 통과(AND)**로 결합하면 이중 인증으로 보안을 강화할 수 있습니다. [키 저장소 생성](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#create-a-key-store)
+- **인증 방법 조합**: 인증 방법을 여러 개 선택하고 AND로 결합하면 이중 인증으로 보안을 강화할 수 있습니다. [키 저장소 생성](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#create-a-key-store)
 
 ## 리소스 정리하기
 
-실습으로 따라 한 경우 더 이상 사용하지 않는 리소스를 삭제해 불필요한 과금을 방지하세요.
+실습 목적으로 따라한 경우, 더 이상 사용하지 않는 리소스를 삭제해 불필요한 과금을 방지합니다.
 
 1. NHN Cloud 콘솔에서 **Security > Secure Key Manager**를 클릭하세요.
 
-2. 키 저장소 목록에서 `my-keystore`를 클릭한 뒤 **키 관리** 탭에서 `my-secret`의 **상세 정보** 열에 있는 아이콘을 클릭하세요.
+2. 키 저장소 목록에서 `my-keystore`를 클릭한 뒤 **키 관리** 탭에서 `my-secret`의 상세 정보 아이콘을 클릭하세요.
 
 3. 상세 정보 창에서 **삭제 요청**을 클릭하세요. 상태가 **삭제 예정**으로 변경됩니다.
 
 4. **즉시 삭제**를 클릭하세요. 삭제 요청만 하고 즉시 삭제하지 않으면 7일 후 자동으로 삭제됩니다.
 
-5. **키 저장소** 탭으로 돌아가 `my-keystore` 키 저장소의 더보기(⋮) 아이콘을 클릭한 뒤 **삭제** > **확인**을 클릭하세요.
+5. **키 저장소** 탭으로 돌아가 `my-keystore` 키 저장소의 **⋮**(더보기) 아이콘을 클릭한 뒤 **삭제** > **확인**을 클릭하세요.
 
-6. User Access Key를 삭제하려면 **역할 및 관리 > API 보안 설정**에서 해당 키의 **사용 중지**를 클릭하세요. 확인 창에서 **사용 중지**를 다시 클릭하면 상태가 변경됩니다. 이후 **삭제**를 클릭한 뒤 확인 창에서 **확인**을 클릭하세요.
+6. User Access Key를 삭제하려면 콘솔 왼쪽 상단의 메뉴(☰)를 클릭한 뒤 **역할 및 관리 > API 보안 설정**에서 해당 키의 **사용 중지**를 클릭하세요. 확인 창에서 **사용 중지**를 다시 클릭하면 상태가 변경됩니다. 이후 **삭제**를 클릭한 뒤 확인 창에서 **확인**을 클릭하세요.
 
 > [!WARNING]
 > 키 저장소를 삭제하면 저장소에 포함된 모든 키와 접근 제어 설정이 영구적으로 삭제됩니다.
