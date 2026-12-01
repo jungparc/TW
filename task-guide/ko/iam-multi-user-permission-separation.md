@@ -38,9 +38,9 @@ IAM(Identity and Access Management)은 NHN Cloud 조직과 프로젝트에서 �
 {% step %}
 ### 역할 그룹 만들기
 
-1. NHN Cloud 콘솔의 왼쪽 메뉴에서 **프로젝트 관리 > 멤버 및 역할 관리**를 클릭한 뒤 **역할 그룹** 탭을 선택합니다.
+1. NHN Cloud 콘솔의 왼쪽 메뉴에서 **프로젝트 관리 > 멤버 및 역할 관리**를 클릭한 뒤 **역할 그룹** 탭을 클릭합니다.
 
-2. **역할 그룹 추가**를 클릭하고, 앞서 정의한 역할(운영자, 개발자, 조회 전용) 단위로 역할 그룹을 하나씩 만듭니다.
+2. **+ 역할 그룹 추가**를 클릭하고, 앞서 정의한 역할(운영자, 개발자, 조회 전용) 단위로 역할 그룹을 하나씩 만듭니다.
 
     - **역할 그룹 이름**: `운영자`, `개발자`, `조회전용`처럼 구분되는 이름을 입력합니다.
     - **설명**: 해당 역할 그룹의 업무 범위를 간단히 적습니다.
@@ -61,9 +61,9 @@ IAM(Identity and Access Management)은 NHN Cloud 조직과 프로젝트에서 �
 {% step %}
 ### 역할 그룹에 멤버 연결하기
 
-1. 역할 그룹 목록에서 방금 만든 역할 그룹을 클릭해 상세 화면으로 들어갑니다.
+1. 역할 그룹 목록에서 방금 만든 역할 그룹을 클릭합니다.
 
-    상세 화면에는 **NHN Cloud 계정**, **IAM 계정**, **역할** 탭이 있습니다. 멤버 쪽이 아니라 역할 그룹 쪽에서 계정을 연결하는 구조라는 점에 유의하세요.
+    하단 상세 정보에 **NHN Cloud 계정**, **IAM 계정**, **역할** 탭이 표시됩니다. 멤버 쪽이 아니라 역할 그룹 쪽에서 계정을 연결하는 구조라는 점에 유의하세요.
 
 2. **NHN Cloud 계정** 또는 **IAM 계정** 탭에서, 이 역할 그룹에 연결할 대상 멤버를 추가합니다. 조직 외부 인원은 NHN Cloud 계정 탭에서, 조직 전용 인원은 IAM 계정 탭에서 추가합니다.
 
@@ -88,9 +88,9 @@ IAM(Identity and Access Management)은 NHN Cloud 조직과 프로젝트에서 �
 
 ## 응용하기
 
-- **여러 프로젝트에서 재사용**: 조직 관리에서 만든 공통 역할 그룹을 모든 프로젝트에 지정할 수 있습니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/)
-- **조건으로 접근 제한**: 역할·권한에 요일, 시간, IP 주소 같은 조건을 걸어 접근을 제한합니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/)
-- **API로 자동화**: 역할 그룹 생성과 멤버 연결을 Public API로 자동화할 수 있습니다. [프레임워크 API 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/public-api/framework-api/)
+- **여러 프로젝트에서 재사용**: 조직 관리에서 만든 공통 역할 그룹을 모든 프로젝트에 지정할 수 있습니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-setting-project-role-group)
+- **조건으로 접근 제한**: 역할·권한에 요일, 시간, IP 주소 같은 조건을 걸어 접근을 제한합니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-member-management-condition)
+- **API로 자동화**: 역할 그룹 생성과 멤버 연결을 Public API로 자동화할 수 있습니다. [프레임워크 API 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/public-api/framework-api/#create-a-project-role-group)
 
 ## 리소스 정리하기
 
