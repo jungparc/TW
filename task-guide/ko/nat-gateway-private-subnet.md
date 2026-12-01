@@ -50,7 +50,7 @@ NAT Gateway를 만들었다고 해서 프라이빗 서브넷의 트래픽이 자
 
 1. NHN Cloud 콘솔에서 **Network > Routing**을 클릭하세요.
 2. 라우팅 테이블 목록에서 프라이빗 서브넷이 연결된 라우팅 테이블을 선택합니다.
-3. 상세 화면의 **라우트** 탭으로 이동합니다.
+3. 하단 상세 정보의 **라우트** 탭을 클릭하세요.
 4. **+ 라우트 생성** 버튼을 클릭하고 다음 항목을 입력합니다.
 
     - **대상 CIDR**: 프라이빗 서브넷에서 나가는 모든 인터넷 트래픽을 NAT Gateway로 보내기 위해 `0.0.0.0/0`을 입력합니다.
@@ -95,15 +95,15 @@ NAT Gateway를 만들었다고 해서 프라이빗 서브넷의 트래픽이 자
 
 ## 응용하기
 
-- **목적지별 경로 분리**: 대상 CIDR을 좁혀 특정 대역의 트래픽만 NAT Gateway로 보냅니다. [VPC 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/VPC/ko/console-guide/)
+- **목적지별 경로 분리**: 대상 CIDR을 좁혀 특정 대역의 트래픽만 NAT Gateway로 보냅니다. [NAT Gateway 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#configure-a-route)
 - **NAT Instance로 전환**: 스푸핑 방지를 해제한 NAT Instance로 아웃바운드를 세밀하게 제어합니다. [Network Interface 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/Network%20Interface/ko/console-guide/)
-- **여러 NAT Gateway로 확장**: 쿼터(3개)와 라우팅 테이블당 라우트 한도(10개)를 고려해 설계합니다. [NAT Gateway 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/)
+- **여러 NAT Gateway로 확장**: 쿼터(3개)와 라우팅 테이블당 라우트 한도(10개)를 고려해 설계합니다. [NAT Gateway 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#create-an-nat-gateway)
 
 ## 리소스 정리하기
 
 실습 목적으로 따라 한 경우, 만든 순서의 역순으로 리소스를 삭제해 불필요한 과금을 방지합니다.
 
-1. **Network > Routing**에서 라우팅 테이블 상세 화면의 **라우트** 탭으로 이동해 앞서 추가한 경로를 삭제합니다.
+1. **Network > Routing**에서 라우팅 테이블을 선택한 뒤, 하단 상세 정보의 **라우트** 탭에서 앞서 추가한 경로를 삭제합니다.
 2. **Network > NAT Gateway**에서 생성한 NAT Gateway를 선택하고 **삭제** 버튼을 클릭하세요.
 3. 더 이상 필요하지 않다면 **Network > Floating IP**에서 할당한 플로팅 IP도 삭제합니다. 삭제 보호를 설정했다면 먼저 삭제 보호를 해제해야 삭제할 수 있습니다.
 
