@@ -176,9 +176,9 @@ API 호출이 정상적으로 동작하는지 다음 순서로 확인합니다.
 
 ## 응용하기
 
-- **비대칭 키로 서명·검증**: 키 추가 시 비대칭 키(RSA2048)를 선택하면 데이터 서명·검증 API를 사용할 수 있습니다. [API v1.3 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/)
-- **기밀 데이터 저장**: 민감 정보를 Secure Key Manager에 저장하고 API로 조회하면 코드에 평문을 넣지 않아도 됩니다. [사용자 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/overview/)
-- **인증 방법 강화**: 클라이언트 인증서를 추가하고 AND로 결합하면 이중 인증 환경을 구성할 수 있습니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/console-guide/)
+- **비대칭 키로 서명·검증**: 데이터 무결성을 보장해야 하는 경우, 비대칭 키(RSA2048)를 등록하고 서명·검증 API를 사용합니다(245Byte 이하). 대칭 키 등록과 같은 절차이며, 키 추가 시 유형을 **비대칭 키**로 선택합니다. 자세한 내용은 [비대칭 키](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/#asymmetric-key)를 참고하세요.
+- **기밀 데이터 저장**: 애플리케이션이 사용하는 민감 정보를 Secure Key Manager에 저장하고 API로 조회하면, 코드나 설정 파일에 평문으로 넣지 않아도 됩니다. 키 추가 시 유형을 **기밀 데이터**로 선택하고 저장할 텍스트를 입력합니다. 자세한 내용은 [기밀 데이터 관리](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/overview/#confidential-data-management)를 참고하세요.
+- **인증 방법 강화**: IPv4 주소 외에 **클라이언트 인증서**를 추가하고 인증 방식 결합을 **모두 통과(AND)**로 설정하면, IP 위조만으로는 접근할 수 없는 이중 인증 환경을 구성할 수 있습니다. 자세한 내용은 [인증 정보 등록](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#register-authentication-information)을 참고하세요.
 
 ## 리소스 정리하기
 
