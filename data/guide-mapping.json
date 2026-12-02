@@ -1,6 +1,6 @@
 {
   "_comment": "GHE cloud-docs 리포지터리 ↔ task-guide/ko/ 가이드 파일 매핑",
-  "_updated": "2026-11-25",
+  "_updated": "2026-12-02",
   "mappings": [
     {
       "guide": "task-guide/ko/cloud-functions-serverless-deploy.md",
@@ -244,6 +244,15 @@
       "assignee": "박정현",
       "publishedAt": "2026-11-20",
       "_autoAdded": "2026-11-19"
+    },
+    {
+      "guide": "task-guide/ko/rds-ha-unexpected-failover.md",
+      "title": "RDS for MySQL에서 예기치 않은 장애 조치가 발생합니다",
+      "service": "RDS for MySQL",
+      "repos": [],
+      "assignee": "박선영",
+      "publishedAt": "2026-12-02",
+      "_autoAdded": "2026-12-02"
     }
   ]
 }
