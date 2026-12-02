@@ -8,7 +8,7 @@
 
 ## 진단 흐름도
 
-[예기치 않은 장애 조치 발생 시 진단 흐름도](rds-ha-unexpected-failover-diagnosis-flow)
+![예기치 않은 장애 조치 발생 시 진단 흐름도](images/rds-ha-unexpected-failover-diagnosis-flow.svg)
 
 ## 원인 확인 전 알아두기
 
