@@ -1,0 +1,249 @@
+{
+  "_comment": "GHE cloud-docs 리포지터리 ↔ task-guide/ko/ 가이드 파일 매핑",
+  "_updated": "2026-11-25",
+  "mappings": [
+    {
+      "guide": "task-guide/ko/cloud-functions-serverless-deploy.md",
+      "title": "Cloud Functions로 HTTP 함수 배포하기",
+      "service": "Cloud Functions",
+      "repos": [
+        "Cloud-Functions"
+      ],
+      "assignee": "하수진",
+      "publishedAt": "2026-09-16"
+    },
+    {
+      "guide": "task-guide/ko/cloud-monitoring-alarm-policy.md",
+      "title": "Cloud Monitoring에서 임계치 기반 알림 설정하기",
+      "service": "Cloud Monitoring",
+      "repos": [
+        "Monitoring-Cloud-Monitoring"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-09-17"
+    },
+    {
+      "guide": "task-guide/ko/gamebase-push-message.md",
+      "title": "Gamebase 연동 후 푸시 메시지 발송까지 완료하기",
+      "service": "Gamebase",
+      "repos": [
+        "Gamebase"
+      ],
+      "assignee": "이종민",
+      "publishedAt": "2026-09-28"
+    },
+    {
+      "guide": "task-guide/ko/gamebase-unconsumed-payment.md",
+      "title": "Gamebase 미소비 결제 건 조회하고 재처리하기",
+      "service": "Gamebase",
+      "repos": [
+        "Gamebase"
+      ],
+      "assignee": "이종민",
+      "publishedAt": "2026-09-17"
+    },
+    {
+      "guide": "task-guide/ko/instance-creation-failed.md",
+      "title": "인스턴스 생성이 실패합니다",
+      "service": "Instance",
+      "repos": [
+        "Compute-Instance",
+        "Compute"
+      ],
+      "assignee": "하수진",
+      "publishedAt": "2026-07-29"
+    },
+    {
+      "guide": "task-guide/ko/instance-ssh-connection-failed.md",
+      "title": "인스턴스에 SSH로 접속되지 않습니다",
+      "service": "Instance",
+      "repos": [
+        "Compute-Instance",
+        "Compute",
+        "Security-Groups",
+        "Network-VPC"
+      ],
+      "assignee": "하수진",
+      "publishedAt": "2026-09-11"
+    },
+    {
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "title": "URL 경로 기반으로 트래픽을 분산하는 L7 로드 밸런서 구성하기",
+      "service": "Load Balancer",
+      "repos": [
+        "Network-Load-Balancer",
+        "Floating-IP"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-09-08"
+    },
+    {
+      "guide": "task-guide/ko/load-balancer-member-inactive.md",
+      "title": "Load Balancer 멤버가 INACTIVE로 표시됩니다",
+      "service": "Load Balancer",
+      "repos": [
+        "Network-Load-Balancer"
+      ],
+      "assignee": "이종민",
+      "publishedAt": "2026-10-13"
+    },
+    {
+      "guide": "task-guide/ko/nat-gateway-private-subnet.md",
+      "title": "NAT Gateway로 프라이빗 서브넷 인터넷 연결 구성하기",
+      "service": "NAT Gateway",
+      "repos": [
+        "NAT-Gateway",
+        "Network-VPC",
+        "Internet-Gateway"
+      ],
+      "assignee": "이종민",
+      "publishedAt": "2026-09-21"
+    },
+    {
+      "guide": "task-guide/ko/network-firewall-policy-configuration.md",
+      "title": "Network Firewall 정책 구성하기",
+      "service": "Network Firewall",
+      "repos": [
+        "Network-Firewall"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-08-06"
+    },
+    {
+      "guide": "task-guide/ko/obs-access-control-cors.md",
+      "title": "Object Storage 컨테이너에 CORS 설정하기",
+      "service": "Object Storage",
+      "repos": [
+        "Storage-Object-Storage"
+      ],
+      "assignee": "하수진",
+      "publishedAt": "2026-09-16"
+    },
+    {
+      "guide": "task-guide/ko/obs-static-website-hosting.md",
+      "title": "Object Storage에 정적 웹사이트 호스팅하기",
+      "service": "Object Storage",
+      "repos": [
+        "Storage-Object-Storage"
+      ],
+      "assignee": "하수진",
+      "publishedAt": "2026-09-08"
+    },
+    {
+      "guide": "task-guide/ko/security-groups-rule-design.md",
+      "title": "3티어 아키텍처에 맞는 Security Groups 규칙 설계하기",
+      "service": "Security Groups",
+      "repos": [
+        "Security-Groups",
+        "Compute-Instance"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-10-13"
+    },
+    {
+      "guide": "task-guide/ko/skm-api-call-with-user-access-key-token.md",
+      "title": "User Access Key 토큰으로 Secure Key Manager API 호출하기",
+      "service": "Secure Key Manager",
+      "repos": [
+        "kms"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-08-31"
+    },
+    {
+      "guide": "task-guide/ko/skm-key-management.md",
+      "title": "Secure Key Manager로 암호화 키 관리하기",
+      "service": "Secure Key Manager",
+      "repos": [
+        "kms"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-07-30"
+    },
+    {
+      "guide": "task-guide/ko/nhn-bastion-ssh-access-control.md",
+      "title": "NHN Bastion으로 SSH 접근 통제 구성하기",
+      "service": "NHN Bastion",
+      "repos": [
+        "NHNBastion",
+        "Compute-Instance"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-09-21"
+    },
+    {
+      "guide": "task-guide/ko/server-image-create.md",
+      "title": "Image로 인스턴스 복제하기",
+      "service": "Image",
+      "repos": [
+        "Compute-Image",
+        "Compute-Instance"
+      ],
+      "assignee": "하수진",
+      "publishedAt": "2026-10-14"
+    },
+    {
+      "guide": "task-guide/ko/gamebase-idp-google-connect.md",
+      "title": "Gamebase에 Google IdP를 연동해 소셜 로그인 구현하기",
+      "service": "Gamebase",
+      "repos": [
+        "Gamebase"
+      ],
+      "assignee": "이종민",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "guide": "task-guide/ko/iam-multi-user-permission-separation.md",
+      "title": "IAM으로 멀티 사용자 권한 분리 구성하기",
+      "service": "IAM",
+      "repos": [],
+      "assignee": "이종민",
+      "publishedAt": "2026-08-26"
+    },
+    {
+      "guide": "task-guide/ko/instance-internal-communication-failure.md",
+      "title": "인스턴스 간 내부 통신에 실패합니다",
+      "service": "Instance",
+      "repos": [
+        "Compute-Instance",
+        "Network-VPC",
+        "Security-Groups"
+      ],
+      "assignee": "박선영",
+      "publishedAt": "2026-10-13"
+    },
+    {
+      "guide": "task-guide/ko/image-upload-via-api.md",
+      "title": "Image API로 외부 이미지 파일 등록하기",
+      "service": "Image",
+      "repos": [
+        "Compute-Image",
+        "Compute-Instance"
+      ],
+      "assignee": "하수진",
+      "_autoAdded": "2026-11-19"
+    },
+    {
+      "guide": "task-guide/ko/cdn-certificate-renewal-failed.md",
+      "title": "CDN 인증서 발급·갱신에 실패합니다",
+      "service": "CDN",
+      "repos": [
+        "CDN"
+      ],
+      "assignee": "이종민",
+      "publishedAt": "2026-11-20",
+      "_autoAdded": "2026-11-19"
+    },
+    {
+      "guide": "task-guide/ko/gpu-instance-setup.md",
+      "title": "GPU 인스턴스를 만들고 AI/ML 실행 환경 준비하기",
+      "service": "GPU",
+      "repos": [
+        "Compute-GPU"
+      ],
+      "assignee": "박정현",
+      "publishedAt": "2026-11-20",
+      "_autoAdded": "2026-11-19"
+    }
+  ]
+}

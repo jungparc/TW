@@ -34,6 +34,9 @@ Network Firewall은 기본 정책이 **모든 트래픽 차단**(default-deny)�
 
 다음 예시는 웹 서브넷(192.168.20.0/24)에서 DB 서브넷(192.168.10.0/24)으로의 MySQL(TCP/3306) 접근을 허용하는 정책을 추가합니다.
 
+{% stepper %}
+
+{% step %}
 ### IP 객체 등록
 
 정책에서 사용할 출발지, 목적지를 IP 객체로 먼저 등록합니다. 객체를 만들어 두면 여러 정책에서 재사용할 수 있고, IP 대역이 변경되더라도 객체만 수정하면 됩니다.
@@ -53,7 +56,9 @@ Network Firewall은 기본 정책이 **모든 트래픽 차단**(default-deny)�
     - **이름**: `db-subnet`
     - **타입**: 서브넷
     - **IP 주소**: `192.168.10.0/24`
+{% endstep %}
 
+{% step %}
 ### 포트 객체 등록
 
 1. NHN Cloud 콘솔에서 **Security > Network Firewall**을 클릭하세요.
@@ -65,7 +70,9 @@ Network Firewall은 기본 정책이 **모든 트래픽 차단**(default-deny)�
     - **이름**: `mysql-port` — 식별 가능한 이름을 입력합니다.
     - **프로토콜**: TCP — TCP, UDP, ICMP 중 선택합니다.
     - **포트 번호**: `3306` — MySQL의 기본 포트입니다.
+{% endstep %}
 
+{% step %}
 ### 정책 추가
 
 1. NHN Cloud 콘솔에서 **Security > Network Firewall**을 클릭하세요.
@@ -99,6 +106,9 @@ Network Firewall은 기본 정책이 **모든 트래픽 차단**(default-deny)�
 
 > [!NOTE]
 > `default-deny`는 항상 맨 아래에 위치하며, 그 아래로는 정책을 이동할 수 없습니다. 정책 간 순서를 조정하려면 **이동**을 클릭해 우선순위를 변경할 수 있습니다.
+{% endstep %}
+
+{% endstepper %}
 
 ## 로그 확인 및 Log & Crash Search 연동하기
 
@@ -177,9 +187,9 @@ Network Firewall 콘솔의 **로그** 탭은 단기 조회에 적합합니다. �
 
 ## 응용하기
 
-- **정책 일괄 등록**: 등록할 정책이 많다면 **정책 일괄 등록** 기능을 사용합니다. **템플릿 내려받기**로 양식을 받아 작성한 뒤 업로드하면 여러 정책을 한 번에 추가할 수 있습니다. 자세한 내용은 [정책 일괄 등록](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/policy/#batch-register-policies)을 참고하세요.
-- **인스턴스 객체 활용**: **객체** 탭의 **인스턴스 객체 추가**를 클릭하면, 프로젝트 내 인스턴스의 IP를 자동으로 가져와 객체로 등록할 수 있습니다. IP를 직접 입력하지 않아도 되므로 편리합니다. 자세한 내용은 [인스턴스 객체 추가](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/object/#add-instance-object)를 참고하세요.
-- **인터페이스 분리**: 이 가이드에서는 출발지·목적지 인터페이스를 모두 `TRAFFIC`으로 지정했지만, **인터페이스** 탭에서 Web/WAS/DB 등 용도별 인터페이스를 추가 등록하면 인터페이스 단위로 더 세분화된 정책을 구성할 수 있습니다. 자세한 내용은 [인터페이스](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/interface/)를 참고하세요.
+- **정책 일괄 등록**: 템플릿을 다운로드해 작성한 뒤 업로드하면 여러 정책을 한 번에 추가할 수 있습니다. [정책 일괄 등록](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/policy/#batch-register-policies)
+- **인스턴스 객체 활용**: 프로젝트 내 인스턴스의 IP를 자동으로 가져와 객체로 등록할 수 있습니다. [인스턴스 객체 추가](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/object/#add-instance-object)
+- **인터페이스 분리**: 용도별 인터페이스를 추가 등록하면 더 세분화된 정책을 구성할 수 있습니다. [인터페이스](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/interface/)
 
 ## 리소스 정리하기
 

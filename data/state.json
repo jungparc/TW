@@ -1,8 +1,8 @@
 {
   "repos": {
     "kms": {
-      "lastSha": "2a23e0f85794bd3a2627631d77a8d348cf87303c",
-      "lastChecked": "2026-09-04T08:28:02.279Z",
+      "lastSha": "dba675d183aef1e7f3be903b1af852c2f0d6a069",
+      "lastChecked": "2026-11-24T23:51:30.059Z",
       "firstSeen": "2026-09-04T08:28:02.279Z"
     },
     "System-Monitoring": {
@@ -16,18 +16,18 @@
       "firstSeen": "2026-09-04T08:28:03.032Z"
     },
     "Compute-Instance": {
-      "lastSha": "37c980f11f578def1f94472da1116a5af43cc6a5",
-      "lastChecked": "2026-10-28T05:22:23.774Z",
+      "lastSha": "0f06488d91b936c831411ae634d8da967b82cb59",
+      "lastChecked": "2026-11-24T23:51:22.359Z",
       "firstSeen": "2026-09-04T08:28:03.473Z"
     },
     "Compute-Image": {
-      "lastSha": "d0b2589650d27f57680aadde27d583914c82628e",
-      "lastChecked": "2026-09-09T03:15:13.520Z",
+      "lastSha": "d9e9a93360c9ec62430d1e59959d52988d4c9187",
+      "lastChecked": "2026-11-24T23:51:21.300Z",
       "firstSeen": "2026-09-04T08:28:03.882Z"
     },
     "Compute-Auto-Scale": {
-      "lastSha": "8c83359055d0c8f62f70cbe3a8bd61a6cf2bb186",
-      "lastChecked": "2026-09-16T03:29:32.569Z",
+      "lastSha": "c086ab32f261daad98d26f2267721613d178def5",
+      "lastChecked": "2026-11-24T23:51:20.696Z",
       "firstSeen": "2026-09-04T08:28:04.249Z"
     },
     "Compute-Monitoring": {
@@ -36,13 +36,13 @@
       "firstSeen": "2026-09-04T08:28:04.657Z"
     },
     "Network-VPC": {
-      "lastSha": "98e5e4bc022744add7e64e592e80ffc1ae2d83ba",
-      "lastChecked": "2026-09-04T08:28:05.112Z",
+      "lastSha": "0f3a8b236ff7a0c780e8ac320644fd5cc53a19c8",
+      "lastChecked": "2026-11-24T23:51:34.291Z",
       "firstSeen": "2026-09-04T08:28:05.112Z"
     },
     "Network-Load-Balancer": {
-      "lastSha": "67f3cddf3d20fb384245d3f725c24974d8da3fd3",
-      "lastChecked": "2026-09-04T08:28:05.450Z",
+      "lastSha": "1d06e9023486ba1c495fab2ef4ea974b50e7ae97",
+      "lastChecked": "2026-11-24T23:51:33.962Z",
       "firstSeen": "2026-09-04T08:28:05.450Z"
     },
     "Network-Floating-IP": {
@@ -51,8 +51,8 @@
       "firstSeen": "2026-09-04T08:28:05.820Z"
     },
     "Storage-Block-Storage": {
-      "lastSha": "f422406a1d454cb12f26d412a8d5067c83d9c9f2",
-      "lastChecked": "2026-10-28T05:22:27.438Z",
+      "lastSha": "3f4e022373c56d420caa6807888439b3cb5e03be",
+      "lastChecked": "2026-11-24T23:51:41.924Z",
       "firstSeen": "2026-09-04T08:28:06.386Z"
     },
     "Storage-NAS": {
@@ -61,8 +61,8 @@
       "firstSeen": "2026-09-04T08:28:06.725Z"
     },
     "Storage-Object-Storage": {
-      "lastSha": "1835f899429ba9b7745fcac66b99ecf4d02e98f3",
-      "lastChecked": "2026-10-28T05:22:28.768Z",
+      "lastSha": "2b2a27657ff9711786b94dc2baf362d748349cea",
+      "lastChecked": "2026-11-24T23:51:43.043Z",
       "firstSeen": "2026-09-04T08:28:07.140Z"
     },
     "Storage-Backup": {
@@ -71,8 +71,8 @@
       "firstSeen": "2026-09-04T08:28:07.568Z"
     },
     "Gamebase": {
-      "lastSha": "25c73efef3064f6c9aa4e6f9e6711036ac3ef328",
-      "lastChecked": "2026-10-28T05:22:30.307Z",
+      "lastSha": "652e0e8d3337d59ea008836542faa13028265e59",
+      "lastChecked": "2026-11-24T23:51:28.575Z",
       "firstSeen": "2026-09-04T08:28:07.945Z"
     },
     "Real-Time-Multiplayer": {
@@ -101,18 +101,18 @@
       "firstSeen": "2026-09-04T08:28:09.978Z"
     },
     "SMS": {
-      "lastSha": "37a108b0ec08ed2ae59e10395685f0f06ebb339a",
-      "lastChecked": "2026-10-07T02:52:28.318Z",
+      "lastSha": "a9635a1177ba503d249ee8ebbb99fb7c5d6b8d34",
+      "lastChecked": "2026-11-19T02:54:45.193Z",
       "firstSeen": "2026-09-04T08:28:10.264Z"
     },
     "E-mail": {
-      "lastSha": "d27a95130492bf790de13c70b7755f0c6777baee",
-      "lastChecked": "2026-10-28T05:22:33.665Z",
+      "lastSha": "25c4a547acb4c5a27d30dcde86e902c8a1bdcd62",
+      "lastChecked": "2026-11-24T23:51:26.637Z",
       "firstSeen": "2026-09-04T08:28:10.652Z"
     },
     "RDS": {
-      "lastSha": "6d21718d279688e08190e89acc792ceee749dbb1",
-      "lastChecked": "2026-09-16T03:29:41.919Z",
+      "lastSha": "73f21c0c6abebef61db48863d3779be3d14cff33",
+      "lastChecked": "2026-11-23T22:42:13.983Z",
       "firstSeen": "2026-09-04T08:28:11.002Z"
     },
     "CDN": {
@@ -121,13 +121,13 @@
       "firstSeen": "2026-09-04T08:28:11.448Z"
     },
     "Image": {
-      "lastSha": "b386cbb5051cee21345d71a3279e75fc7bccff98",
-      "lastChecked": "2026-09-04T08:28:11.852Z",
+      "lastSha": "74082921652631e8977a2b0f1deb3fe209e4b74e",
+      "lastChecked": "2026-11-23T23:25:36.650Z",
       "firstSeen": "2026-09-04T08:28:11.852Z"
     },
     "AppGuard": {
-      "lastSha": "c4d54e392c3d0a3f901bce61d74170c3b41efbc3",
-      "lastChecked": "2026-10-28T05:22:35.680Z",
+      "lastSha": "be204e22c67293112f0b98cb3a6ed3587d86d69b",
+      "lastChecked": "2026-11-11T04:49:37.062Z",
       "firstSeen": "2026-09-04T08:28:12.193Z"
     },
     "Security-Check": {
@@ -196,13 +196,13 @@
       "firstSeen": "2026-09-04T08:28:17.167Z"
     },
     "ROLE": {
-      "lastSha": "39466d797849e2cd39f2986a882d5d2d75f93472",
-      "lastChecked": "2026-09-04T08:28:17.519Z",
+      "lastSha": "dbf5a9a99f883bbacd501e1192b8a99d0b18a7b6",
+      "lastChecked": "2026-11-23T22:42:15.148Z",
       "firstSeen": "2026-09-04T08:28:17.519Z"
     },
     "API-Gateway": {
-      "lastSha": "1c138a9299933bb099589775d7206e6e10610243",
-      "lastChecked": "2026-09-04T08:28:17.932Z",
+      "lastSha": "4df3f7fd0f80caa175b42492942123c0755a3e2e",
+      "lastChecked": "2026-11-11T04:49:35.934Z",
       "firstSeen": "2026-09-04T08:28:17.932Z"
     },
     "RTCS": {
@@ -296,13 +296,13 @@
       "firstSeen": "2026-09-04T08:28:24.485Z"
     },
     "Compute": {
-      "lastSha": "eead03969f8c6790ed0c93118613ecf5a2dedd28",
-      "lastChecked": "2026-10-28T05:22:52.391Z",
+      "lastSha": "4af338ea463ec1fd7cb3224891d50a3749b30ef1",
+      "lastChecked": "2026-11-24T23:51:20.271Z",
       "firstSeen": "2026-09-04T08:28:24.875Z"
     },
     "Network": {
-      "lastSha": "6f0451581ae1ad5a81415ed4fd691d53634f848f",
-      "lastChecked": "2026-10-14T02:20:04.979Z",
+      "lastSha": "888494182f2b4b4f0e5ef7f4ad93dafbd56cbac9",
+      "lastChecked": "2026-11-24T23:51:31.930Z",
       "firstSeen": "2026-09-04T08:28:25.176Z"
     },
     "autocomplete": {
@@ -351,8 +351,8 @@
       "firstSeen": "2026-09-04T08:28:28.491Z"
     },
     "Alimtalk": {
-      "lastSha": "f401a19c4b181c20e70c64e0a84dcfd47521684d",
-      "lastChecked": "2026-10-28T05:22:57.692Z",
+      "lastSha": "9d0aa15877368da0650c499007af5c37a33e9e60",
+      "lastChecked": "2026-11-24T23:51:17.879Z",
       "firstSeen": "2026-09-04T08:28:28.875Z"
     },
     "Compute-Monitoring-v2": {
@@ -371,8 +371,8 @@
       "firstSeen": "2026-09-04T08:28:29.871Z"
     },
     "CloudTrail": {
-      "lastSha": "ebd49f992bd0e7a0b5b7ecea15e6d4359e445c0e",
-      "lastChecked": "2026-09-04T08:28:30.358Z",
+      "lastSha": "b5273f0e3de7c2c449b8ed3696b14077eab23119",
+      "lastChecked": "2026-11-23T22:42:01.820Z",
       "firstSeen": "2026-09-04T08:28:30.358Z"
     },
     "EasyCache": {
@@ -401,13 +401,13 @@
       "firstSeen": "2026-09-04T08:28:32.063Z"
     },
     "TOAST-Cloud": {
-      "lastSha": "829e116bed8752cf470efe17eb51f94e1256b5b0",
-      "lastChecked": "2026-10-28T05:23:02.667Z",
+      "lastSha": "67fed4a7900c2c2602cef75a20dd9707bebe25eb",
+      "lastChecked": "2026-11-24T23:51:45.061Z",
       "firstSeen": "2026-09-04T08:28:32.413Z"
     },
     "Certificate-Manager": {
-      "lastSha": "7ac2a8485e157aba7f5ddbd4135da05097d2a2b0",
-      "lastChecked": "2026-09-04T08:28:32.726Z",
+      "lastSha": "1814289a09cd71a06bd77e94fed0e063e0760c9c",
+      "lastChecked": "2026-11-11T04:49:37.946Z",
       "firstSeen": "2026-09-04T08:28:32.726Z"
     },
     "Network-IPSec-VPN": {
@@ -436,13 +436,13 @@
       "firstSeen": "2026-09-04T08:28:34.358Z"
     },
     "Container-Kubernetes": {
-      "lastSha": "cbfd0d5fc1835624cdfd8591d62fb67220b18bb4",
-      "lastChecked": "2026-09-04T08:28:34.682Z",
+      "lastSha": "522b842cb97d2a6994b7207e990dab40ffc01404",
+      "lastChecked": "2026-11-24T23:51:47.682Z",
       "firstSeen": "2026-09-04T08:28:34.682Z"
     },
     "Network-ACL": {
-      "lastSha": "0950217ba299fb72ff9a7921aec6419b72b797a2",
-      "lastChecked": "2026-09-04T08:28:35.056Z",
+      "lastSha": "5a030cd4b5d221177359da3dcccca3343338daba",
+      "lastChecked": "2026-11-24T23:51:32.364Z",
       "firstSeen": "2026-09-04T08:28:35.056Z"
     },
     "Server-Security-Check": {
@@ -496,8 +496,8 @@
       "firstSeen": "2026-09-04T08:28:39.314Z"
     },
     "pipeline": {
-      "lastSha": "aa79a3716093f39439162b36ffd5ac1b9260567a",
-      "lastChecked": "2026-09-16T03:30:19.195Z",
+      "lastSha": "0e7e398d3fd6495403093fd53896c9d7efbb2a92",
+      "lastChecked": "2026-11-11T04:49:53.853Z",
       "firstSeen": "2026-09-04T08:28:39.662Z"
     },
     "Network-Interface": {
@@ -506,13 +506,13 @@
       "firstSeen": "2026-09-04T08:28:39.979Z"
     },
     "Floating-IP": {
-      "lastSha": "76316d3ff639003eeb8850b323f1980695eb3584",
-      "lastChecked": "2026-09-04T08:28:40.334Z",
+      "lastSha": "8fad70dca3474aba0d720f5a5d11ac884df88177",
+      "lastChecked": "2026-11-24T23:51:27.869Z",
       "firstSeen": "2026-09-04T08:28:40.334Z"
     },
     "Security-Groups": {
-      "lastSha": "0825a81702fee5d7f7be4a33b18005240c988baf",
-      "lastChecked": "2026-09-04T08:28:40.663Z",
+      "lastSha": "a351ca07c71b3d31b9c4022b12bc5308b5a524a2",
+      "lastChecked": "2026-11-24T23:51:39.786Z",
       "firstSeen": "2026-09-04T08:28:40.663Z"
     },
     "-Deprecated-CheatingDetection": {
@@ -531,8 +531,8 @@
       "firstSeen": "2026-09-04T08:28:41.741Z"
     },
     "Compute-Instance-Template": {
-      "lastSha": "ebc8052d9a4f9901033e3b9c9ee697cc5c591cad",
-      "lastChecked": "2026-09-04T08:28:42.093Z",
+      "lastSha": "15e33960e9f9f19e953534422852bd6f6f528543",
+      "lastChecked": "2026-11-24T23:51:22.926Z",
       "firstSeen": "2026-09-04T08:28:42.093Z"
     },
     "AI-Fashion": {
@@ -551,8 +551,8 @@
       "firstSeen": "2026-09-04T08:28:43.090Z"
     },
     "Compute-Image-Builder": {
-      "lastSha": "7177c526b9a727d4786f78ea9fb0f585552fdf00",
-      "lastChecked": "2026-09-16T03:30:24.365Z",
+      "lastSha": "4a65dd5ac7c402d3efa82a2e1cea41ef17aeb7bd",
+      "lastChecked": "2026-11-24T23:51:21.712Z",
       "firstSeen": "2026-09-04T08:28:43.545Z"
     },
     "ML-Deep-Learning-Instance": {
@@ -596,8 +596,8 @@
       "firstSeen": "2026-09-04T08:28:46.364Z"
     },
     "GameStarter": {
-      "lastSha": "9f1574b8db7e84abbd374ef1802d1f1f6b27fa60",
-      "lastChecked": "2026-09-04T08:28:46.669Z",
+      "lastSha": "3119f84b66f9031999dd0dbaeaab9fa4ed541221",
+      "lastChecked": "2026-11-11T04:49:46.776Z",
       "firstSeen": "2026-09-04T08:28:46.669Z"
     },
     "TTS": {
@@ -631,23 +631,23 @@
       "firstSeen": "2026-09-04T08:28:48.813Z"
     },
     "Internet-Gateway": {
-      "lastSha": "7385ce16b075cec2330b0da93ba51b4033de82ee",
-      "lastChecked": "2026-09-04T08:28:49.158Z",
+      "lastSha": "f191c093aef121bba83e1c23ce067f7ee1a65c65",
+      "lastChecked": "2026-11-24T23:51:29.494Z",
       "firstSeen": "2026-09-04T08:28:49.158Z"
     },
     "VPN-Gateway": {
-      "lastSha": "841e3aea147d921158e0a3622fbf50f817cd97ac",
-      "lastChecked": "2026-09-04T08:28:49.465Z",
+      "lastSha": "87f629b9f8fdd58b7a6c253bfd0e94413639e64b",
+      "lastChecked": "2026-11-24T23:51:46.491Z",
       "firstSeen": "2026-09-04T08:28:49.465Z"
     },
     "Service-Gateway": {
-      "lastSha": "22ca1b6b8b9d0d5062ed3a1f4aacf7640e7b7170",
-      "lastChecked": "2026-09-09T03:16:03.563Z",
+      "lastSha": "dfc91fec56e3a49e625e89de45c1db4a3d622099",
+      "lastChecked": "2026-11-24T23:51:40.593Z",
       "firstSeen": "2026-09-04T08:28:49.791Z"
     },
     "Colocation-Gateway": {
-      "lastSha": "18b1b0f73b717553f9756b315bc02551c85cb33b",
-      "lastChecked": "2026-09-04T08:28:50.158Z",
+      "lastSha": "d41223bdd6ee15700e64818295bc2867a554363b",
+      "lastChecked": "2026-11-24T23:51:19.903Z",
       "firstSeen": "2026-09-04T08:28:50.158Z"
     },
     "Peering-Gateway": {
@@ -656,13 +656,13 @@
       "firstSeen": "2026-09-04T08:28:50.499Z"
     },
     "NAT-Gateway": {
-      "lastSha": "4639a3009dc88e3f89d18e21e915a92e765b1174",
-      "lastChecked": "2026-09-04T08:28:50.830Z",
+      "lastSha": "4ccbda9f2e59c068cb2f517eaac74ac107028661",
+      "lastChecked": "2026-11-24T23:51:31.592Z",
       "firstSeen": "2026-09-04T08:28:50.830Z"
     },
     "Storage-Online-NAS": {
-      "lastSha": "c4196c862e1b8ed15a0aeb382384dac7239a1d18",
-      "lastChecked": "2026-09-09T03:16:06.208Z",
+      "lastSha": "44ef9922d2d5ec8542f0c8df24682f6d19db628c",
+      "lastChecked": "2026-11-24T23:51:43.834Z",
       "firstSeen": "2026-09-04T08:28:51.496Z"
     },
     "DirectConnect": {
@@ -671,8 +671,8 @@
       "firstSeen": "2026-09-04T08:28:51.972Z"
     },
     "EasyMaker": {
-      "lastSha": "ff22b9b3de850a221479d176f99906a668a67047",
-      "lastChecked": "2026-10-28T05:23:29.264Z",
+      "lastSha": "a699c5cf95b0d1fd3f1cf9dd21a0bb7df1bb8461",
+      "lastChecked": "2026-11-23T22:42:05.972Z",
       "firstSeen": "2026-09-04T08:28:52.293Z"
     },
     "GameTalk": {
@@ -681,8 +681,8 @@
       "firstSeen": "2026-09-04T08:28:52.633Z"
     },
     "ResourceWatcher": {
-      "lastSha": "98306cc34fecc543f1a2bcd0865af44b36feb5ff",
-      "lastChecked": "2026-09-04T08:28:52.977Z",
+      "lastSha": "f9039258d9792bf50bb48e888ba6a3867ab1611e",
+      "lastChecked": "2026-11-23T22:42:14.664Z",
       "firstSeen": "2026-09-04T08:28:52.977Z"
     },
     "Webshell-Threat-Detector": {
@@ -691,13 +691,13 @@
       "firstSeen": "2026-09-04T08:28:53.331Z"
     },
     "Data-Query": {
-      "lastSha": "36a0fa6cea76cf406439acf8e8855b436367f30c",
-      "lastChecked": "2026-10-28T05:23:31.528Z",
+      "lastSha": "333edb49a3ed3f5e525381dbda5444b14d452ba4",
+      "lastChecked": "2026-11-24T23:51:24.997Z",
       "firstSeen": "2026-09-04T08:28:53.644Z"
     },
     "Data-Flow": {
-      "lastSha": "65cae18d1c685cc7019296a85165e2f1756feb14",
-      "lastChecked": "2026-10-28T05:23:32.859Z",
+      "lastSha": "04d3aa186d01939e3a5a5d87a0445d25a320f670",
+      "lastChecked": "2026-11-24T23:51:24.382Z",
       "firstSeen": "2026-09-04T08:28:53.968Z"
     },
     "Container-Container-Service": {
@@ -716,8 +716,8 @@
       "firstSeen": "2026-09-04T08:28:54.870Z"
     },
     "Traffic-Mirroring": {
-      "lastSha": "cdab5a19525e579ffa85387e8555e173f83da805",
-      "lastChecked": "2026-09-04T08:28:55.270Z",
+      "lastSha": "8e9f012c477d22f2d398512838149c9625a9be12",
+      "lastChecked": "2026-11-24T23:51:45.402Z",
       "firstSeen": "2026-09-04T08:28:55.270Z"
     },
     "OCR": {
@@ -741,13 +741,13 @@
       "firstSeen": "2026-09-04T08:28:56.668Z"
     },
     "Transit-Hub": {
-      "lastSha": "cad28ff54b64fedf8347b8f88e8052fa6a0f47e4",
-      "lastChecked": "2026-10-28T05:23:37.485Z",
+      "lastSha": "d43973c0e5c3fdc120ce3681325a2ff4d7d361f1",
+      "lastChecked": "2026-11-24T23:51:45.688Z",
       "firstSeen": "2026-09-04T08:28:56.991Z"
     },
     "Private-DNS": {
-      "lastSha": "49b13f3ded9b5e7b9f7eefb4b10af9c31c9233d6",
-      "lastChecked": "2026-09-09T03:16:12.515Z",
+      "lastSha": "6f3cbe5403a05980289e01ed19c038ab16d6bf41",
+      "lastChecked": "2026-11-24T23:51:36.669Z",
       "firstSeen": "2026-09-04T08:28:57.311Z"
     },
     "Compute-Baremetal": {
@@ -771,8 +771,8 @@
       "firstSeen": "2026-09-04T08:29:01.570Z"
     },
     "Monitoring-Cloud-Monitoring": {
-      "lastSha": "cc07ee2baf641cb1bf9b6815c387c80cf163391d",
-      "lastChecked": "2026-10-28T05:23:41.462Z",
+      "lastSha": "48768c0ce7a74c2998d96d2ac53076c5c2f4ddea",
+      "lastChecked": "2026-11-23T22:42:09.339Z",
       "firstSeen": "2026-09-04T08:29:01.959Z"
     },
     "TW": {
@@ -786,8 +786,8 @@
       "firstSeen": "2026-09-04T08:29:02.704Z"
     },
     "Network-Flow-Log": {
-      "lastSha": "c78996120df072a252a13d380cb47d3447332d99",
-      "lastChecked": "2026-09-04T08:29:03.092Z",
+      "lastSha": "8ad92c414933414de1a43426e17f40bd5e0fbc58",
+      "lastChecked": "2026-11-24T23:51:33.094Z",
       "firstSeen": "2026-09-04T08:29:03.092Z"
     },
     "Face-Liveness": {
@@ -796,13 +796,13 @@
       "firstSeen": "2026-09-04T08:29:03.447Z"
     },
     "notification-hub": {
-      "lastSha": "7df4524c8b5aa27a7dbca2e43d8453921105b2d0",
-      "lastChecked": "2026-10-07T02:53:27.432Z",
+      "lastSha": "d28594e2c4326d2bd01f644417e007c239646e36",
+      "lastChecked": "2026-11-19T02:54:41.270Z",
       "firstSeen": "2026-09-04T08:29:03.723Z"
     },
     "Cloud-Scheduler": {
-      "lastSha": "7b92baadae5728b4a25d7aec4e5599af6e4d0f4e",
-      "lastChecked": "2026-10-28T05:23:45.259Z",
+      "lastSha": "031b0cd43152dd3225e095f19561b67605430338",
+      "lastChecked": "2026-11-24T23:51:19.265Z",
       "firstSeen": "2026-09-04T08:29:04.069Z"
     },
     "Vertias-Backup": {
@@ -811,28 +811,28 @@
       "firstSeen": "2026-09-04T08:29:04.446Z"
     },
     "Storage-Storage-Gateway": {
-      "lastSha": "4fb6b5abb07ac373ae7acf959820f4bef299d299",
-      "lastChecked": "2026-09-09T03:16:18.999Z",
+      "lastSha": "6cf427a89f81f4b3c7c73d5ef8869ee0fc178f9d",
+      "lastChecked": "2026-11-24T23:51:44.148Z",
       "firstSeen": "2026-09-04T08:29:04.791Z"
     },
     "Cloud-Access": {
-      "lastSha": "90887506c805d62c336cb28f45172bcae40c268e",
-      "lastChecked": "2026-10-28T05:23:47.300Z",
+      "lastSha": "3d3c2a53a33e7d538758f94d1b4b2c50dc19a304",
+      "lastChecked": "2026-11-23T22:42:00.837Z",
       "firstSeen": "2026-09-04T08:29:05.119Z"
     },
     "Quickstarts": {
-      "lastSha": "24904653cce1a31b9ea21d3dd902df860609c27d",
-      "lastChecked": "2026-09-09T03:16:20.186Z",
+      "lastSha": "cc961943e5d91fb8348e2010968cb9401128b199",
+      "lastChecked": "2026-11-24T23:51:37.637Z",
       "firstSeen": "2026-09-04T08:29:05.504Z"
     },
     "Cloud-Functions": {
-      "lastSha": "f0805a6ddef807dd59b5a9ac0dca80afccee5d58",
-      "lastChecked": "2026-09-04T08:29:05.851Z",
+      "lastSha": "e1b1c3aa57adea4f225e8fb8818a8932cdb7db5b",
+      "lastChecked": "2026-11-11T04:49:38.491Z",
       "firstSeen": "2026-09-04T08:29:05.851Z"
     },
     "Storage-NAS-For-Big-Data": {
-      "lastSha": "25485ad6cce153e81c18542690f9ec283291c96f",
-      "lastChecked": "2026-09-09T03:16:21.181Z",
+      "lastSha": "b75d417b42ce382c34f6329116e350fefeae05cb",
+      "lastChecked": "2026-11-24T23:51:42.412Z",
       "firstSeen": "2026-09-04T08:29:06.150Z"
     },
     "Public-API": {
@@ -856,8 +856,8 @@
       "firstSeen": "2026-09-04T08:29:07.524Z"
     },
     "Load-Balancer-DSR": {
-      "lastSha": "b58b84332551539fc2dbd8e579609c831d49779f",
-      "lastChecked": "2026-09-04T08:29:07.840Z",
+      "lastSha": "7ff2b577b62e898c68d0ab3b7952f4395cb393eb",
+      "lastChecked": "2026-11-24T23:51:30.675Z",
       "firstSeen": "2026-09-04T08:29:07.840Z"
     },
     "translate-test": {
@@ -876,13 +876,13 @@
       "firstSeen": "2026-09-04T08:29:08.927Z"
     },
     "Support-Status": {
-      "lastSha": "a05674c15d16d353e925e6d5753d1c9dbccac58c",
-      "lastChecked": "2026-10-28T05:23:53.001Z",
+      "lastSha": "1e144d59d09bef1b0a9c6bf0b4eeb1c662901d98",
+      "lastChecked": "2026-11-24T23:51:47.034Z",
       "firstSeen": "2026-09-04T08:29:09.314Z"
     },
     "nhn-cloud-foundry": {
-      "lastSha": "023ed595abb9bf2c68f392fa9fda65cb2c726427",
-      "lastChecked": "2026-10-28T05:23:54.105Z",
+      "lastSha": "ea40992cd4d48b9c350640c7031d0c852eb142c8",
+      "lastChecked": "2026-11-24T23:51:34.992Z",
       "firstSeen": "2026-09-04T08:29:09.668Z"
     },
     "rds-integration-test": {
@@ -891,9 +891,29 @@
       "firstSeen": "2026-09-04T08:29:10.085Z"
     },
     "EventBus": {
-      "lastSha": "d6f9ef0af9c1fd42ed0ff589e0da79d4ed19bd2d",
-      "lastChecked": "2026-09-09T03:16:25.374Z",
+      "lastSha": "3eed58f2356fc2d1a1cf139e97e75df850ac2342",
+      "lastChecked": "2026-11-24T23:51:17.063Z",
       "firstSeen": "2026-09-09T03:16:25.374Z"
+    },
+    "Database-Migration-Service": {
+      "lastSha": "11e397b7b03152db47f82fe2092b64f6ab858cf9",
+      "lastChecked": "2026-11-11T04:49:34.685Z",
+      "firstSeen": "2026-11-11T04:49:34.685Z"
+    },
+    "Internal-Agent-Test": {
+      "lastSha": "b0bb76708cbf459c3d924d2be2ffa9aa30afbd13",
+      "lastChecked": "2026-11-11T04:49:34.902Z",
+      "firstSeen": "2026-11-11T04:49:34.902Z"
+    },
+    "easycache": {
+      "lastSha": "e3bc5b1056a55da55db5d52f6cbe9ccfebb68cce",
+      "lastChecked": "2026-11-24T23:51:27.053Z",
+      "firstSeen": "2026-11-11T04:49:43.844Z"
+    },
+    "data-catalog": {
+      "lastSha": "cc06223a54778a03a2f799eff92466c152200faa",
+      "lastChecked": "2026-11-19T02:54:53.118Z",
+      "firstSeen": "2026-11-19T02:54:53.118Z"
     }
   }
 }

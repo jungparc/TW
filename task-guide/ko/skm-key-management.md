@@ -17,6 +17,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 - API를 호출할 클라이언트의 IPv4 주소를 미리 파악합니다. Secure Key Manager는 등록된 IP에서만 API 호출을 허용하므로, 호출 환경의 공인 IP를 알고 있어야 합니다.
 - API 호출을 위해 `curl`이 설치된 터미널 환경이 필요합니다.
 
+{% stepper %}
+
+{% step %}
 ### 키 저장소 생성하기
 
 키 저장소는 암호화 키와 접근 제어 정보를 묶어서 관리하는 단위입니다. 키를 등록하기 전에 먼저 키 저장소를 만들어야 합니다.
@@ -33,6 +36,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 
 4. **추가**를 클릭하세요.
 
+{% endstep %}
+
+{% step %}
 ### 접근 제어 설정하기
 
 키 저장소를 만들었으면, API를 호출할 클라이언트의 IP 주소를 등록해야 합니다. 등록되지 않은 IP에서는 Secure Key Manager API를 호출할 수 없으므로 이 단계를 생략하면 이후 API 호출이 거부됩니다.
@@ -51,6 +57,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 
 > [!NOTE]
 > 여러 IP를 한꺼번에 등록하려면 **IPv4 주소 대량 등록** 버튼을 사용하세요.
+{% endstep %}
+
+{% endstepper %}
 
 ## 대칭 키 등록하기
 
@@ -86,6 +95,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 
 등록한 대칭 키의 아이디, Appkey, User Access Key 토큰을 사용해 Secure Key Manager API로 데이터를 암호화하고 복호화합니다.
 
+{% stepper %}
+
+{% step %}
 ### 암호화 요청
 
 다음 curl 예시에서 `{appkey}`는 Secure Key Manager Appkey, `{keyid}`는 키 상세 정보에서 확인한 키 아이디, `{access_token}`은 User Access Key 토큰, `{plaintext}`는 암호화할 원본 텍스트로 교체하세요.
@@ -115,6 +127,9 @@ curl -X POST "https://api-keymanager.nhncloudservice.com/keymanager/v1.3/appkey/
 }
 ```
 
+{% endstep %}
+
+{% step %}
 ### 복호화 요청
 
 암호화 응답에서 받은 `ciphertext` 값을 그대로 요청 본문에 넣으면 원본 텍스트를 복원할 수 있습니다.
@@ -146,6 +161,9 @@ curl -X POST "https://api-keymanager.nhncloudservice.com/keymanager/v1.3/appkey/
 
 > [!NOTE]
 > Secure Key Manager API의 전체 엔드포인트와 파라미터 명세는 [Secure Key Manager API v1.3 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/)를 참고하세요. 다른 버전의 API 가이드와 인증 방법은 **사전 준비하기**를 참고하세요.
+{% endstep %}
+
+{% endstepper %}
 
 ## 동작 확인하기
 

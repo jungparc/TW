@@ -1,0 +1,49 @@
+{
+  "resolved": [
+    {
+      "updateId": "ghe-Monitoring-Cloud-Monitoring-1795473729339",
+      "guide": "task-guide/ko/cloud-monitoring-alarm-policy.md",
+      "resolution": "no-change",
+      "reason": "대시보드에서 확인 완료 (수정 불필요)",
+      "resolvedBy": "대시보드",
+      "resolvedAt": "2026-11-24T00:08:24.283Z"
+    },
+    {
+      "updateId": "ghe-Security-Groups-1795564299786",
+      "guide": "task-guide/ko/security-groups-rule-design.md",
+      "resolution": "no-change",
+      "reason": "대시보드에서 확인 완료 (수정 불필요)",
+      "resolvedBy": "대시보드",
+      "resolvedAt": "2026-11-25T05:56:37.348Z"
+    },
+    {
+      "updateId": "ghe-Compute-Instance-1795564282359",
+      "guide": "task-guide/ko/security-groups-rule-design.md",
+      "resolution": "no-change",
+      "reason": "대시보드에서 확인 완료 (수정 불필요)",
+      "resolvedBy": "대시보드",
+      "resolvedAt": "2026-11-25T06:25:13.455Z"
+    },
+    {
+      "updateId": "ghe-Floating-IP-1795564287869",
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "resolution": "no-change",
+      "reason": "대시보드에서 확인 완료 (수정 불필요)",
+      "resolvedBy": "대시보드",
+      "resolvedAt": "2026-11-27T00:30:12.949Z"
+    },
+    {
+      "updateId": "ghe-Network-Load-Balancer-1795564293962",
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "resolution": "committed",
+      "commitSha": "5d62aa5",
+      "changes": [
+        "L133: X-Forwarded 헤더 설정 → 헤더 설정 (UI 라벨 변경)",
+        "L133: 활성화/비활성화 → 추가/삭제 (목록 방식 UI 반영)",
+        "L135~139: 표에 헤더 값 열 추가, 헤더 순서 콘솔 UI에 맞춤"
+      ],
+      "resolvedBy": "박선영",
+      "resolvedAt": "2026-11-27T10:00:00.000Z"
+    }
+  ]
+}
