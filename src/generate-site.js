@@ -202,7 +202,7 @@ header h1 { font-size: 22px; font-weight: 700; color: var(--dark); }
 .kanban-col-header .dot { width: 10px; height: 10px; border-radius: 50%; }
 .kanban-col-header .count { margin-left: auto; font-size: 12px; color: var(--text-muted); font-weight: 400; background: var(--card); border: 1px solid var(--border); border-radius: 30px; padding: 0 8px; }
 .kanban-card { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; margin-bottom: 8px; font-size: 14px; transition: border-color 0.15s; }
-.kanban-card:hover { border-color: var(--primary); }
+.kanban-card:hover { border-color: var(--primary); cursor: pointer; }
 .kanban-card .title { font-weight: 500; margin-bottom: 6px; line-height: 1.4; color: var(--dark); }
 .kanban-card .meta { font-size: 12px; color: var(--text-muted); display: flex; gap: 8px; flex-wrap: wrap; }
 .kanban-card .type-badge { display: inline-block; padding: 2px 8px; border-radius: 30px; font-size: 11px; font-weight: 500; }
@@ -385,7 +385,7 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
         </button>
         <div class="year-cards" style="display:none;">
           ${yearCards.map((t) => `
-          <div class="kanban-card" data-task-id="${esc(t.id)}" data-assignees="${esc(t.assignees.join(','))}" data-milestone="${esc(t.milestone ? t.milestone.name : '')}" data-type="${esc(t.type || '')}">
+          <div class="kanban-card" data-task-id="${esc(t.id)}" data-task-url="https://nhncorp.dooray.com/project/tasks/${esc(t.id)}" data-assignees="${esc(t.assignees.join(','))}" data-milestone="${esc(t.milestone ? t.milestone.name : '')}" data-type="${esc(t.type || '')}">
             <div class="title">${esc(t.title.replace(/^\[(How-to|Troubleshooting)\]\s*/, ''))}</div>
             <div class="meta">
               <span class="type-badge ${t.type === 'How-to' ? 'type-howto' : 'type-troubleshooting'}">${esc(t.type)}</span>
@@ -408,7 +408,7 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
       </div>
       ${cards.length === 0 ? '<div class="empty-col" style="font-size:12px;color:var(--text-muted);text-align:center;padding:20px 0;">없음</div>' : ''}
       ${cards.map((t) => `
-      <div class="kanban-card" data-task-id="${esc(t.id)}" data-assignees="${esc(t.assignees.join(','))}" data-milestone="${esc(t.milestone ? t.milestone.name : '')}" data-type="${esc(t.type || '')}">
+      <div class="kanban-card" data-task-id="${esc(t.id)}" data-task-url="https://nhncorp.dooray.com/project/tasks/${esc(t.id)}" data-assignees="${esc(t.assignees.join(','))}" data-milestone="${esc(t.milestone ? t.milestone.name : '')}" data-type="${esc(t.type || '')}">
         <div class="title">${esc(t.title.replace(/^\[(How-to|Troubleshooting)\]\s*/, ''))}</div>
         <div class="meta">
           <span class="type-badge ${t.type === 'How-to' ? 'type-howto' : 'type-troubleshooting'}">${esc(t.type)}</span>
@@ -666,6 +666,13 @@ async function onGuideCheck(checkbox) {
     // 동기화 실패는 무시 — 다음 로드 시 재시도
   }
 })();
+
+// === 칸반 카드 클릭 → 두레이 태스크 새 창 ===
+document.querySelectorAll('.kanban-card[data-task-url]').forEach(card => {
+  card.addEventListener('click', () => {
+    window.open(card.dataset.taskUrl, '_blank');
+  });
+});
 
 // === 완료 열 연도별 접기/펼치기 ===
 document.querySelectorAll('.year-toggle').forEach(btn => {

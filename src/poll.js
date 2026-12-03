@@ -553,7 +553,7 @@ async function runDooray() {
 }
 
 /**
- * 모드 B: GHE 변경 감지 + 배포 사항 + 알림 + 사이트 생성 (매월 4주차 수요일 12:00 KST)
+ * 모드 B: GHE 변경 감지 + 배포 사항 + 알림 + 사이트 생성 (매월 1일 10:00 KST)
  */
 async function runGHE() {
   console.log(`[${new Date().toISOString()}] GHE poll started`);
