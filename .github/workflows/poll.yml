@@ -4,8 +4,8 @@ on:
   schedule:
     # 두레이 태스크: 매일 09:00 KST (00:00 UTC)
     - cron: '0 0 * * 1-5'
-    # GHE 변경 감지 + 배포 사항: 매월 4주차 수요일 12:00 KST (03:00 UTC, 22-28일 중 수요일)
-    - cron: '0 3 22-28 * 3'
+    # GHE 변경 감지 + 배포 사항: 매월 1일 10:00 KST (01:00 UTC)
+    - cron: '0 1 1 * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -33,7 +33,7 @@ jobs:
             [IO.File]::AppendAllText($env:GITHUB_OUTPUT, "value=${{ github.event.inputs.mode }}`n")
           } elseif ("${{ github.event.schedule }}" -eq "0 0 * * 1-5") {
             [IO.File]::AppendAllText($env:GITHUB_OUTPUT, "value=dooray`n")
-          } elseif ("${{ github.event.schedule }}" -eq "0 3 22-28 * 3") {
+          } elseif ("${{ github.event.schedule }}" -eq "0 1 1 * *") {
             [IO.File]::AppendAllText($env:GITHUB_OUTPUT, "value=ghe`n")
           } else {
             [IO.File]::AppendAllText($env:GITHUB_OUTPUT, "value=`n")
