@@ -4,7 +4,7 @@
 
 Gamebase는 게임 개발에 필요한 로그인, 결제, 푸시 등 공통 기능을 제공하는 NHN Cloud의 게임 플랫폼입니다. Gamebase는 내부적으로 NHN Cloud Push 서비스를 이용해 Android·iOS 앱으로 푸시 메시지를 발송합니다. 인증 정보 등록부터 발송까지 Gamebase 콘솔에서만 설정하면 되며, **Notification > Push** 서비스를 별도로 활성화하거나 설정할 필요는 없습니다.
 
-클라이언트가 발급한 푸시 토큰을 Gamebase SDK로 등록하면, Gamebase 콘솔에서 발송한 메시지가 등록된 토큰을 기준으로 FCM(Firebase Cloud Messaging, Android·iOS·웹용 크로스 플랫폼 메시지 발송 서비스) 또는 APNs(Apple Push Notification service, Apple 디바이스로 알림을 보내는 Apple의 플랫폼 알림 서비스)를 거쳐 각 디바이스에 전달됩니다.
+클라이언트에서 Gamebase SDK로 푸시 토큰을 등록하면, Gamebase 콘솔에서 발송한 메시지가 등록된 토큰을 기준으로 FCM(Firebase Cloud Messaging, Android·iOS·웹용 크로스 플랫폼 메시지 발송 서비스) 또는 APNs(Apple Push Notification service, Apple 디바이스로 알림을 보내는 Apple의 플랫폼 알림 서비스)를 거쳐 각 디바이스에 전달됩니다.
 
 여기에서는 Gamebase로 로그인 기능까지 구현한 게임에 푸시를 연동해 이벤트 공지나 복귀 유도 메시지처럼 로그인한 사용자에게 직접 알림을 보낼 수 있도록 구성하고, 테스트 발송으로 정상 동작 여부까지 확인하는 방법을 살펴봅니다.
 
@@ -115,8 +115,8 @@ Android에서는 로그인 전에 호출하면 5101 오류(상세 코드 102)가
 
 ## 응용하기
 
-- **예약·반복 발송**: 발송 타입을 예약·반복 발송으로 바꿔 이벤트 시각에 맞춰 보냅니다. [Gamebase 콘솔 사용 가이드 > 푸시](https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-push/)
-- **광고성 푸시 동의 관리**: 광고·야간 광고 동의값을 갱신해 미동의자를 발송에서 제외합니다. [Android 푸시 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-push/)
+- **예약·반복 발송**: 발송 타입을 예약·반복 발송으로 바꿔 이벤트 시각에 맞춰 보냅니다. [Gamebase 콘솔 사용 가이드 > 푸시](https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-push/#register-push-1-send-type)
+- **광고성 푸시 동의 관리**: 광고·야간 광고 동의값을 갱신해 미동의자를 발송에서 제외합니다. [Android 푸시 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-push/#register-push)
 
 ## 용어 알아보기
 
