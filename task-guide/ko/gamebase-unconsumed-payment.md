@@ -29,7 +29,7 @@ Gamebase Purchase(IAP)는 Google Play, App Store, ONE Store 등 여러 스토어
 {% step %}
 ### 미소비 목록 조회하기
 
-1. 클라이언트에서 아래 다섯 시점에 미소비 목록을 조회하세요. [Gamebase Android SDK 결제 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-purchase/)가 권장하는 재처리 호출 시점입니다.
+1. 클라이언트에서 아래 다섯 시점에 미소비 목록을 조회하세요. [Gamebase Android SDK 결제 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-purchase/#list-non-consumed-items)가 권장하는 재처리 호출 시점입니다.
 
     - 로그인 완료 후
     - 결제 전
@@ -59,7 +59,7 @@ Gamebase Purchase(IAP)는 Google Play, App Store, ONE Store 등 여러 스토어
 
 2. 게임 서버에서도 같은 사용자의 미소비 목록을 조회하세요.
 
-    클라이언트가 아예 실행되지 않는 경우(예: 사용자가 재설치 없이 게임을 떠난 경우)에도 미소비 건을 찾아낼 수 있도록, 서버가 주기적으로 또는 고객 센터 문의 시점에 List Consumables API로 직접 조회합니다.
+    클라이언트가 아예 실행되지 않는 경우(예: 사용자가 재설치 없이 게임을 떠난 경우)에도 미소비 건을 찾아낼 수 있도록, 서버가 주기적으로 또는 고객 지원 문의 시점에 List Consumables API로 직접 조회합니다.
 
     ```http
     POST /tcgb-inapp/v1.3/apps/{appId}/consumable
@@ -114,9 +114,9 @@ POST /tcgb-inapp/v1.3/apps/{appId}/consume
 
 ## 응용하기
 
-- **고객 센터용 운영 도구 구성**: 문의한 사용자의 미소비 건을 서버 API로 직접 조회하고 재처리합니다. [Gamebase API 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/)
-- **콘솔에서 소비 상태 확인**: **구매(IAP) > 결제 정보**에서 결제 건별 소비 상태를 확인합니다. [Gamebase 콘솔 결제 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-purchase/)
-- **구독 상품 상태 확인**: 순수 구독 상품은 List Active Subscriptions API로 확인합니다. [Gamebase API 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/)
+- **고객 지원용 운영 도구 구성**: 문의한 사용자의 미소비 건을 서버 API로 직접 조회하고 재처리합니다. [Gamebase API 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-consumables)
+- **콘솔에서 소비 상태 확인**: **구매(IAP) > 결제 정보**에서 결제 건별 소비 상태를 확인합니다. [Gamebase 콘솔 결제 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-purchase/#view-transaction-list)
+- **구독 상품 상태 확인**: 순수 구독 상품은 List Active Subscriptions API로 확인합니다. [Gamebase API 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-active-subscriptions)
 
 ## 용어 알아보기
 
