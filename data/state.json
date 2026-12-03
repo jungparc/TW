@@ -16,8 +16,8 @@
       "firstSeen": "2026-09-04T08:28:03.032Z"
     },
     "Compute-Instance": {
-      "lastSha": "0f06488d91b936c831411ae634d8da967b82cb59",
-      "lastChecked": "2026-11-24T23:51:22.359Z",
+      "lastSha": "fb26cb02463ec67639e28b6cf586ff80520772cf",
+      "lastChecked": "2026-12-03T01:29:38.678Z",
       "firstSeen": "2026-09-04T08:28:03.473Z"
     },
     "Compute-Image": {
@@ -41,8 +41,8 @@
       "firstSeen": "2026-09-04T08:28:05.112Z"
     },
     "Network-Load-Balancer": {
-      "lastSha": "1d06e9023486ba1c495fab2ef4ea974b50e7ae97",
-      "lastChecked": "2026-11-24T23:51:33.962Z",
+      "lastSha": "17105d3fae3868ac4d482a54c064eff67ab491f3",
+      "lastChecked": "2026-12-03T01:29:48.960Z",
       "firstSeen": "2026-09-04T08:28:05.450Z"
     },
     "Network-Floating-IP": {
@@ -61,8 +61,8 @@
       "firstSeen": "2026-09-04T08:28:06.725Z"
     },
     "Storage-Object-Storage": {
-      "lastSha": "2b2a27657ff9711786b94dc2baf362d748349cea",
-      "lastChecked": "2026-11-24T23:51:43.043Z",
+      "lastSha": "8d7ca70063b84440ab5afabc239a9bbc3f0fb6f4",
+      "lastChecked": "2026-12-03T01:29:57.573Z",
       "firstSeen": "2026-09-04T08:28:07.140Z"
     },
     "Storage-Backup": {
@@ -136,8 +136,8 @@
       "firstSeen": "2026-09-04T08:28:12.632Z"
     },
     "Security-Monitoring": {
-      "lastSha": "a8f5088080d6a0c036416c9092acde019bf9935e",
-      "lastChecked": "2026-09-04T08:28:12.969Z",
+      "lastSha": "d39fb688d228f4a0677adffb546304eee1e7e60f",
+      "lastChecked": "2026-12-03T01:29:54.822Z",
       "firstSeen": "2026-09-04T08:28:12.969Z"
     },
     "Mal-URL-Detector": {
@@ -296,13 +296,13 @@
       "firstSeen": "2026-09-04T08:28:24.485Z"
     },
     "Compute": {
-      "lastSha": "4af338ea463ec1fd7cb3224891d50a3749b30ef1",
-      "lastChecked": "2026-11-24T23:51:20.271Z",
+      "lastSha": "0835f17956ac8d4ba1ed236af04b6f9fb0e73fbd",
+      "lastChecked": "2026-12-03T01:29:37.113Z",
       "firstSeen": "2026-09-04T08:28:24.875Z"
     },
     "Network": {
-      "lastSha": "888494182f2b4b4f0e5ef7f4ad93dafbd56cbac9",
-      "lastChecked": "2026-11-24T23:51:31.930Z",
+      "lastSha": "ecb3d67cf32d2d419d7fde635f6f10031b8dc857",
+      "lastChecked": "2026-12-03T01:29:47.727Z",
       "firstSeen": "2026-09-04T08:28:25.176Z"
     },
     "autocomplete": {
@@ -401,8 +401,8 @@
       "firstSeen": "2026-09-04T08:28:32.063Z"
     },
     "TOAST-Cloud": {
-      "lastSha": "67fed4a7900c2c2602cef75a20dd9707bebe25eb",
-      "lastChecked": "2026-11-24T23:51:45.061Z",
+      "lastSha": "b231632343514be80189dfd3a6068bec8be73caa",
+      "lastChecked": "2026-12-03T01:29:59.221Z",
       "firstSeen": "2026-09-04T08:28:32.413Z"
     },
     "Certificate-Manager": {
@@ -436,8 +436,8 @@
       "firstSeen": "2026-09-04T08:28:34.358Z"
     },
     "Container-Kubernetes": {
-      "lastSha": "522b842cb97d2a6994b7207e990dab40ffc01404",
-      "lastChecked": "2026-11-24T23:51:47.682Z",
+      "lastSha": "b3faff142d9fccda90693cbc26ce7caab331d931",
+      "lastChecked": "2026-12-03T01:30:02.493Z",
       "firstSeen": "2026-09-04T08:28:34.682Z"
     },
     "Network-ACL": {
@@ -646,8 +646,8 @@
       "firstSeen": "2026-09-04T08:28:49.791Z"
     },
     "Colocation-Gateway": {
-      "lastSha": "d41223bdd6ee15700e64818295bc2867a554363b",
-      "lastChecked": "2026-11-24T23:51:19.903Z",
+      "lastSha": "78ab4b91583e00bbc9b499abffbb8b6737df51c8",
+      "lastChecked": "2026-12-03T01:29:36.615Z",
       "firstSeen": "2026-09-04T08:28:50.158Z"
     },
     "Peering-Gateway": {
@@ -661,8 +661,8 @@
       "firstSeen": "2026-09-04T08:28:50.830Z"
     },
     "Storage-Online-NAS": {
-      "lastSha": "44ef9922d2d5ec8542f0c8df24682f6d19db628c",
-      "lastChecked": "2026-11-24T23:51:43.834Z",
+      "lastSha": "d8c4bb723b35fa067b12d3b3fac359f9a2267a2e",
+      "lastChecked": "2026-12-03T01:29:57.904Z",
       "firstSeen": "2026-09-04T08:28:51.496Z"
     },
     "DirectConnect": {
@@ -681,8 +681,8 @@
       "firstSeen": "2026-09-04T08:28:52.633Z"
     },
     "ResourceWatcher": {
-      "lastSha": "f9039258d9792bf50bb48e888ba6a3867ab1611e",
-      "lastChecked": "2026-11-23T22:42:14.664Z",
+      "lastSha": "c3a9d0040ea65a0f5597e036e3fdceebf10858b6",
+      "lastChecked": "2026-12-03T01:29:52.733Z",
       "firstSeen": "2026-09-04T08:28:52.977Z"
     },
     "Webshell-Threat-Detector": {
@@ -726,8 +726,8 @@
       "firstSeen": "2026-09-04T08:28:55.593Z"
     },
     "Security-Advisor": {
-      "lastSha": "86382b89507b95a54fd647bba734a45cec711319",
-      "lastChecked": "2026-09-04T08:28:55.935Z",
+      "lastSha": "1142a5d1f29515762930897e53e114fb34a74ab5",
+      "lastChecked": "2026-12-03T01:29:53.607Z",
       "firstSeen": "2026-09-04T08:28:55.935Z"
     },
     "DummyService": {

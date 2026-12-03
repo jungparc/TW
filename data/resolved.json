@@ -51,14 +51,15 @@
       "resolution": "pr-linked",
       "prNumber": 161,
       "prUrl": "https://github.com/TOAST-DOCS/TW/pull/161",
-      "prStatus": "open",
+      "prStatus": "merged",
       "changes": [
         "L161: 비대칭 키 링크 → api-guide-v1.3/#asymmetric-key 앵커로 변경",
         "L162: 기밀 데이터 링크 → overview/#confidential-data-management 앵커로 변경",
         "L163: 인증 방법 강화 링크 → getting-started/#register-authentication-information으로 변경 (console-guide.md 삭제 대응)"
       ],
       "resolvedBy": "박선영",
-      "resolvedAt": "2026-12-02T10:00:00.000Z"
+      "resolvedAt": "2026-12-02T10:00:00.000Z",
+      "mergedAt": "2026-12-02T02:01:42Z"
     }
   ]
 }
