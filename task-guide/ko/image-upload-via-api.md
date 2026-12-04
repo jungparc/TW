@@ -4,7 +4,7 @@
 
 이미지는 운영체제와 애플리케이션을 담은 가상 디스크로, 인스턴스의 루트 블록 스토리지를 생성하는 데 사용됩니다. Image는 이 이미지를 생성하고 관리하는 서비스로, 이미지 유형에는 NHN Cloud가 제공하는 공용 이미지와 사용자가 만든 개인 이미지가 있습니다.
 
-온프레미스나 다른 클라우드에서 쓰던 가상 머신 이미지를 NHN Cloud로 가져와야 할 때가 있습니다. 이 작업은 콘솔에서 지원하지 않으며, Image API로만 할 수 있습니다. 빈 이미지를 먼저 만든 다음 그 이미지에 파일을 올리는 두 단계로 진행되며, 등록이 끝나면 콘솔의 개인 이미지와 같은 방식으로 인스턴스를 생성할 수 있습니다.
+온프레미스나 다른 클라우드에서 쓰던 가상 머신 이미지를 NHN Cloud에서 사용하려면 이미지 파일을 직접 등록해야 합니다. 이미지 파일 등록은 콘솔에서 지원하지 않으며, Image API로만 할 수 있습니다. 등록은 빈 이미지를 먼저 만든 다음 그 이미지에 파일을 올리는 두 단계로 진행합니다. 등록한 이미지는 인스턴스로 만든 개인 이미지와 같은 방식으로 인스턴스 생성에 사용할 수 있습니다.
 
 여기에서는 qcow2 형식의 이미지 파일을 Image API로 등록하고, 콘솔에서 인스턴스 생성에 필요한 이미지 속성을 설정한 다음, 등록한 이미지로 인스턴스를 생성해 정상적으로 부팅되는지 확인하는 방법을 살펴봅니다.
 
@@ -31,7 +31,7 @@
     | 시리얼 콘솔 | 커널 옵션에 `console=tty0 console=ttyS0,115200n8` 추가 | 콘솔의 **시리얼 콘솔 연결**과 **로그 보기** 기능이 동작하는 데 필요합니다. 부트로더(GRUB) 설정의 커널 옵션에 추가합니다. |
     | machine-id | 초기화 | 같은 이미지로 만든 인스턴스끼리 machine-id가 중복되지 않도록 비워 둡니다. 절차는 [Linux machine-id 초기화 가이드](https://docs.nhncloud.com/ko/Compute/Image/ko/console-guide/#guide-for-initialization-of-linux-machine-id)를 참고하세요. |
 - API 호출을 위해 `curl`이 설치된 터미널 환경이 필요합니다.
-- 등록한 이미지로 인스턴스를 생성해 확인하려면 인스턴스에 연결할 VPC와 서브넷, 키페어가 필요합니다. 기본 인프라 서비스를 처음 사용한다면 [Instance 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Compute/Instance/ko/console-guide/)를 참고하세요.
+- 등록한 이미지로 인스턴스를 생성해 확인하려면 인스턴스에 연결할 VPC와 서브넷, 키페어가 필요합니다. 기본 인프라 서비스를 처음 사용한다면 [Instance 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Compute/Instance/ko/console-guide/#create-instances)를 참고하세요.
 
 ## 토큰 발급하기
 
@@ -62,7 +62,7 @@ Image API를 호출할 때마다 요청 헤더에 IaaS 토큰을 넣어야 합�
       }'
     ```
 
-    - `{user_access_key_id}`, `{secret_access_key}`: 콘솔 오른쪽 상단 계정 메뉴의 **API 보안 설정**에서 생성한 User Access Key ID와 Secret Access Key
+    - `{user_access_key_id}`, `{secret_access_key}`: 콘솔 왼쪽 위 사이드 메뉴의 **유저 메뉴 > 역할 및 관리 > API 보안 설정**에서 생성한 User Access Key ID와 Secret Access Key
     - `{instance_appkey}`: **Compute > Instance** 화면의 **URL & Appkey** 창에서 확인한 Instance 서비스의 Appkey
 
     > [!NOTE]
@@ -167,7 +167,7 @@ Image API를 호출할 때마다 요청 헤더에 IaaS 토큰을 넣어야 합�
 
 등록한 이미지가 실제로 부팅되는지는 인스턴스를 만들어 봐야 알 수 있습니다. 인스턴스 생성은 콘솔에서 진행합니다.
 
-1. **Compute > Instance**에서 **인스턴스 생성**을 클릭하세요.
+1. **Compute > Instance**에서 **+ 인스턴스 생성**을 클릭하세요.
 
 2. **인스턴스 템플릿**은 기본값인 **사용 안 함**, **OS 설정**은 기본값인 **신규 생성 및 설정**으로 둡니다.
 
@@ -192,7 +192,7 @@ Image API를 호출할 때마다 요청 헤더에 IaaS 토큰을 넣어야 합�
 
 ## 응용하기
 
-- **Windows 이미지 등록**: `os_type`을 `windows`, `min_disk`를 50 이상으로 지정하며 U2 타입은 사용할 수 없습니다. 자세한 내용은 [Instance API 가이드의 인스턴스 생성하기](https://docs.nhncloud.com/ko/Compute/Instance/ko/public-api/#create-instance)를 참고하세요.
+- **Windows 이미지 등록**: `os_type`을 `windows`로 지정하며, 블록 스토리지 크기와 인스턴스 타입에 제약이 있습니다. 자세한 내용은 [Instance API 가이드의 인스턴스 생성하기](https://docs.nhncloud.com/ko/Compute/Instance/ko/public-api/#create-instance)를 참고하세요.
 - **API로 이미지 속성 수정**: 이름, 최소 블록 스토리지, 사용자 스크립트 기능 등은 이미지 수정 API로도 바꿀 수 있습니다. 자세한 내용은 [Image API 가이드의 이미지 수정](https://docs.nhncloud.com/ko/Compute/Image/ko/public-api/#modify-image)을 참고하세요.
 - **공공기관용으로 이미지 이전**: 이미지 다운로드 API로 파일을 내려받아 NHN Cloud(공공기관용)에 이 가이드의 절차대로 등록합니다. 파일을 내려받는 방법은 [Image API 가이드의 이미지 다운로드](https://docs.nhncloud.com/ko/Compute/Image/ko/public-api/#download-image)를 참고하세요.
 
