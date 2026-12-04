@@ -4,32 +4,32 @@
       "updateId": "ghe-Monitoring-Cloud-Monitoring-1795473729339",
       "guide": "task-guide/ko/cloud-monitoring-alarm-policy.md",
       "resolution": "no-change",
-      "reason": "대시보드에서 확인 완료 (수정 불필요)",
-      "resolvedBy": "대시보드",
+      "reason": "ëìë³´ëìì íì¸ ìë£ (ìì  ë¶íì)",
+      "resolvedBy": "ëìë³´ë",
       "resolvedAt": "2026-11-24T00:08:24.283Z"
     },
     {
       "updateId": "ghe-Security-Groups-1795564299786",
       "guide": "task-guide/ko/security-groups-rule-design.md",
       "resolution": "no-change",
-      "reason": "대시보드에서 확인 완료 (수정 불필요)",
-      "resolvedBy": "대시보드",
+      "reason": "ëìë³´ëìì íì¸ ìë£ (ìì  ë¶íì)",
+      "resolvedBy": "ëìë³´ë",
       "resolvedAt": "2026-11-25T05:56:37.348Z"
     },
     {
       "updateId": "ghe-Compute-Instance-1795564282359",
       "guide": "task-guide/ko/security-groups-rule-design.md",
       "resolution": "no-change",
-      "reason": "대시보드에서 확인 완료 (수정 불필요)",
-      "resolvedBy": "대시보드",
+      "reason": "ëìë³´ëìì íì¸ ìë£ (ìì  ë¶íì)",
+      "resolvedBy": "ëìë³´ë",
       "resolvedAt": "2026-11-25T06:25:13.455Z"
     },
     {
       "updateId": "ghe-Floating-IP-1795564287869",
       "guide": "task-guide/ko/l7-load-balancer-configuration.md",
       "resolution": "no-change",
-      "reason": "대시보드에서 확인 완료 (수정 불필요)",
-      "resolvedBy": "대시보드",
+      "reason": "ëìë³´ëìì íì¸ ìë£ (ìì  ë¶íì)",
+      "resolvedBy": "ëìë³´ë",
       "resolvedAt": "2026-11-27T00:30:12.949Z"
     },
     {
@@ -38,11 +38,11 @@
       "resolution": "committed",
       "commitSha": "5d62aa5",
       "changes": [
-        "L133: X-Forwarded 헤더 설정 → 헤더 설정 (UI 라벨 변경)",
-        "L133: 활성화/비활성화 → 추가/삭제 (목록 방식 UI 반영)",
-        "L135~139: 표에 헤더 값 열 추가, 헤더 순서 콘솔 UI에 맞춤"
+        "L133: X-Forwarded í¤ë ì¤ì  â í¤ë ì¤ì  (UI ë¼ë²¨ ë³ê²½)",
+        "L133: íì±í/ë¹íì±í â ì¶ê°/ì­ì  (ëª©ë¡ ë°©ì UI ë°ì)",
+        "L135~139: íì í¤ë ê° ì´ ì¶ê°, í¤ë ìì ì½ì UIì ë§ì¶¤"
       ],
-      "resolvedBy": "박선영",
+      "resolvedBy": "ë°ì ì",
       "resolvedAt": "2026-11-27T10:00:00.000Z"
     },
     {
@@ -53,13 +53,21 @@
       "prUrl": "https://github.com/TOAST-DOCS/TW/pull/161",
       "prStatus": "merged",
       "changes": [
-        "L161: 비대칭 키 링크 → api-guide-v1.3/#asymmetric-key 앵커로 변경",
-        "L162: 기밀 데이터 링크 → overview/#confidential-data-management 앵커로 변경",
-        "L163: 인증 방법 강화 링크 → getting-started/#register-authentication-information으로 변경 (console-guide.md 삭제 대응)"
+        "L161: ë¹ëì¹­ í¤ ë§í¬ â api-guide-v1.3/#asymmetric-key ìµì»¤ë¡ ë³ê²½",
+        "L162: ê¸°ë° ë°ì´í° ë§í¬ â overview/#confidential-data-management ìµì»¤ë¡ ë³ê²½",
+        "L163: ì¸ì¦ ë°©ë² ê°í ë§í¬ â getting-started/#register-authentication-informationì¼ë¡ ë³ê²½ (console-guide.md ì­ì  ëì)"
       ],
-      "resolvedBy": "박선영",
+      "resolvedBy": "ë°ì ì",
       "resolvedAt": "2026-12-02T10:00:00.000Z",
       "mergedAt": "2026-12-02T02:01:42Z"
+    },
+    {
+      "updateId": "ghe-Network-Load-Balancer-1796261388960",
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "resolution": "no-change",
+      "reason": "대시보드에서 확인 완료 (수정 불필요)",
+      "resolvedBy": "대시보드",
+      "resolvedAt": "2026-12-04T06:10:36.819Z"
     }
   ]
 }
