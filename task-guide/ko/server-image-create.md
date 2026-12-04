@@ -48,7 +48,7 @@
 
 ## 만든 이미지로 인스턴스 생성하기
 
-1. **Compute > Instance**에서 **인스턴스 생성**을 클릭하세요.
+1. **Compute > Instance**에서 **+ 인스턴스 생성**을 클릭하세요.
 
 2. **인스턴스 템플릿**은 기본값인 **사용 안 함**, **OS 설정**은 기본값인 **신규 생성 및 설정**으로 둡니다.
 
@@ -77,7 +77,7 @@
 
 - **다른 리전이나 다른 프로젝트에서 사용**: **다른 리전으로 복제**나 **다른 프로젝트로 공유**로 이미지를 다른 리전과 프로젝트에서 사용합니다. 자세한 내용은 [Image 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Compute/Image/ko/console-guide/#copy-to-another-region)를 참고하세요.
 - **추가 블록 스토리지의 데이터 보관**: 이미지는 루트 블록 스토리지만 포함하므로 추가 블록 스토리지는 스냅숏으로 따로 보관합니다. 자세한 내용은 [Block Storage 콘솔 사용 가이드의 스냅숏 생성](https://docs.nhncloud.com/ko/Storage/Block%20Storage/ko/console-guide/#create-snapshots)을 참고하세요.
-- **외부에서 만든 이미지 가져오기**: 외부에서 만든 이미지 파일은 콘솔에서는 업로드할 수 없고 Image API로만 등록할 수 있습니다. 자세한 내용은 [Image API 가이드](https://docs.nhncloud.com/ko/Compute/Image/ko/public-api/)를 참고하세요.
+- **외부에서 만든 이미지 가져오기**: 외부에서 만든 이미지 파일은 콘솔에서는 업로드할 수 없고 Image API로만 등록할 수 있습니다. 자세한 내용은 [Image API로 외부 이미지 파일 등록하기](image-upload-via-api.md)를 참고하세요.
 
 ## 리소스 정리하기
 
