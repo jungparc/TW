@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T00:48:25.081Z",
+  "fetchedAt": "2026-12-08T22:57:38.923Z",
   "tasks": [
     {
       "id": "4434363253873237114",
       "title": "[Troubleshooting] CDN 인증서 발급·갱신에 실패합니다",
       "type": "Troubleshooting",
-      "stage": "파트피어리뷰",
+      "stage": "완료",
       "status": "registered",
       "assignees": [
         "이종민"
@@ -15,7 +15,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-10-02",
-      "updatedAt": "2026-11-13"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "4422947267683526923",
@@ -191,7 +191,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-10-15",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "4443792088302983662",
