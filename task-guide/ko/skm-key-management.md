@@ -17,6 +17,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 - API를 호출할 클라이언트의 IPv4 주소를 미리 파악합니다. Secure Key Manager는 등록된 IP에서만 API 호출을 허용하므로, 호출 환경의 공인 IP를 알고 있어야 합니다.
 - API 호출을 위해 `curl`이 설치된 터미널 환경이 필요합니다.
 
+{% stepper %}
+
+{% step %}
 ### 키 저장소 생성하기
 
 키 저장소는 암호화 키와 접근 제어 정보를 묶어서 관리하는 단위입니다. 키를 등록하기 전에 먼저 키 저장소를 만들어야 합니다.
@@ -33,6 +36,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 
 4. **추가**를 클릭하세요.
 
+{% endstep %}
+
+{% step %}
 ### 접근 제어 설정하기
 
 키 저장소를 만들었으면, API를 호출할 클라이언트의 IP 주소를 등록해야 합니다. 등록되지 않은 IP에서는 Secure Key Manager API를 호출할 수 없으므로 이 단계를 생략하면 이후 API 호출이 거부됩니다.
@@ -51,6 +57,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 
 > [!NOTE]
 > 여러 IP를 한꺼번에 등록하려면 **IPv4 주소 대량 등록** 버튼을 사용하세요.
+{% endstep %}
+
+{% endstepper %}
 
 ## 대칭 키 등록하기
 
@@ -86,6 +95,9 @@ Secure Key Manager는 NHN Cloud에서 제공하는 키 관리 서비스입니다
 
 등록한 대칭 키의 아이디, Appkey, User Access Key 토큰을 사용해 Secure Key Manager API로 데이터를 암호화하고 복호화합니다.
 
+{% stepper %}
+
+{% step %}
 ### 암호화 요청
 
 다음 curl 예시에서 `{appkey}`는 Secure Key Manager Appkey, `{keyid}`는 키 상세 정보에서 확인한 키 아이디, `{access_token}`은 User Access Key 토큰, `{plaintext}`는 암호화할 원본 텍스트로 교체하세요.
@@ -115,6 +127,9 @@ curl -X POST "https://api-keymanager.nhncloudservice.com/keymanager/v1.3/appkey/
 }
 ```
 
+{% endstep %}
+
+{% step %}
 ### 복호화 요청
 
 암호화 응답에서 받은 `ciphertext` 값을 그대로 요청 본문에 넣으면 원본 텍스트를 복원할 수 있습니다.
@@ -146,6 +161,9 @@ curl -X POST "https://api-keymanager.nhncloudservice.com/keymanager/v1.3/appkey/
 
 > [!NOTE]
 > Secure Key Manager API의 전체 엔드포인트와 파라미터 명세는 [Secure Key Manager API v1.3 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/)를 참고하세요. 다른 버전의 API 가이드와 인증 방법은 **사전 준비하기**를 참고하세요.
+{% endstep %}
+
+{% endstepper %}
 
 ## 동작 확인하기
 
@@ -158,9 +176,9 @@ API 호출이 정상적으로 동작하는지 다음 순서로 확인합니다.
 
 ## 응용하기
 
-- **비대칭 키로 서명·검증**: 데이터 무결성을 보장해야 하는 경우, 비대칭 키(RSA2048)를 등록하고 서명·검증 API를 사용합니다(245Byte 이하). 대칭 키 등록과 같은 절차이며, 키 추가 시 유형을 **비대칭 키**로 선택합니다. 자세한 내용은 [Secure Key Manager API v1.3 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/)를 참고하세요.
-- **기밀 데이터 저장**: 애플리케이션이 사용하는 민감 정보를 Secure Key Manager에 저장하고 API로 조회하면, 코드나 설정 파일에 평문으로 넣지 않아도 됩니다. 키 추가 시 유형을 **기밀 데이터**로 선택하고 저장할 텍스트를 입력합니다. 자세한 내용은 [Secure Key Manager 사용자 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/overview/)를 참고하세요.
-- **인증 방법 강화**: IPv4 주소 외에 **클라이언트 인증서**를 추가하고 인증 방식 결합을 **모두 통과(AND)**로 설정하면, IP 위조만으로는 접근할 수 없는 이중 인증 환경을 구성할 수 있습니다. 자세한 내용은 [Secure Key Manager 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/console-guide/)를 참고하세요.
+- **비대칭 키로 서명·검증**: 데이터 무결성을 보장해야 하는 경우, 비대칭 키(RSA2048)를 등록하고 서명·검증 API를 사용합니다(245Byte 이하). 대칭 키 등록과 같은 절차이며, 키 추가 시 유형을 **비대칭 키**로 선택합니다. 자세한 내용은 [비대칭 키](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/api-guide-v1.3/#asymmetric-key)를 참고하세요.
+- **기밀 데이터 저장**: 애플리케이션이 사용하는 민감 정보를 Secure Key Manager에 저장하고 API로 조회하면, 코드나 설정 파일에 평문으로 넣지 않아도 됩니다. 키 추가 시 유형을 **기밀 데이터**로 선택하고 저장할 텍스트를 입력합니다. 자세한 내용은 [기밀 데이터 관리](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/overview/#confidential-data-management)를 참고하세요.
+- **인증 방법 강화**: IPv4 주소 외에 **클라이언트 인증서**를 추가하고 인증 방식 결합을 **모두 통과(AND)**로 설정하면, IP 위조만으로는 접근할 수 없는 이중 인증 환경을 구성할 수 있습니다. 자세한 내용은 [인증 정보 등록](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#register-authentication-information)을 참고하세요.
 
 ## 리소스 정리하기
 

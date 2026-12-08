@@ -1,102 +1,59 @@
-<svg width="780" height="886" viewBox="0 0 780 886" xmlns="http://www.w3.org/2000/svg" role="img">
-<title>Gamebase 미소비 결제 건 조회·재처리 흐름</title>
-<desc>앱 실행 또는 운영 도구에서 미소비 결제 목록을 조회합니다. 미소비 건이 없으면 처리가 필요 없고, 있으면 각 건을 순회합니다. paymentSeq가 게임 DB에 이미 있으면 이미 지급된 건이므로 바로 Consume API를 호출하고, 없으면 Payment Transaction 조회로 유효성을 확인한 뒤 아이템을 지급하고 DB에 기록한 다음 Consume API를 호출합니다. 모든 건을 처리한 뒤에는 미소비 목록을 재조회해 확인합니다.</desc>
-
-<defs>
-  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M2 1L8 5L2 9" fill="none" stroke="#444444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  </marker>
-</defs>
-
-<!-- 페이지 배경 -->
-<rect x="0" y="0" width="780" height="886" fill="#FCFCFC"/>
-
-<!-- N1: 시작 (흰색 알약형) -->
-<g>
-  <rect x="290" y="24" width="220" height="44" rx="22" fill="#FFFFFF" stroke="#D9D9D9"/>
-  <text x="400" y="46" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#191919">🖥️ 앱 실행 또는 운영 도구</text>
-</g>
-<line x1="400" y1="68" x2="400" y2="104" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-<!-- N2: 미소비 결제 목록 조회 (흰색 카드) -->
-<g>
-  <rect x="290" y="104" width="220" height="44" rx="8" fill="#FFFFFF" stroke="#D9D9D9"/>
-  <text x="400" y="126" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#191919">📋 미소비 결제 목록 조회</text>
-</g>
-<line x1="400" y1="148" x2="400" y2="168" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-<!-- D1: 미소비 건이 있는가? (연한 파랑 다이아몬드) -->
-<g>
-  <polygon points="400,168 540,224 400,280 260,224" fill="#E7F2FE" stroke="#B8DCFB"/>
-  <text x="400" y="217" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">미소비 건이</text>
-  <text x="400" y="233" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">있는가?</text>
-</g>
-
-<!-- 분기: 없음 -> 정상 종료 -->
-<line x1="260" y1="224" x2="240" y2="224" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="215" y="212" text-anchor="middle" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#646464">없음</text>
-<g>
-  <rect x="40" y="199" width="190" height="50" rx="25" fill="#FFFFFF" stroke="#B0B0B0" stroke-dasharray="4 3"/>
-  <text x="135" y="224" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">✅ 정상, 처리 불필요</text>
-</g>
-
-<!-- 분기: 있음 -> 각 건 순회 -->
-<line x1="400" y1="280" x2="400" y2="324" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="416" y="306" text-anchor="start" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#646464">있음</text>
-
-<!-- N3: 각 미소비 건 순회 (점선 테두리, 반복 구간 표시) -->
-<g>
-  <rect x="290" y="324" width="220" height="44" rx="8" fill="#FFFFFF" stroke="#191919" stroke-dasharray="4 3"/>
-  <text x="400" y="346" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#191919">🔁 각 미소비 건 순회</text>
-</g>
-<line x1="400" y1="368" x2="400" y2="390" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-<!-- D2: paymentSeq가 DB에 있는가? (연한 파랑 다이아몬드) -->
-<g>
-  <polygon points="400,390 560,454 400,518 240,454" fill="#E7F2FE" stroke="#B8DCFB"/>
-  <text x="400" y="447" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">paymentSeq가</text>
-  <text x="400" y="463" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">DB에 있는가?</text>
-</g>
-
-<!-- 분기: 있음(이미 지급) -> 오른쪽 채널을 돌아 Consume API 호출로 -->
-<path d="M560 454 L660 454 L660 750 L512 750" fill="none" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="568" y="444" text-anchor="start" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#646464">있음, 이미 지급</text>
-
-<!-- 분기: 없음(미지급) -> 유효성 확인 -->
-<line x1="400" y1="518" x2="400" y2="560" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="416" y="542" text-anchor="start" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#646464">없음, 미지급</text>
-
-<!-- N4: Payment Transaction 조회로 유효성 확인 (흰색 카드) -->
-<g>
-  <rect x="250" y="560" width="300" height="48" rx="8" fill="#FFFFFF" stroke="#D9D9D9"/>
-  <text x="400" y="584" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">🔎 Payment Transaction 조회로 유효성 확인</text>
-</g>
-<line x1="400" y1="608" x2="400" y2="648" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-<!-- N5: 아이템 지급 및 DB 기록 (파랑, 상태 변경 핵심 단계) -->
-<g>
-  <rect x="290" y="648" width="220" height="44" rx="8" fill="#054283"/>
-  <text x="400" y="670" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">🎁 아이템 지급 및 DB 기록</text>
-</g>
-<line x1="400" y1="692" x2="400" y2="728" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-<!-- N6: Consume API 호출 (파랑, 상태 변경 핵심 단계) -->
-<g>
-  <rect x="290" y="728" width="220" height="44" rx="8" fill="#054283"/>
-  <text x="400" y="750" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">☑️ Consume API 호출</text>
-</g>
-
-<!-- 되돌아가는 화살표: Consume 호출 -> 각 건 순회(다음 건) -->
-<path d="M290 750 L110 750 L110 346 L288 346" fill="none" stroke="#8A8A8A" stroke-width="1.5" stroke-dasharray="2 3" marker-end="url(#arrow)"/>
-
-<!-- 종료 화살표: 전부 처리 -> 재조회 확인 -->
-<line x1="400" y1="772" x2="400" y2="806" stroke="#444444" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="416" y="794" text-anchor="start" font-family="Pretendard, -apple-system, sans-serif" font-size="12" fill="#646464">전부 처리</text>
-
-<!-- N7: 미소비 목록 재조회로 확인 (흰색 알약형, 종료) -->
-<g>
-  <rect x="270" y="806" width="260" height="50" rx="25" fill="#FFFFFF" stroke="#D9D9D9"/>
-  <text x="400" y="831" text-anchor="middle" dominant-baseline="central" font-family="Pretendard, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#191919">🔍 미소비 목록 재조회로 확인</text>
-</g>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" font-family="'Pretendard', sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">게임 클라이언트, 게임 서버, Gamebase가 미소비 결제 건을 조회하고 재처리하는 순서</title>
+  <desc id="desc">게임 클라이언트는 SDK로, 게임 서버는 Server API로 Gamebase에서 미소비 목록을 조회합니다. 클라이언트는 paymentSeq와 purchaseToken을 게임 서버에 전달하고, 게임 서버는 결제 내역을 검증한 뒤 아이템을 지급하고 DB에 기록한 다음 Consume API로 소비 처리를 완료합니다.</desc>
+  <rect width="600" height="600" fill="#F7F7F7"/>
+  <!-- 상단 참가자 -->
+  <circle cx="70" cy="50" r="26" fill="#FFFFFF"/>
+  <g transform="translate(52.6, 32.6) scale(0.6)"><circle cx="29" cy="17" r="10" fill="#C8CCD4"/><path fill-rule="evenodd" clip-rule="evenodd" d="M50 50C50 37.2174 40.598 29 29 29C17.402 29 8 37.2174 8 50H50Z" fill="#C8CCD4"/></g>
+  <text x="70" y="96" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#2D2D2D">게임 클라이언트</text>
+  <rect x="240" y="30" width="120" height="40" rx="6" fill="#646464"/>
+  <text x="300" y="50" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#FFFFFF">게임 서버</text>
+  <circle cx="530" cy="50" r="26" fill="#FFFFFF"/>
+  <g transform="translate(510, 30)"><path fill-rule="evenodd" clip-rule="evenodd" d="M22 7H18V15H22V7ZM29.2625 33C34.0895 33 38 28.968 38 24C38 19.143 34.259 15.1845 29.582 15.0105L10.7375 15C5.912 15 2 19.032 2 24C2 28.968 5.912 33 10.7375 33C12.9725 33 15.011 32.1315 16.556 30.7095C18.464 28.9545 21.4145 28.809 23.381 30.6525C24.9335 32.1075 26.996 33 29.2625 33ZM12 21H10V23H8V25H10V27H12V25H14V23H12V21ZM29 21C30.6569 21 32 22.3431 32 24C32 25.6569 30.6569 27 29 27C27.3431 27 26 25.6569 26 24C26 22.3431 27.3431 21 29 21ZM30 23H28V25H30V23Z" fill="#125DE6"/></g>
+  <text x="530" y="96" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#2D2D2D">Gamebase</text>
+  <!-- 라이프라인 -->
+  <line x1="70" y1="112" x2="70" y2="550" stroke="#DCDCDC" stroke-width="1" stroke-dasharray="6,4"/>
+  <line x1="300" y1="112" x2="300" y2="550" stroke="#DCDCDC" stroke-width="1" stroke-dasharray="6,4"/>
+  <line x1="530" y1="112" x2="530" y2="550" stroke="#DCDCDC" stroke-width="1" stroke-dasharray="6,4"/>
+  <!-- 단계 -->
+  <!-- 1 미소비 목록 조회 (SDK) -->
+  <path d="M 70 170 L 523 170" fill="none" stroke="#8B8B8B" stroke-width="1.5"/>
+  <polygon points="530,170 522,166 522,174" fill="#8B8B8B"/>
+  <rect x="220.9" y="137" width="158.2" height="22" fill="#F7F7F7"/>
+  <circle cx="233.9" cy="148" r="9" fill="#2D2D2D"/>
+  <text x="233.9" y="148" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">1</text>
+  <text x="248.9" y="148" dominant-baseline="central" font-size="12" fill="#444444">미소비 목록 조회 (SDK)</text>
+  <!-- 2 미소비 목록 조회 (Server API) -->
+  <path d="M 300 240 L 523 240" fill="none" stroke="#8B8B8B" stroke-width="1.5"/>
+  <polygon points="530,240 522,236 522,244" fill="#8B8B8B"/>
+  <circle cx="326.7" cy="218" r="9" fill="#2D2D2D"/>
+  <text x="326.7" y="218" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">2</text>
+  <text x="341.7" y="218" dominant-baseline="central" font-size="12" fill="#444444">미소비 목록 조회 (Server API)</text>
+  <!-- 3 paymentSeq · purchaseToken 전달 -->
+  <path d="M 70 310 L 293 310" fill="none" stroke="#8B8B8B" stroke-width="1.5"/>
+  <polygon points="300,310 292,306 292,314" fill="#8B8B8B"/>
+  <circle cx="85.6" cy="288" r="9" fill="#2D2D2D"/>
+  <text x="85.6" y="288" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="100.6" y="288" dominant-baseline="central" font-size="12" fill="#444444">paymentSeq · purchaseToken 전달</text>
+  <!-- 4 결제 내역 검증 -->
+  <path d="M 300 380 L 523 380" fill="none" stroke="#8B8B8B" stroke-width="1.5"/>
+  <polygon points="530,380 522,376 522,384" fill="#8B8B8B"/>
+  <circle cx="372.6" cy="358" r="9" fill="#2D2D2D"/>
+  <text x="372.6" y="358" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">4</text>
+  <text x="387.6" y="358" dominant-baseline="central" font-size="12" fill="#444444">결제 내역 검증</text>
+  <!-- 5 아이템 지급 · DB 기록 -->
+  <rect x="220.0" y="432.0" width="160" height="36" rx="6" fill="#E7F2FF" stroke="#125DE6" stroke-width="1"/>
+  <text x="300" y="450" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#2D2D2D">아이템 지급 · DB 기록</text>
+  <circle cx="200.0" cy="450" r="9" fill="#2D2D2D"/>
+  <text x="200.0" y="450" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">5</text>
+  <!-- 6 소비 처리 (Consume API) -->
+  <path d="M 300 520 L 523 520" fill="none" stroke="#8B8B8B" stroke-width="1.5"/>
+  <polygon points="530,520 522,516 522,524" fill="#8B8B8B"/>
+  <circle cx="343.1" cy="498" r="9" fill="#2D2D2D"/>
+  <text x="343.1" y="498" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">6</text>
+  <text x="358.1" y="498" dominant-baseline="central" font-size="12" fill="#444444">소비 처리 (Consume API)</text>
+  <!-- 하단 참가자 라벨 -->
+  <text x="70" y="572" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#2D2D2D">게임 클라이언트</text>
+  <text x="300" y="572" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#2D2D2D">게임 서버</text>
+  <text x="530" y="572" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#2D2D2D">Gamebase</text>
 </svg>

@@ -15,8 +15,8 @@ Object Storage는 데이터를 오브젝트 단위로 저장하는 스토리지 
 ## 사전 준비하기
 
 - NHN Cloud 콘솔에서 Object Storage 서비스가 활성화되어 있어야 합니다.
-- 설정할 컨테이너와 요청해 볼 오브젝트를 준비합니다. 컨테이너가 없다면 **Storage > Object Storage**에서 **+ 컨테이너 생성**을 클릭해 만들고, 컨테이너 **이름**을 클릭해 들어간 뒤 **객체 업로드**로 이미지나 텍스트 파일 하나를 올립니다. 자세한 내용은 Object Storage 콘솔 사용 가이드의 [컨테이너 생성](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/console-guide/#create-container)과 [오브젝트 관리](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/console-guide/#manage-object)를 참고하세요.
-- 컨테이너의 접근 정책을 확인합니다. 이 가이드는 로그인 없이 오브젝트를 읽을 수 있는 **PUBLIC** 컨테이너를 기준으로 합니다. PRIVATE 컨테이너는 스크립트가 요청할 때마다 인증 토큰을 함께 보내야 합니다. 접근 정책을 바꾸는 방법은 [접근 정책 설정 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/)를 참고하세요.
+- 설정할 컨테이너와 요청해 볼 오브젝트를 준비합니다. 컨테이너가 없다면 **Storage > Object Storage**에서 **+ 컨테이너 생성**을 클릭해 만들고, 컨테이너 **이름**을 클릭해 들어간 뒤 **객체 업로드**로 이미지나 텍스트 파일 하나를 올립니다. 자세한 내용은 Object Storage 콘솔 사용 가이드의 [컨테이너 생성](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/console-guide/#create-container)과 [오브젝트 업로드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/console-guide/#upload-object)를 참고하세요.
+- 컨테이너의 접근 정책을 확인합니다. 이 가이드는 로그인 없이 오브젝트를 읽을 수 있는 **PUBLIC** 컨테이너를 기준으로 합니다. PRIVATE 컨테이너는 스크립트가 요청할 때마다 인증 토큰을 함께 보내야 합니다. 접근 정책을 바꾸는 방법은 [접근 정책 설정 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/#role-based-access-console)를 참고하세요.
 - 허용할 웹사이트의 주소를 확인합니다. 주소는 `https://app.example.com`이나 `http://localhost:8000`과 같은 형식으로 사용합니다. 스크립트를 실행할 웹사이트가 아직 없다면 「동작 확인하기」의 샘플 페이지를 로컬 웹 서버로 띄워 확인할 수 있습니다. 이 경우 허용할 웹사이트 주소로 `http://localhost:8000`을 등록합니다.
 
 ## CORS 허용 출처 등록하기
@@ -100,13 +100,13 @@ Object Storage는 데이터를 오브젝트 단위로 저장하는 스토리지 
     | --- | --- | --- |
     | `No 'Access-Control-Allow-Origin' header is present on the requested resource` | CORS | 스크립트가 실행되는 주소가 프로토콜과 포트까지 등록한 허용 출처와 정확히 일치하는지 확인합니다 |
     | `401 Unauthorized` | 접근 정책 | 컨테이너가 PRIVATE이라면 유효한 토큰을 함께 보냈는지 확인합니다 |
-    | `403 Forbidden` | 접근 정책 | 역할 기반 접근 정책을 사용한다면 수행하려는 작업에 맞는 권한(`Read`/`Write`)이 선택되어 있는지 확인합니다 |
+    | `403 Forbidden` | 접근 정책 | 역할 기반 접근 정책을 사용한다면 수행하려는 작업에 맞는 권한(`Read`/`Write`/`View`)이 선택되어 있는지 확인합니다 |
 
 ## 응용하기
 
-- **오브젝트 하나만 한시적으로 공개**: 접근 제어는 모두 컨테이너 단위로 걸리므로, 특정 오브젝트 하나만 열어 주려면 컨테이너를 열지 말고 서명된 URL을 사용합니다. 유효 기간이 지나면 자동으로 만료되어 공유용으로 적합합니다. 자세한 내용은 [서명된 URL 사용 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/presigned-url-guide/)를 참고하세요.
-- **콘솔 대신 API로 설정**: 컨테이너를 여러 개 운영한다면 API로 같은 설정을 한 번에 적용할 수 있습니다. CORS는 `X-Container-Meta-Access-Control-Allow-Origin` 헤더로 지정하며, 콘솔과 달리 허용 출처는 공백으로 구분합니다. 컨테이너 정책의 `cors` 키를 사용하면 프리플라이트 응답 캐시 시간(`max_age`)과 브라우저에 노출할 응답 헤더(`expose_headers`)까지 지정할 수 있습니다. 자세한 내용은 [API 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/api-guide/#set-container-cors-policy)를 참고하세요.
-- **접근 위치를 IP로 제한**: 사내 도구나 배포 서버처럼 접근하는 위치가 고정되어 있다면 컨테이너에 IP ACL을 걸어 그 밖의 요청을 거부할 수 있습니다. 접근 정책과 IP ACL을 함께 설정하면 두 조건을 모두 충족해야 하므로, 불특정 다수가 브라우저로 접속하는 서비스에는 맞지 않습니다. 자세한 내용은 [접근 정책 설정 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/)를 참고하세요.
+- **오브젝트 하나만 한시적으로 공개**: 컨테이너 전체를 공개하지 않고 서명된 URL로 특정 오브젝트만 유효 기간 동안 공유할 수 있습니다. 자세한 내용은 [서명된 URL 사용 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/presigned-url-guide/)를 참고하세요.
+- **콘솔 대신 API로 설정**: 컨테이너를 여러 개 운영한다면 API로 동일한 CORS 설정을 한 번에 적용할 수 있습니다. 자세한 내용은 [API 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/api-guide/#set-container-cors-policy)를 참고하세요.
+- **접근 위치를 IP로 제한**: 접근하는 위치가 고정되어 있다면 컨테이너에 IP ACL을 설정해 그 밖의 접근을 제한할 수 있습니다. 자세한 내용은 [접근 정책 설정 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/#ip-based-access-policies)를 참고하세요.
 
 ## 리소스 정리하기
 
@@ -119,7 +119,7 @@ Object Storage는 데이터를 오브젝트 단위로 저장하는 스토리지 
 3. 실습용으로 컨테이너를 새로 만들었다면 **컨테이너 비우기**로 오브젝트를 삭제한 다음 **컨테이너 삭제**를 클릭하세요.
 
     > [!WARNING]
-    > 컨테이너 비우기를 실행하면 컨테이너에 저장된 모든 오브젝트가 삭제되며 복구할 수 없습니다.
+    > 삭제한 오브젝트는 복구할 수 없습니다.
 
 ## 용어 알아보기
 
@@ -131,4 +131,3 @@ Object Storage는 데이터를 오브젝트 단위로 저장하는 스토리지 
 | 토큰 | API와 상호 작용을 위해 사용자를 인증하고 권한을 부여하는 데 사용되는 식별 정보 |
 | 출처 | 주소에서 프로토콜과 호스트, 포트만 떼어 낸 부분. 셋 중 하나라도 다르면 다른 출처가 됨 |
 | 교차 출처 리소스 공유(CORS) | 다른 출처에서 실행되는 스크립트가 응답을 읽을 수 있도록 서버가 허용하는 방식 |
-| 프리플라이트 | 브라우저가 다른 출처로 본 요청을 보내기 전에 허용 여부를 먼저 확인하는 `OPTIONS` 요청 |
