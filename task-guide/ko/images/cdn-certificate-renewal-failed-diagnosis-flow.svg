@@ -75,7 +75,7 @@
 <text x="340.0" y="812" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#444444">아니오</text>
 <rect x="370" y="800.0" width="210" height="44" rx="6" fill="#125DE6"/>
 <text x="475.0" y="814.0" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#FFFFFF">원인 6</text>
-<text x="475.0" y="830.0" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#FFFFFF">고객 센터에 문의</text>
+<text x="475.0" y="830.0" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#FFFFFF">고객지원에 문의</text>
 <line x1="190" y1="872" x2="190" y2="912" stroke="#8B8B8B" stroke-width="1.5" marker-end="url(#arrow-default)"/>
 <text x="202" y="892" dominant-baseline="central" font-size="12" font-weight="bold" fill="#444444">예</text>
 <!-- 안내 -->
