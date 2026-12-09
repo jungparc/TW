@@ -2,12 +2,11 @@
 description: >-
   NHN Cloud 실전 가이드는 NHN Cloud를 이용해 클라우드 환경을 처음 구성하는 단계부터 서비스 운영 중 마주하는 실전 과제까지,
   상황별로 필요한 답을 빠르게 찾을 수 있도록 제공하는 가이드입니다.
-icon: book-open-cover
 cover:
   light: .gitbook/assets/guide_cover_home_transparent.png
   dark: .gitbook/assets/guide_cover_home_transparent.png
 coverY: 0
-coverHeight: 314
+coverHeight: 407
 layout:
   width: wide
   cover:
@@ -40,7 +39,7 @@ layout:
 
 문서 유형별로 필요한 가이드를 찾을 수 있습니다.
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4>시작하기</h4></td><td>NHN Cloud를 처음 이용하는 사용자를 위한 단계별 온보딩 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr><tr><td><h4>활용하기</h4></td><td>NHN Cloud의 주요 서비스를 활용해 상활별 과제를 해결하는 절차를 단계별로 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr><tr><td><h4>문제 해결</h4></td><td>NHN Cloud 서비스 이용 중 발생할 수 있는 오류의 원인을 진단하고 해결하는 방법을 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4>활용하기</h4></td><td>NHN Cloud의 주요 서비스를 활용해 상활별 과제를 해결하는 절차를 단계별로 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr><tr><td><h4>문제 해결</h4></td><td>NHN Cloud 서비스 이용 중 발생할 수 있는 오류의 원인을 진단하고 해결하는 방법을 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr></tbody></table>
 
 ### 서비스별 가이드 찾기
 
