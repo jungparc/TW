@@ -3,8 +3,17 @@ description: >-
   NHN Cloud 실전 가이드는 NHN Cloud를 이용해 클라우드 환경을 처음 구성하는 단계부터 서비스 운영 중 마주하는 실전 과제까지,
   상황별로 필요한 답을 빠르게 찾을 수 있도록 제공하는 가이드입니다.
 icon: book-open-cover
+cover:
+  light: .gitbook/assets/guide_cover_home_light.png
+  dark: .gitbook/assets/guide_cover_home_dark.png
+coverY: 0
+coverHeight: 309
 layout:
   width: wide
+  cover:
+    visible: true
+    size: background
+    mask: none
   title:
     visible: true
   description:
@@ -31,11 +40,10 @@ layout:
 
 문서 유형별로 필요한 가이드를 찾을 수 있습니다.
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4>시작하기</h4></td><td>NHN Cloud를 처음 이용하는 사용자를 위한 단계별 온보딩 가이드</td><td><a href=".gitbook/assets/cover-placeholder.png">cover-placeholder.png</a></td></tr><tr><td><h4>활용하기</h4></td><td>NHN Cloud의 주요 서비스를 활용해 상활별 과제를 해결하는 절차를 단계별로 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder.png">cover-placeholder.png</a></td></tr><tr><td><h4>문제 해결</h4></td><td>NHN Cloud 서비스 이용 중 발생할 수 있는 오류의 원인을 진단하고 해결하는 방법을 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder.png">cover-placeholder.png</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4>시작하기</h4></td><td>NHN Cloud를 처음 이용하는 사용자를 위한 단계별 온보딩 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr><tr><td><h4>활용하기</h4></td><td>NHN Cloud의 주요 서비스를 활용해 상활별 과제를 해결하는 절차를 단계별로 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr><tr><td><h4>문제 해결</h4></td><td>NHN Cloud 서비스 이용 중 발생할 수 있는 오류의 원인을 진단하고 해결하는 방법을 안내하는 가이드</td><td><a href=".gitbook/assets/cover-placeholder (1).png">cover-placeholder (1).png</a></td></tr></tbody></table>
 
 ### 서비스별 가이드 찾기
 
 사용하는 서비스별로 필요한 가이드를 찾을 수 있습니다.
 
 <table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4><strong>Compute</strong></h4></td><td><a href=".gitbook/assets/Compute.png">Compute.png</a></td></tr><tr><td><h4>Network</h4></td><td><a href=".gitbook/assets/Network.png">Network.png</a></td></tr><tr><td><h4>Storage</h4></td><td><a href=".gitbook/assets/Storage.png">Storage.png</a></td></tr><tr><td><h4>Monitoring</h4></td><td><a href=".gitbook/assets/Monitoring.png">Monitoring.png</a></td></tr><tr><td><h4>Game</h4></td><td><a href=".gitbook/assets/Game.png">Game.png</a></td></tr><tr><td><h4>Security</h4></td><td><a href=".gitbook/assets/Security.png">Security.png</a></td></tr><tr><td>mYc3FgLx8TsJ</td><td></td></tr><tr><td>bQw9RkEv5NaD</td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr></tbody></table>
-
