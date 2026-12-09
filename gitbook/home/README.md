@@ -4,10 +4,10 @@ description: >-
   상황별로 필요한 답을 빠르게 찾을 수 있도록 제공하는 가이드입니다.
 icon: book-open-cover
 cover:
-  light: .gitbook/assets/guide_cover_home_light.png
-  dark: .gitbook/assets/guide_cover_home_dark.png
+  light: .gitbook/assets/guide_cover_home_transparent.png
+  dark: .gitbook/assets/guide_cover_home_transparent.png
 coverY: 0
-coverHeight: 309
+coverHeight: 314
 layout:
   width: wide
   cover:
