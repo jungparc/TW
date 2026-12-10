@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_1" data-name="레이어_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 600 440">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: #c8ccd4;
+      }
+
+      .st2, .st3, .st4, .st5 {
+        fill: #125de6;
+      }
+
+      .st6, .st7, .st8 {
+        fill: #8b8b8b;
+      }
+
+      .st9 {
+        font-size: 13px;
+      }
+
+      .st9, .st10, .st3, .st11, .st4, .st12, .st13, .st14, .st7, .st8 {
+        isolation: isolate;
+      }
+
+      .st9, .st10, .st15, .st13 {
+        fill: #2d2d2d;
+      }
+
+      .st9, .st4, .st13 {
+        font-family: Pretendard-SemiBold-KSCpc-EUC-H, Pretendard;
+        font-weight: 600;
+      }
+
+      .st10, .st11, .st4, .st14 {
+        font-size: 11px;
+      }
+
+      .st10, .st14, .st8 {
+        font-family: Pretendard-Regular-KSCpc-EUC-H, Pretendard;
+      }
+
+      .st3 {
+        font-size: 14px;
+      }
+
+      .st3, .st11 {
+        font-family: Pretendard-Bold-KSCpc-EUC-H, Pretendard;
+        font-weight: 700;
+      }
+
+      .st16, .st11 {
+        fill: #fff;
+      }
+
+      .st1, .st5 {
+        fill-rule: evenodd;
+      }
+
+      .st17 {
+        stroke: #125de6;
+      }
+
+      .st17, .st18 {
+        fill: none;
+        stroke-width: 1.5px;
+      }
+
+      .st12 {
+        fill: #e7f2ff;
+        opacity: .4;
+      }
+
+      .st18 {
+        stroke: #8b8b8b;
+      }
+
+      .st13, .st7, .st8 {
+        font-size: 12px;
+      }
+
+      .st14 {
+        fill: #444;
+      }
+
+      .st7 {
+        font-family: AdobeMyungjoStd-Medium-KSCpc-EUC-H, 'Adobe Myungjo Std';
+        font-weight: 500;
+      }
+
+      .st19 {
+        fill: #f7f7f7;
+      }
+    </style>
+  </defs>
+  <rect class="st19" width="600" height="440" rx="12" ry="12"/>
+  <rect class="st12" x="115" y="21.79" width="470" height="395.43" rx="7.9" ry="7.9"/>
+  <text class="st3" transform="translate(313.97 50.19)"><tspan x="0" y="0">NHN Cloud</tspan></text>
+  <g>
+    <g>
+      <path class="st15" d="M236.27,70.8h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
+      <text class="st11" transform="translate(233.69 83.8)"><tspan x="0" y="0">1</tspan></text>
+    </g>
+    <text class="st14" transform="translate(251.32 76.82)"><tspan x="0" y="0">서비스 활성화</tspan><tspan x="0" y="13.2">/웹 터미널 생성</tspan></text>
+  </g>
+  <circle class="st16" cx="52" cy="137.19" r="28"/>
+  <g>
+    <circle class="st0" cx="51.95" cy="130.54" r="5.5"/>
+    <path class="st1" d="M63.5,148.69c0-7.03-5.17-11.55-11.55-11.55s-11.55,4.52-11.55,11.55h23.1Z"/>
+  </g>
+  <text class="st9" transform="translate(35.15 185.62)"><tspan x="0" y="0">사용자</tspan></text>
+  <text class="st8" transform="translate(27.17 200.62)"><tspan x="0" y="0">(브라우저)</tspan></text>
+  <g>
+    <path class="st15" d="M100.15,70.8h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
+    <text class="st11" transform="translate(96.54 83.8)"><tspan x="0" y="0">4</tspan></text>
+  </g>
+  <text class="st14" transform="translate(115.85 83.42)"><tspan x="0" y="0">SSH 접속</tspan></text>
+  <rect class="st17" x="121.62" y="123.19" width="88" height="28" rx="6" ry="6"/>
+  <text class="st4" transform="translate(139.18 140.19)"><tspan x="0" y="0">IP 접근 제어</tspan></text>
+  <line class="st18" x1="80" y1="137.19" x2="113.75" y2="137.19"/>
+  <polygon class="st6" points="112.67 133.69 120.67 137.19 112.67 140.69 112.67 133.69"/>
+  <line class="st18" x1="210.44" y1="137.19" x2="232" y2="137.19"/>
+  <polygon class="st6" points="232 133.69 240 137.19 232 140.69 232 133.69"/>
+  <g>
+    <circle class="st16" cx="272.41" cy="137.43" r="32"/>
+    <g>
+      <path class="st5" d="M259.41,123.43c-1.1,0-2,.9-2,2v8c0,1.1.9,2,2,2h10l-.33-2h16.33v-8c0-1.1-.9-2-2-2h-24ZM270.08,139.43l.67,4h1.67v2.54c-.67.39-1.21.96-1.56,1.65-.28.54-.36,1.08-.4,1.54-.03.42-.03.91-.03,1.41h0v.86h-11c-1.1,0-2-.9-2-2v-8c0-1.1.9-2,2-2h10.67ZM273.41,127.43v4h8v-4h-8Z"/>
+      <path class="st5" d="M271.41,135.43l1,6h2v6.02c-.39.02-.67.08-.91.2-.38.19-.68.5-.87.87-.22.43-.22.99-.22,2.11v.8h14v-.8c0-1.12,0-1.68-.22-2.11-.19-.38-.5-.68-.87-.87-.24-.12-.52-.17-.91-.2v-6.02h2l1-6h-4l-.33,2h-1.67v-2h-4v2h-1.67l-.33-2h-4Z"/>
+    </g>
+  </g>
+  <text class="st9" transform="translate(234.37 189.7)"><tspan x="0" y="0">NHN Bastion</tspan></text>
+  <g>
+    <g>
+      <path class="st15" d="M372.24,70.8h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
+      <text class="st11" transform="translate(368.73 83.8)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <text class="st14" transform="translate(386.24 83.42)"><tspan x="0" y="0">정책 설정</tspan></text>
+  </g>
+  <text class="st4" transform="translate(368.87 116.19)"><tspan x="0" y="0">접근 통제 정책</tspan></text>
+  <text class="st4" transform="translate(364.12 156.19)"><tspan x="0" y="0">명령어 통제 정책</tspan></text>
+  <line class="st18" x1="304" y1="124.19" x2="337" y2="114.19"/>
+  <polygon class="st6" points="338 118.19 345 112.19 336 111.19 338 118.19"/>
+  <line class="st18" x1="304" y1="150.19" x2="337" y2="152.19"/>
+  <polygon class="st6" points="337 148.69 345 152.19 337 155.69 337 148.69"/>
+  <line class="st18" x1="455" y1="112.19" x2="482" y2="112.19"/>
+  <polygon class="st6" points="482 108.69 490 112.19 482 115.69 482 108.69"/>
+  <line class="st18" x1="455" y1="152.19" x2="482" y2="152.19"/>
+  <polygon class="st6" points="482 148.69 490 152.19 482 155.69 482 148.69"/>
+  <path class="st15" d="M489.51,60.19h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
+  <text class="st11" transform="translate(486.15 73.19)"><tspan x="0" y="0">2</tspan></text>
+  <text class="st14" transform="translate(503.18 72.33)"><tspan x="0" y="0">인스턴스 등록</tspan></text>
+  <rect class="st16" x="490" y="84.19" width="70" height="120" rx="8" ry="8"/>
+  <path class="st2" d="M531.2,106.72c.66,0,1.2.54,1.2,1.2v4.8c0,.66-.54,1.2-1.2,1.2h-14.4c-.66,0-1.2-.54-1.2-1.2v-4.8c0-.66.54-1.2,1.2-1.2h14.4ZM525.2,111.52h4.8v-2.4h-4.8v2.4ZM531.2,97.12c.66,0,1.2.54,1.2,1.2v4.8c0,.66-.54,1.2-1.2,1.2h-14.4c-.66,0-1.2-.54-1.2-1.2v-4.8c0-.66.54-1.2,1.2-1.2h14.4ZM525.2,101.92h4.8v-2.4h-4.8v2.4Z"/>
+  <text class="st10" transform="translate(498.11 127.81)"><tspan x="0" y="0">Instance A</tspan></text>
+  <path class="st2" d="M531.2,150.53c.66,0,1.2.54,1.2,1.2v4.8c0,.66-.54,1.2-1.2,1.2h-14.4c-.66,0-1.2-.54-1.2-1.2v-4.8c0-.66.54-1.2,1.2-1.2h14.4ZM525.2,155.33h4.8v-2.4h-4.8v2.4ZM531.2,140.93c.66,0,1.2.54,1.2,1.2v4.8c0,.66-.54,1.2-1.2,1.2h-14.4c-.66,0-1.2-.54-1.2-1.2v-4.8c0-.66.54-1.2,1.2-1.2h14.4ZM525.2,145.73h4.8v-2.4h-4.8v2.4Z"/>
+  <text class="st10" transform="translate(498.26 171.86)"><tspan x="0" y="0">Instance B</tspan></text>
+  <text class="st7" transform="translate(519 190.41)"><tspan x="0" y="0">⋮</tspan></text>
+  <text class="st13" transform="translate(492.46 224.95)"><tspan x="0" y="0">대상 인스턴스</tspan></text>
+  <rect class="st16" x="172.41" y="265.27" width="200" height="104" rx="8" ry="8"/>
+  <text class="st13" transform="translate(250.24 287.27)"><tspan x="0" y="0">이력 관리</tspan></text>
+  <rect class="st19" x="187" y="296.76" width="80" height="24" rx="4" ry="4"/>
+  <text class="st14" transform="translate(206.61 312.76)"><tspan x="0" y="0">접속 이력</tspan></text>
+  <rect class="st19" x="277" y="296.76" width="80" height="24" rx="4" ry="4"/>
+  <text class="st14" transform="translate(291.85 312.76)"><tspan x="0" y="0">명령어 이력</tspan></text>
+  <rect class="st19" x="187" y="328.76" width="80" height="24" rx="4" ry="4"/>
+  <text class="st14" transform="translate(201.85 344.76)"><tspan x="0" y="0">실시간 세션</tspan></text>
+  <rect class="st19" x="277" y="328.76" width="80" height="24" rx="4" ry="4"/>
+  <text class="st14" transform="translate(296.61 344.76)"><tspan x="0" y="0">세션 차단</tspan></text>
+  <line class="st18" x1="272.41" y1="202.27" x2="272.41" y2="255.27"/>
+  <polygon class="st6" points="268.91 255.27 272.41 263.27 275.91 255.27 268.91 255.27"/>
+  <text class="st14" transform="translate(284 232.76)"><tspan x="0" y="0">자동 기록</tspan></text>
+  <g>
+    <g>
+      <path class="st15" d="M238.63,379.7h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
+      <text class="st11" transform="translate(235.18 392.7)"><tspan x="0" y="0">5</tspan></text>
+    </g>
+    <text class="st14" transform="translate(252.63 392.7)"><tspan x="0" y="0">접속 이력 확인</tspan></text>
+  </g>
+  <rect class="st17" x="345" y="99.19" width="110" height="26" rx="6" ry="6"/>
+  <rect class="st17" x="345" y="139.19" width="110" height="26" rx="6" ry="6"/>
+</svg>

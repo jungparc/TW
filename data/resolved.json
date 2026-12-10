@@ -1,0 +1,81 @@
+{
+  "resolved": [
+    {
+      "updateId": "ghe-Monitoring-Cloud-Monitoring-1795473729339",
+      "guide": "task-guide/ko/cloud-monitoring-alarm-policy.md",
+      "resolution": "no-change",
+      "reason": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂÃ¬ÂÂÃ¬ÂÂ Ã­ÂÂÃ¬ÂÂ¸ Ã¬ÂÂÃ«Â£Â (Ã¬ÂÂÃ¬Â Â Ã«Â¶ÂÃ­ÂÂÃ¬ÂÂ)",
+      "resolvedBy": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂ",
+      "resolvedAt": "2026-11-24T00:08:24.283Z"
+    },
+    {
+      "updateId": "ghe-Security-Groups-1795564299786",
+      "guide": "task-guide/ko/security-groups-rule-design.md",
+      "resolution": "no-change",
+      "reason": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂÃ¬ÂÂÃ¬ÂÂ Ã­ÂÂÃ¬ÂÂ¸ Ã¬ÂÂÃ«Â£Â (Ã¬ÂÂÃ¬Â Â Ã«Â¶ÂÃ­ÂÂÃ¬ÂÂ)",
+      "resolvedBy": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂ",
+      "resolvedAt": "2026-11-25T05:56:37.348Z"
+    },
+    {
+      "updateId": "ghe-Compute-Instance-1795564282359",
+      "guide": "task-guide/ko/security-groups-rule-design.md",
+      "resolution": "no-change",
+      "reason": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂÃ¬ÂÂÃ¬ÂÂ Ã­ÂÂÃ¬ÂÂ¸ Ã¬ÂÂÃ«Â£Â (Ã¬ÂÂÃ¬Â Â Ã«Â¶ÂÃ­ÂÂÃ¬ÂÂ)",
+      "resolvedBy": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂ",
+      "resolvedAt": "2026-11-25T06:25:13.455Z"
+    },
+    {
+      "updateId": "ghe-Floating-IP-1795564287869",
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "resolution": "no-change",
+      "reason": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂÃ¬ÂÂÃ¬ÂÂ Ã­ÂÂÃ¬ÂÂ¸ Ã¬ÂÂÃ«Â£Â (Ã¬ÂÂÃ¬Â Â Ã«Â¶ÂÃ­ÂÂÃ¬ÂÂ)",
+      "resolvedBy": "Ã«ÂÂÃ¬ÂÂÃ«Â³Â´Ã«ÂÂ",
+      "resolvedAt": "2026-11-27T00:30:12.949Z"
+    },
+    {
+      "updateId": "ghe-Network-Load-Balancer-1795564293962",
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "resolution": "committed",
+      "commitSha": "5d62aa5",
+      "changes": [
+        "L133: X-Forwarded Ã­ÂÂ¤Ã«ÂÂ Ã¬ÂÂ¤Ã¬Â Â Ã¢ÂÂ Ã­ÂÂ¤Ã«ÂÂ Ã¬ÂÂ¤Ã¬Â Â (UI Ã«ÂÂ¼Ã«Â²Â¨ Ã«Â³ÂÃªÂ²Â½)",
+        "L133: Ã­ÂÂÃ¬ÂÂ±Ã­ÂÂ/Ã«Â¹ÂÃ­ÂÂÃ¬ÂÂ±Ã­ÂÂ Ã¢ÂÂ Ã¬Â¶ÂÃªÂ°Â/Ã¬ÂÂ­Ã¬Â Â (Ã«ÂªÂ©Ã«Â¡Â Ã«Â°Â©Ã¬ÂÂ UI Ã«Â°ÂÃ¬ÂÂ)",
+        "L135~139: Ã­ÂÂÃ¬ÂÂ Ã­ÂÂ¤Ã«ÂÂ ÃªÂ°Â Ã¬ÂÂ´ Ã¬Â¶ÂÃªÂ°Â, Ã­ÂÂ¤Ã«ÂÂ Ã¬ÂÂÃ¬ÂÂ Ã¬Â½ÂÃ¬ÂÂ UIÃ¬ÂÂ Ã«Â§ÂÃ¬Â¶Â¤"
+      ],
+      "resolvedBy": "Ã«Â°ÂÃ¬ÂÂ Ã¬ÂÂ",
+      "resolvedAt": "2026-11-27T10:00:00.000Z"
+    },
+    {
+      "updateId": "ghe-kms-1795564290059",
+      "guide": "task-guide/ko/skm-key-management.md",
+      "resolution": "pr-linked",
+      "prNumber": 161,
+      "prUrl": "https://github.com/TOAST-DOCS/TW/pull/161",
+      "prStatus": "merged",
+      "changes": [
+        "L161: Ã«Â¹ÂÃ«ÂÂÃ¬Â¹Â­ Ã­ÂÂ¤ Ã«Â§ÂÃ­ÂÂ¬ Ã¢ÂÂ api-guide-v1.3/#asymmetric-key Ã¬ÂÂµÃ¬Â»Â¤Ã«Â¡Â Ã«Â³ÂÃªÂ²Â½",
+        "L162: ÃªÂ¸Â°Ã«Â°Â Ã«ÂÂ°Ã¬ÂÂ´Ã­ÂÂ° Ã«Â§ÂÃ­ÂÂ¬ Ã¢ÂÂ overview/#confidential-data-management Ã¬ÂÂµÃ¬Â»Â¤Ã«Â¡Â Ã«Â³ÂÃªÂ²Â½",
+        "L163: Ã¬ÂÂ¸Ã¬Â¦Â Ã«Â°Â©Ã«Â²Â ÃªÂ°ÂÃ­ÂÂ Ã«Â§ÂÃ­ÂÂ¬ Ã¢ÂÂ getting-started/#register-authentication-informationÃ¬ÂÂ¼Ã«Â¡Â Ã«Â³ÂÃªÂ²Â½ (console-guide.md Ã¬ÂÂ­Ã¬Â Â Ã«ÂÂÃ¬ÂÂ)"
+      ],
+      "resolvedBy": "Ã«Â°ÂÃ¬ÂÂ Ã¬ÂÂ",
+      "resolvedAt": "2026-12-02T10:00:00.000Z",
+      "mergedAt": "2026-12-02T02:01:42Z"
+    },
+    {
+      "updateId": "ghe-Network-Load-Balancer-1796261388960",
+      "guide": "task-guide/ko/l7-load-balancer-configuration.md",
+      "resolution": "no-change",
+      "reason": "ëìë³´ëìì íì¸ ìë£ (ìì  ë¶íì)",
+      "resolvedBy": "ëìë³´ë",
+      "resolvedAt": "2026-12-04T06:10:36.819Z"
+    },
+    {
+      "updateId": "ghe-Compute-Instance-1796261378678",
+      "guide": "task-guide/ko/security-groups-rule-design.md",
+      "resolution": "no-change",
+      "reason": "대시보드에서 확인 완료 (수정 불필요)",
+      "resolvedBy": "대시보드",
+      "resolvedAt": "2026-12-08T00:36:40.331Z"
+    }
+  ]
+}
