@@ -206,3 +206,9 @@ NHN Bastion 서비스 자체를 삭제하려면 **환경 설정** 탭 하단의 
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>웹 터미널</td><td>NHN Bastion이 제공하는 브라우저 기반 SSH 접속 환경. 인스턴스에 대한 SSH 프록시 역할</td></tr><tr><td>접근 통제 정책</td><td>사용자별로 접근 가능한 인스턴스와 사용 가능한 명령어를 정의하는 규칙</td></tr><tr><td>화이트리스트</td><td>등록된 항목만 허용하고 나머지는 차단하는 방식</td></tr><tr><td>블랙리스트</td><td>등록된 항목만 차단하고 나머지는 허용하는 방식</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 주기적으로 업데이트하고 있으나, 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있습니다. 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

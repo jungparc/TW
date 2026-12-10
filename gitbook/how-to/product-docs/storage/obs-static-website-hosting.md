@@ -165,3 +165,9 @@ https://kr1-api-object-storage.nhncloudservice.com/v1/{스토리지 계정}/my-l
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>오브젝트 스토리지</td><td>데이터를 오브젝트 단위로 관리하는 데이터 스토리지로, 많은 양의 데이터를 저장할 수 있음</td></tr><tr><td>컨테이너</td><td>오브젝트 스토리지에서 최상위 폴더를 의미. 기본적으로 접근 권한 설정의 단위가 됨</td></tr><tr><td>오브젝트</td><td>오브젝트 스토리지의 기본적인 관리 단위</td></tr><tr><td>리전</td><td>독립적이고 지리적으로 격리된 서버의 물리적 위치</td></tr><tr><td>CDN</td><td>대용량 콘텐츠를 많은 사용자에게 빠르고 안정적으로 전송할 수 있는 NHN Cloud의 콘텐츠 전송 네트워크 서비스</td></tr><tr><td>DNS Plus</td><td>별도의 솔루션이나 서버를 설치하지 않고, 웹 콘솔에서 DNS를 제공할 수 있는 NHN Cloud의 DNS 서비스</td></tr><tr><td>DNS Zone</td><td>DNS가 서비스하는 호스트의 도메인 영역</td></tr><tr><td>레코드 세트</td><td>DNS Zone으로 서비스하는 호스트 정보로, 해당 영역에서 이름과 유형이 같은 DNS 레코드의 모음</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 주기적으로 업데이트하고 있으나, 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있습니다. 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

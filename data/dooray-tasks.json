@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T00:48:25.081Z",
+  "fetchedAt": "2026-12-10T00:14:11.430Z",
   "tasks": [
     {
       "id": "4434363253873237114",
       "title": "[Troubleshooting] CDN 인증서 발급·갱신에 실패합니다",
       "type": "Troubleshooting",
-      "stage": "파트피어리뷰",
+      "stage": "완료",
       "status": "registered",
       "assignees": [
         "이종민"
@@ -15,7 +15,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-10-02",
-      "updatedAt": "2026-11-13"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "4422947267683526923",
@@ -51,7 +51,7 @@
     },
     {
       "id": "4423516258002344299",
-      "title": "[How-to] 트래픽 변동에 맞춰 인스턴스를 자동으로 늘리고 줄이기",
+      "title": "[How-to] 부하에 따라 인스턴스 수 자동 조정하기",
       "type": "How-to",
       "stage": "기술검토",
       "status": "registered",
@@ -63,7 +63,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-09-17",
-      "updatedAt": "2026-11-20"
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "4423559613467800784",
@@ -175,13 +175,13 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-10-07",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "4443654429948904219",
       "title": "[Troubleshooting] RDS for MySQL에서 예기치 않은 장애 조치(Failover)가 발생합니다",
       "type": "Troubleshooting",
-      "stage": "파트피어리뷰",
+      "stage": "완료",
       "status": "registered",
       "assignees": [
         "박선영"
@@ -191,7 +191,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-10-15",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "4443792088302983662",
@@ -373,7 +373,7 @@
       "id": "4382900768531351321",
       "title": "[Troubleshooting] 인스턴스 생성이 실패합니다",
       "type": "Troubleshooting",
-      "stage": "파트피어리뷰",
+      "stage": "완료",
       "status": "registered",
       "assignees": [
         "하수진"
@@ -383,7 +383,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-07-23",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "4383614414026580307",
@@ -463,7 +463,7 @@
         "name": "2026년 하반기"
       },
       "createdAt": "2026-08-31",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "4412709941930200747",

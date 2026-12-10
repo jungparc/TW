@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 552" width="600" height="552" font-family="'Pretendard', sans-serif" role="img" aria-labelledby="title desc">
   <title id="title">인스턴스 생성 실패 원인 판단 흐름</title>
-  <desc id="desc">쿼터 부족, 개인 이미지 사용, 가용량 부족 오류 메시지 순서로 확인해 원인 1부터 원인 4까지 좁히는 흐름입니다.</desc>
+  <desc id="desc">쿼터 부족, 개인 이미지에서만 실패하는지, 가용량 부족 오류 메시지 순서로 확인해 원인 1부터 원인 4까지 좁히는 흐름입니다.</desc>
   <rect width="600" height="552" fill="#F7F7F7"/>
 
   <!-- 증상 -->
@@ -23,10 +23,10 @@
   <polygon points="190,212 186,204 194,204" fill="#8B8B8B"/>
   <text x="200" y="191" dominant-baseline="central" font-size="12" font-weight="bold" fill="#444444">아니오</text>
 
-  <!-- 판단: 개인 이미지를 사용했는가? -->
+  <!-- 판단: 개인 이미지에서만 실패하는가? -->
   <polygon points="190,212 300,250 190,288 80,250" fill="#FFFFFF" stroke="#125DE6" stroke-width="1.5"/>
-  <text x="190" y="242" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2D2D2D">개인 이미지를</text>
-  <text x="190" y="258" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2D2D2D">사용했는가?</text>
+  <text x="190" y="242" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2D2D2D">개인 이미지에서만</text>
+  <text x="190" y="258" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2D2D2D">실패하는가?</text>
   <path d="M 300 250 L 353 250" fill="none" stroke="#8B8B8B" stroke-width="1.5"/>
   <polygon points="360,250 352,254 352,246" fill="#8B8B8B"/>
   <text x="330" y="239" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#444444">예</text>

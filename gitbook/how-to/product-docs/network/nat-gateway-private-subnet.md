@@ -109,3 +109,9 @@ NAT Gateway를 만들었다고 해서 프라이빗 서브넷의 트래픽이 자
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>인터넷 게이트웨이</td><td>VPC의 리소스를 인터넷에 연결하기 위해 사용되는 서비스</td></tr><tr><td>NAT Gateway</td><td>인터넷 게이트웨이가 연결되지 않은 인스턴스들이 인터넷에 액세스할 수 있게 IP 주소를 플로팅 IP로 변환해 주는 서비스</td></tr><tr><td>플로팅 IP</td><td>외부 네트워크와 통신할 수 있도록 별도 요청을 통해 지정된 네트워크로부터 할당 받는 IP 주소</td></tr><tr><td>라우팅 테이블</td><td>네트워크 통신을 위해 목적지로 가는 경로 정보를 담고 있는 테이블</td></tr><tr><td>NAT Instance</td><td>프라이빗 네트워크의 인스턴스가 인터넷에 액세스할 수 있게 해 주는 NHN Cloud 서비스</td></tr><tr><td>VPC</td><td>논리적으로 분리된 가상의 네트워크</td></tr><tr><td>CIDR</td><td>IP 주소를 효율적으로 사용하기 위한 IP 주소 할당 방법</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 주기적으로 업데이트하고 있으나, 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있습니다. 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

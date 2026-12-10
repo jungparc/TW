@@ -220,3 +220,9 @@ Network Firewall 자체를 삭제하면 등록된 모든 정책과 객체가 영
 ## 용어 알아보기
 
 <table data-full-width="false" data-search="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>Network Firewall</td><td>NHN Cloud에서 사용하는 인프라 자산을 안전하게 보호하기 위해 사용하는 네트워크 방화벽 서비스</td></tr><tr><td>VPC</td><td>가상 사설 클라우드. 논리적으로 분리된 가상의 네트워크</td></tr><tr><td>보안 그룹</td><td>인스턴스의 송수신 트래픽을 제어하는 기능</td></tr><tr><td>서브넷</td><td>Subnetwork를 의미하며, IP 네트워크를 더 작은 단위로 세분화한 IP 주소 영역</td></tr><tr><td>ACL</td><td>접근 제어 목록. 네트워크의 유입/유출 트래픽을 제어하는 기능</td></tr><tr><td>CIDR</td><td>클래스 없는 도메인 간 라우팅 기법이자, IP 주소를 효율적으로 사용하기 위한 IP 주소 할당 방법. '사이더' 또는 'CIDR[씨아이디알]'로 읽음</td></tr><tr><td>방화벽</td><td>미리 정의된 보안 규칙에 기반하여 들어오고 나가는 네트워크 트래픽을 모니터링하고 제어하는 네트워크 보안 시스템</td></tr><tr><td>트래픽</td><td>일정 시간 동안 네트워크를 통해 송수신되는 데이터의 양</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 주기적으로 업데이트하고 있으나, 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있습니다. 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}
