@@ -120,5 +120,5 @@ Gamebase는 게임 개발에 필요한 로그인, 결제, 푸시 등 공통 기�
 ***
 
 {% hint style="info" %}
-이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+이 문서는 주기적으로 업데이트하고 있으나, 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있습니다. 최신 정보는 공식 사용자 가이드에서 확인하세요.
 {% endhint %}
