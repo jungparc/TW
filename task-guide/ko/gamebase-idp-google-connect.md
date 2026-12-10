@@ -126,7 +126,7 @@ Gamebase 서버가 Google 토큰의 유효성을 검증할 때 사용할 웹 애
 
 1. [NHN Cloud 콘솔](https://console.nhncloud.com/)에서 **Game > Gamebase**를 클릭하세요.
 
-2. 상단 메뉴에서 **앱**을 클릭하고, **인증 정보** 탭에서 **수정**을 클릭하세요.
+2. 왼쪽 메뉴에서 **앱**을 클릭하고, **인증 정보** 영역의 **수정**을 클릭하세요.
 
 3. **+** 버튼을 클릭해 행을 추가하고 다음 정보를 입력하세요.
 
@@ -306,7 +306,7 @@ Gamebase.Login(GamebaseAuthProvider.GOOGLE, (authToken, error) =>
 
 2. 로그인 콜백에서 `Gamebase.IsSuccess(error)`가 `true`이고 `userId`가 출력되는지 확인하세요.
 
-3. [NHN Cloud 콘솔](https://console.nhncloud.com/)의 **Game > Gamebase**에서 상단 메뉴의 **멤버**를 클릭하세요.
+3. [NHN Cloud 콘솔](https://console.nhncloud.com/)의 **Game > Gamebase**에서 왼쪽 메뉴의 **멤버**를 클릭하세요.
 
 4. 로그인 콜백에서 출력한 `userId` 또는 IdP ID로 검색하고, 멤버 상세 화면의 **아이디 제공자** 항목에 Google이 표시되는지 확인하세요.
 
