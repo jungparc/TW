@@ -17,3 +17,9 @@ description: >-
 ### 추천 콘텐츠
 
 <table data-view="cards"><thead><tr><th><select><option value="dDZcNRgJyfnP" label="Storage" color="blue"></option><option value="QwGNuekVmF8S" label="Network" color="blue"></option><option value="WLOuRq4B4fqe" label="Security" color="blue"></option></select></th><th></th><th></th></tr></thead><tbody><tr><td><span data-option="dDZcNRgJyfnP">Storage</span></td><td><h4><a href="storage/obs-static-website-hosting.md">Object Storage에 정적 웹사이트 호스팅하기</a></h4></td><td>정적 파일을 Object Storage 컨테이너에 올려 외부에서 접속할 수 있는 웹사이트로 공개하는 방법을 살펴봅니다.</td></tr><tr><td><span data-option="QwGNuekVmF8S">Network</span></td><td><h4><a href="network/nat-gateway-private-subnet.md">NAT Gateway로 프라이빗 서브넷 인터넷 연결 구성하기</a></h4></td><td>NAT Gateway를 활용해 프라이빗 서브넷의 인스턴스가 외부 인터넷에 접근하면서도 외부로부터의 직접 인바운드 접속은 차단하도록 구성하는 방법을 살펴봅니다.</td></tr><tr><td><span data-option="WLOuRq4B4fqe">Security</span></td><td><h4><a href="security/network-firewall-policy-configuration.md">Network Firewall 정책 구성 및 로그 전송 설정하기</a></h4></td><td>Network Firewall 정책에서 사용할 객체를 등록하고, 허용 정책을 추가한 뒤, 트래픽 로그를 Log &#x26; Crash Search로 전송하는 시나리오를 살펴봅니다.</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

@@ -135,3 +135,9 @@ PRIVATE 컨테이너라면 `fetch`의 `X-Auth-Token` 헤더에 발급받은 토�
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>오브젝트 스토리지</td><td>데이터를 오브젝트 단위로 관리하는 데이터 스토리지로, 많은 양의 데이터를 저장할 수 있음</td></tr><tr><td>컨테이너</td><td>오브젝트 스토리지에서 최상위 폴더를 의미. 기본적으로 접근 권한 설정의 단위가 됨</td></tr><tr><td>오브젝트</td><td>오브젝트 스토리지의 기본적인 관리 단위</td></tr><tr><td>토큰</td><td>API와 상호 작용을 위해 사용자를 인증하고 권한을 부여하는 데 사용되는 식별 정보</td></tr><tr><td>출처</td><td>주소에서 프로토콜과 호스트, 포트만 떼어 낸 부분. 셋 중 하나라도 다르면 다른 출처가 됨</td></tr><tr><td>교차 출처 리소스 공유(CORS)</td><td>다른 출처에서 실행되는 스크립트가 응답을 읽을 수 있도록 서버가 허용하는 방식</td></tr><tr><td>프리플라이트</td><td>브라우저가 다른 출처로 본 요청을 보내기 전에 허용 여부를 먼저 확인하는 <code>OPTIONS</code> 요청</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}
