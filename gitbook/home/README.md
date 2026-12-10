@@ -46,9 +46,3 @@ layout:
 사용하는 서비스별로 필요한 가이드를 찾을 수 있습니다.
 
 <table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4><strong>Compute</strong></h4></td><td><a href=".gitbook/assets/Compute.png">Compute.png</a></td></tr><tr><td><h4>Network</h4></td><td><a href=".gitbook/assets/Network.png">Network.png</a></td></tr><tr><td><h4>Storage</h4></td><td><a href=".gitbook/assets/Storage.png">Storage.png</a></td></tr><tr><td><h4>Monitoring</h4></td><td><a href=".gitbook/assets/Monitoring.png">Monitoring.png</a></td></tr><tr><td><h4>Game</h4></td><td><a href=".gitbook/assets/Game.png">Game.png</a></td></tr><tr><td><h4>Security</h4></td><td><a href=".gitbook/assets/Security.png">Security.png</a></td></tr><tr><td>mYc3FgLx8TsJ</td><td></td></tr><tr><td>bQw9RkEv5NaD</td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr></tbody></table>
-
-***
-
-{% hint style="info" %}
-이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
-{% endhint %}
