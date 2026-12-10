@@ -116,3 +116,9 @@ Gamebase는 게임 개발에 필요한 로그인, 결제, 푸시 등 공통 기�
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>FCM</td><td>Android, iOS 및 웹 애플리케이션용 메시지 및 알림을 위한 크로스 플랫폼 클라우드 솔루션</td></tr><tr><td>APNs</td><td>타사 앱 개발자가 Apple 장치에 설치된 앱으로 알림 데이터를 보낼 수 있도록 Apple에서 만든 플랫폼 알림 서비스</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

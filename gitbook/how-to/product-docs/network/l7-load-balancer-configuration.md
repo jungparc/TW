@@ -203,3 +203,9 @@ tags:
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>로드 밸런서</td><td>인스턴스의 트래픽 부하 분산 기능을 제공하는 서비스</td></tr><tr><td>로드 밸런싱</td><td>병렬로 트래픽을 처리하는 리소스들 간에 특정 리소스에 부하가 집중되지 않도록 트래픽을 적절하게 분배하는 것</td></tr><tr><td>VPC</td><td>가상 사설 클라우드(virtual private cloud). 논리적으로 분리된 가상의 네트워크</td></tr><tr><td>서브넷</td><td>Subnetwork를 의미하며, IP 네트워크를 더 작은 단위로 세분화한 IP 주소 영역</td></tr><tr><td>보안 그룹</td><td>인스턴스의 송수신 트래픽을 제어하는 기능</td></tr><tr><td>인증서</td><td>인증 기관의 고유 키 또는 비밀 키를 사용하여 변조를 불가능하게 한 개체의 데이터</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

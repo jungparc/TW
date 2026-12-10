@@ -181,3 +181,9 @@ API 호출이 정상적으로 동작하는지 다음 순서로 확인합니다.
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>대칭 키 암호 기법</td><td>암호화와 복호화에 동일한 비밀 키를 사용하는 기법으로, 비밀 키 암호 기법(secret key cryptography)이라고도 함</td></tr><tr><td>비대칭 키 암호 기법</td><td>대칭 키 암호 기법이 가진 키 분배 및 확산 문제를 보완하기 위해 개발된 암호화 기법으로, 공개 키와 개인 키로 구성된 키 쌍을 사용함. 공개 키 암호 기법(public key cryptography)이라고도 함</td></tr><tr><td>암호화</td><td>데이터를 전송하거나 저장할 때 정보를 보호하기 위해 암호 키를 이용해 평문을 암호문으로 변환하는 과정</td></tr><tr><td>복호화</td><td>암호화한 정보를 평문으로 복구하는 과정</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}
