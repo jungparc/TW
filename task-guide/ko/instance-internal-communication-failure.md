@@ -38,7 +38,7 @@ PING {대상 인스턴스 IP} ({대상 인스턴스 IP}) 56(84) bytes of data.
 
 다음 흐름에 따라 원인을 좁힐 수 있습니다.
 
-(images/instance-internal-communication-failure-diagnosis-flow.svg)
+![](images/instance-internal-communication-failure-diagnosis-flow.svg)
 
 ## 빠른 확인
 
