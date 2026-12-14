@@ -292,10 +292,10 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
 
   <!-- 요약 바 -->
   <div class="global-summary">
-    <div class="gs-item">전체 진행 중인 작업 <span class="gs-value">${totalTasks}</span>건<span class="gs-sub">(완료율 <strong class="${totalRate >= 50 ? 'success' : 'warning'}">${totalRate}%</strong> · ${totalDone}/${totalTasks})</span><span class="gs-progress"><span class="gs-progress-fill" style="width:${totalRate}%;background:var(--${totalRate >= 50 ? 'success' : 'warning'})"></span></span></div>
+    <div class="gs-item">전체 진행 중인 작업 <span class="gs-value">${totalTasks}</span>건<span class="gs-sub">(완료율 <strong class="${totalRate >= 50 ? 'success' : 'warning'}">${totalRate}%</strong> · ${totalDone}/${totalTasks})</span><span class="gs-progress"><span class="gs-progress-fill" style="width:${totalRate}%;background-color:var(--${totalRate >= 50 ? 'success' : 'warning'})"></span></span></div>
     <div class="gs-divider"></div>
     ${currentMsTotal > 0 ? `
-    <div class="gs-item">${esc(currentMilestoneName)} 타깃 작업 <span class="gs-value">${currentMsTotal}</span>건<span class="gs-sub">(완료율 <strong class="${currentMsRate >= 50 ? 'success' : 'warning'}">${currentMsRate}%</strong> · ${currentMsDone}/${currentMsTotal})</span><span class="gs-progress"><span class="gs-progress-fill" style="width:${currentMsRate}%;background:var(--${currentMsRate >= 50 ? 'success' : 'warning'})"></span></span></div>
+    <div class="gs-item">${esc(currentMilestoneName)} 타깃 작업 <span class="gs-value">${currentMsTotal}</span>건<span class="gs-sub">(완료율 <strong class="${currentMsRate >= 50 ? 'success' : 'warning'}">${currentMsRate}%</strong> · ${currentMsDone}/${currentMsTotal})</span><span class="gs-progress"><span class="gs-progress-fill" style="width:${currentMsRate}%;background-color:var(--${currentMsRate >= 50 ? 'success' : 'warning'})"></span></span></div>
     <div class="gs-divider"></div>
     ` : ''}
     <div class="gs-item">변경 관리 <span class="gs-value ${pendingMaintenanceCount > 0 ? 'danger' : 'success'}">${pendingMaintenanceCount}</span>건 확인 필요</div>
