@@ -401,8 +401,8 @@
       "firstSeen": "2026-09-04T08:28:32.063Z"
     },
     "TOAST-Cloud": {
-      "lastSha": "b231632343514be80189dfd3a6068bec8be73caa",
-      "lastChecked": "2026-12-03T01:29:59.221Z",
+      "lastSha": "7a1fbc75223f405a564dc4732ab90a769e1b9bd6",
+      "lastChecked": "2026-12-14T00:32:50.374Z",
       "firstSeen": "2026-09-04T08:28:32.413Z"
     },
     "Certificate-Manager": {
@@ -446,8 +446,8 @@
       "firstSeen": "2026-09-04T08:28:35.056Z"
     },
     "Server-Security-Check": {
-      "lastSha": "9e0a37610fcf77484a692ca662e448602767a4c3",
-      "lastChecked": "2026-09-04T08:28:35.410Z",
+      "lastSha": "3c10b331ea1f61ef54294b53106109906a449fa3",
+      "lastChecked": "2026-12-14T00:32:47.269Z",
       "firstSeen": "2026-09-04T08:28:35.410Z"
     },
     "Notification": {

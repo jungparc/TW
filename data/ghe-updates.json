@@ -1,7 +1,7 @@
 {
-  "lastPoll": "2026-12-10T00:14:40.410Z",
+  "lastPoll": "2026-12-14T00:32:54.244Z",
   "heartbeat": {
-    "timestamp": "2026-12-10T00:14:40.410Z",
+    "timestamp": "2026-12-14T00:32:54.244Z",
     "trackedRepos": 123,
     "repoNames": [
       "Database-Migration-Service",
@@ -129,8 +129,152 @@
       "Service-Test"
     ]
   },
-  "changes": [],
+  "changes": [
+    {
+      "id": "ghe-Server-Security-Check-1797208367269",
+      "source": "ghe",
+      "repo": "Server-Security-Check",
+      "previousSha": "9e0a37610fcf77484a692ca662e448602767a4c3",
+      "currentSha": "3c10b331ea1f61ef54294b53106109906a449fa3",
+      "compareUrl": "https://github.nhnent.com/cloud-docs/Server-Security-Check/compare/9e0a37610fcf77484a692ca662e448602767a4c3...3c10b331ea1f61ef54294b53106109906a449fa3",
+      "mdChanges": 3,
+      "files": [
+        {
+          "filename": "ko/api-guide.md",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1,
+          "patch": "@@ -21,7 +21,7 @@ API 사용을 위해서는 API 엔드포인트와 토큰이 필요합니다.\n ### 인증 토큰 발급 { #authentication-token-issue }\n \n Server Security Check는 API 인증/인가를 받기 위해 NHN Cloud 토큰을 이용합니다.\n-[User Access Key 토큰](https://docs.nhncloud.com/ko/nhncloud/ko/public-api/user-access-key-token/)을 확인하여 인증 토큰 사용에 필요한 정보를 확인합니다.\n+[User Access Key 토큰](/nhncloud/ko/public-api/user-access-key-token/)을 확인하여 인증 토큰 사용에 필요한 정보를 확인합니다.\n \n <a id=\"common-information-for-api-use\"></a>\n ## API 사용 공통 정보 { #common-information-for-api-use }"
+        },
+        {
+          "filename": "ko/console-guide.md",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 1,
+          "patch": "@@ -1,4 +1,4 @@\n-<!-- pre-align:aligned sig=782f156d2e4a -->\n+<!-- pre-align:aligned sig=239bb8512614 -->\n \n <a id=\"security-server-security-check-console-guide\"></a>\n ## Security > Server Security Check > 콘솔 사용 가이드 { #security-server-security-check-console-guide }\n@@ -34,6 +34,12 @@\n OS Security Check Success! :)\n ```\n \n+<a id=\"important-notes\"></a>\n+### 유의 사항 { #important-notes }\n+\n+* 2026년 12월 10일부터 보안 강화를 위해 Agent 실행 인증 방식이 변경되었습니다.\n+* 인증 방식 변경 이전에 설치한 Agent는 더 이상 사용할 수 없으므로, 점검 시 콘솔에서 새로운 실행 스크립트를 생성하여 이용해 주시기 바랍니다.\n+\n <a id=\"integrate-with-server-security-check-service-gateway\"></a>\n ## Server Security Check 서비스 게이트웨이 연동 { #integrate-with-server-security-check-service-gateway }\n 서비스 게이트웨이를 이용하면 NHN Cloud 내부에서 클라이언트와 Server Security Check가 통신할 때 외부 인터넷을 경유하지 않고, 내부 네트워크로 통신할 수 있습니다."
+        },
+        {
+          "filename": "ko/release-notes.md",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 2,
+          "patch": "@@ -1,15 +1,22 @@\n-<!-- pre-align:aligned sig=c04e1a6247aa -->\n+<!-- pre-align:aligned sig=3d07bbf83187 -->\n \n <a id=\"security-server-security-check-release-note\"></a>\n ## Security > Server Security Check > 릴리스 노트 { #security-server-security-check-release-note }\n \n+<a id=\"december-10-2026\"></a>\n+### 2026. 12. 10. { #december-10-2026 }\n+\n+<a id=\"december-10-2026-feature-updates\"></a>\n+#### 기능 개선\n+* Agent 실행 인증 방식 개선\n+\n <a id=\"november-25-2025\"></a>\n ### 2025. 11. 25. { #november-25-2025 }\n \n <a id=\"november-25-2025-feature-updates\"></a>\n #### 기능 개선\n * 점검 가능 대상 추가\n-   * Rocky Linux 추가\n+    * Rocky Linux 추가\n \n <a id=\"august-26-2025\"></a>\n ### 2025. 08. 26. { #august-26-2025 }"
+        }
+      ],
+      "affectedGuides": [],
+      "analysisMethod": "repo-mapping",
+      "deployContext": [],
+      "detectedAt": "2026-12-14T00:32:47.269Z"
+    },
+    {
+      "id": "ghe-TOAST-Cloud-1797208370374",
+      "source": "ghe",
+      "repo": "TOAST-Cloud",
+      "previousSha": "b231632343514be80189dfd3a6068bec8be73caa",
+      "currentSha": "7a1fbc75223f405a564dc4732ab90a769e1b9bd6",
+      "compareUrl": "https://github.nhnent.com/cloud-docs/TOAST-Cloud/compare/b231632343514be80189dfd3a6068bec8be73caa...7a1fbc75223f405a564dc4732ab90a769e1b9bd6",
+      "mdChanges": 3,
+      "files": [
+        {
+          "filename": "ko/console-guide-gov.md",
+          "status": "modified",
+          "additions": 102,
+          "deletions": 3,
+          "patch": "@@ -482,7 +482,7 @@ LNB는 화면 왼쪽의 메뉴 영역입니다. 지금 보고 있는 화면이 \n | 버튼 | 설명 |\n |---|---|\n | 홈 버튼 | 이 서비스가 속한 조직 홈 또는 프로젝트 홈으로 이동 |\n-| **URL & Appkey** | 이 서비스의 **URL**과 [Appkey](#term-appkey)를 표시하는 창을 엶. SecretKey를 쓰는 서비스는 **SecretKey**도 표시 |\n+| **URL & Appkey** | 이 서비스의 **URL**과 [Appkey](#term-appkey)를 표시하는 창을 엶. SecretKey를 사용하는 서비스는 **SecretKey**도 표시하고 SecretKey를 재생성하고 SecretKey 인증을 적용할 수 있음. [URL & Appkey](#layout-url-appkey) 참고 |\n | **사용자 가이드** | 이 서비스의 사용자 가이드를 새 창에서 엶. 가이드가 없는 서비스에는 보이지 않음 |\n \n !!! tip \"알아두기\"\n@@ -544,6 +544,104 @@ LNB 아래쪽 **이용 중인 서비스** 영역에서 이 조직이나 프로\n - [프로젝트](#project)\n - [유저 메뉴](#user-menu)\n \n+<a id=\"layout-url-appkey\"></a>\n+### URL & Appkey\n+\n+**URL & Appkey** 창에서 서비스 API를 호출할 때 사용하는 **URL**, [Appkey](#term-appkey), [SecretKey](#term-secretkey)를 확인합니다. SecretKey를 사용하는 서비스라면 이 창에서 SecretKey를 생성하거나 재생성하고, SecretKey 인증을 적용할 수 있습니다.\n+\n+SecretKey를 재생성할 때 사용 중인 SecretKey를 바로 만료하지 않고 남겨 둘 수 있습니다. 새 SecretKey로 모두 바꾼 뒤 이전 SecretKey를 만료하면, API를 호출하는 애플리케이션을 멈추지 않고 SecretKey를 교체할 수 있습니다. SecretKey 인증을 적용하면 Appkey만으로 호출하던 API도 요청에 SecretKey를 포함해야 호출할 수 있습니다.\n+\n+<a id=\"layout-url-appkey-before-you-start\"></a>\n+#### 시작 전 준비\n+\n+- 들어가는 경로: 서비스 화면 [LNB](#layout-lnb-layout) 프로필 영역의 **URL & Appkey**. 프로젝트 서비스는 [프로젝트 설정 > 이용 중인 서비스](#project-setting-product-in-use)의 **URL & Appkey**로도 엽니다.\n+- 조회 권한이 없으면 **URL & Appkey** 창 대신 필요한 역할을 알리는 창이 나타납니다.\n+- 필요 권한\n+\n+    | 작업 | 권한 |\n+    |---|---|\n+    | URL, Appkey, SecretKey 조회 | 서비스별 `<서비스 권한 이름>:ProductAppKey.Get` |\n+    | SecretKey 생성 / 재생성 / 이전 SecretKey 만료 / SecretKey 인증 적용 | 서비스별 `<서비스 권한 이름>:ProductAppKey.UpdateSecretKey` |\n+\n+<a id=\"layout-url-appkey-layout\"></a>\n+#### 화면 구성\n+\n+창 제목에는 **URL & Appkey** 뒤에 서비스 이름이 함께 표시됩니다. 값이 있는 항목은 옆의 복사 버튼으로 복사합니다.\n+\n+| 항목 | 설명 |\n+|---|---|\n+| **URL** | 서비스 API 주소. 주소가 있는 서비스에만 표시 |\n+| **Appkey** | 서비스의 Appkey |\n+| **SecretKey** | SecretKey를 사용하는 서비스에만 표시. **재생성**으로 새 SecretKey를 발급. SecretKey를 아직 발급받지 않은 Appkey에는 값 대신 **생성**이 표시됨 |\n+| **이전 SecretKey** | **재생성 후 수동 만료**로 재생성한 뒤 아직 만료하지 않은 이전 SecretKey가 있을 때만 표시. **만료**로 만료 |\n+| **SecretKey 인증** | SecretKey를 발급받았고 SecretKey 인증을 아직 적용하지 않은 Appkey에만 표시. **미적용** 배지와 **적용** 버튼이 있음 |\n+\n+!!! tip \"알아두기\"\n+    - `<서비스 권한 이름>:ProductAppKey.UpdateSecretKey` 권한이 없으면 **생성**, **만료** 버튼과 SecretKey 값 옆의 **재생성** 버튼, **SecretKey 인증** 항목이 표시되지 않습니다. 다만 SecretKey를 아직 발급받지 않은 Appkey에는 SecretKey가 생성되지 않았다는 안내와 **재생성**이 표시됩니다. 이 **재생성**을 클릭하면 권한을 다시 확인합니다. 권한이 있으면 바로 SecretKey가 만들어지고, 없으면 필요한 역할을 알리는 창이 나타납니다.\n+    - **재생성**, **만료**, **적용**을 클릭하면 **URL & Appkey** 창이 닫힙니다. 열린 창에서 **취소**를 클릭하거나 SecretKey 인증을 적용한 뒤에는 **URL & Appkey** 창이 다시 열리지 않으므로, 값을 확인하려면 **URL & Appkey**를 다시 클릭합니다.\n+    - Appkey가 외부에 노출되거나 도용됐을 가능성이 있으면 NHN Cloud 고객 센터의 [1:1 문의](https://www.gov-nhncloud.com/kr/support/inquiry)에서 유형을 서비스/기타로 선택하고 Appkey 재발급을 신청합니다.\n+\n+<a id=\"layout-url-appkey-create\"></a>\n+#### SecretKey 생성\n+\n+SecretKey를 사용하는 서비스인데 SecretKey를 아직 발급받지 않은 Appkey에는 **SecretKey** 항목에 값 대신 **생성**이 표시됩니다. **생성**을 클릭하면 확인 창 없이 바로 SecretKey가 만들어지고, 열려 있는 **URL & Appkey** 창에 새 SecretKey가 표시됩니다.\n+\n+<a id=\"layout-url-appkey-regenerate\"></a>\n+#### SecretKey 재생성\n+\n+SecretKey를 새로 발급합니다. 재생성할 때 지금 사용 중인 SecretKey를 바로 만료할지, 직접 만료할 때까지 함께 사용할지 선택합니다.\n+\n+1. **SecretKey** 항목의 **재생성**을 클릭합니다.\n+    - **SecretKey 재생성** 창이 열립니다.\n+2. **이전 SecretKey 만료 방식**을 선택합니다.\n+    - 기본값은 **즉시 만료**입니다.\n+3. **확인**을 클릭합니다.\n+    - SecretKey가 재생성되고 **URL & Appkey** 창이 다시 열려 새 SecretKey가 표시됩니다.\n+    - **재생성 후 수동 만료**를 선택했으면 **이전 SecretKey** 항목에 이전 SecretKey가 함께 표시됩니다.\n+\n+!!! danger \"주의\"\n+    **즉시 만료**로 재생성하면 기존 SecretKey는 바로 사용할 수 없습니다. 기존 SecretKey를 사용하는 곳이 있으면 **재생성 후 수동 만료**를 선택해 새 SecretKey로 바꾼 뒤 이전 SecretKey를 만료하세요.\n+\n+!!! tip \"알아두기\"\n+    이전 SecretKey가 남아 있는 동안에는 **재생성**을 클릭할 수 없습니다. [이전 SecretKey를 만료](#layout-url-appkey-expire)한 뒤 재생성합니다.\n+\n+<a id=\"layout-url-appkey-regenerate-settings\"></a>\n+##### 설정 항목\n+\n+| 항목 | 설명 | 기본값 | 입력 범위 |\n+|---|---|---|---|\n+| 이전 SecretKey 만료 방식 | 재생성할 때 지금 사용 중인 SecretKey를 만료하는 방식<br>**즉시 만료**: 재생성하면 기존 SecretKey를 사용할 수 없음<br>**재생성 후 수동 만료**: 재생성한 뒤에도 직접 만료할 때까지 기존 SecretKey를 계속 사용할 수 있음 | 즉시 만료 | 즉시 만료, 재생성 후 수동 만료 |\n+\n+<a id=\"layout-url-appkey-expire\"></a>\n+#### 이전 SecretKey 만료\n+\n+**재생성 후 수동 만료**로 재생성한 뒤 남아 있는 이전 SecretKey를 만료합니다.\n+\n+1. **이전 SecretKey** 항목의 **만료**를 클릭합니다.\n+    - **이전 SecretKey 만료** 창이 열립니다.\n+2. **만료**를 클릭합니다.\n+    - 이전 SecretKey가 만료되고 **URL & Appkey** 창이 다시 열립니다.\n+    - **이전 SecretKey** 항목이 사라지고 **재생성**을 다시 클릭할 수 있습니다.\n+\n+!!! danger \"주의\"\n+    만료한 SecretKey는 더 이상 사용할 수 없습니다. 이전 SecretKey를 사용하는 곳을 모두 새 SecretKey로 바꾼 뒤 만료하세요.\n+\n+<a id=\"layout-url-appkey-secretkey-verify\"></a>\n+#### SecretKey 인증 적용\n+\n+SecretKey 인증을 적용하면 Appkey만으로 호출하던 API도 SecretKey가 있어야 호출됩니다. SecretKey를 발급받았고 SecretKey 인증을 아직 적용하지 않은 Appkey에만 **SecretKey 인증** 항목이 표시됩니다. SecretKey를 아직 발급받지 않았으면 항목이 표시되지 않으므로 먼저 [SecretKey를 생성](#layout-url-appkey-create)합니다. 이미 적용된 Appkey에도 표시되지 않습니다.\n+\n+1. **SecretKey 인증** 항목의 **적용**을 클릭합니다.\n+    - **SecretKey 인증 적용** 창이 열립니다.\n+2. **적용**을 클릭합니다.\n+    - SecretKey 인증이 바로 적용되고 적용했다는 알림이 표시됩니다.\n+\n+!!! danger \"주의\"\n+    SecretKey 인증은 적용 후에 해제할 수 없습니다. 적용하는 즉시 SecretKey가 포함되지 않은 API 요청은 인증에 실패하므로, 적용하기 전에 Appkey만으로 API를 호출하는 곳이 없는지 확인하세요.\n+\n+!!! tip \"알아두기\"\n+    일부 API(SDK에서 호출하는 API 등)는 SecretKey 인증을 적용한 뒤에도 Appkey만으로 호출할 수 있습니다. 대상 API는 각 서비스 사용자 가이드의 API 가이드를 참고합니다.\n+\n <a id=\"organization-management\"></a>\n <a id=\"org\"></a>\n ## 조직 { #org }\n@@ -1631,7 +1729,7 @@ NHN Cloud가 보내는 알림마다 누가, 어떤 방법(**Email**, **SMS**, **\n | 영역 | 설명 |\n |---|---|\n | **이용 중인 조직 서비스** | 활성화한 조직 서비스 목록. **비활성화**로 서비스 비활성화. 조직을 만들 때 자동으로 활성화되는 서비스(예: CloudTrail, Resource Watcher)에는 **비활성화** 버튼이 없음. 아래 [조직 서비스 비활성화](#org-setting-default-service-deactivate) 참고 |\n-| **이용 중인 프로젝트** | 조직의 프로젝트 목록. **프로젝트 이름 (프로젝트 ID)**, **프로젝트 ADMIN**(**조회**), **프로젝트 관리 역할**, **관리**(**삭제**, 내가 속한 프로젝트는 **바로가기**도) 열과 **프로젝트 이름으로 검색** 창이 있음. 프로젝트 삭제에는 `Organization.Project.Delete` 권한 필요 |\n+| **이용 중인 프로젝트** | 조직의 프로젝트 목록. **프로젝트 이름 (프로젝트 ID)**, **프로젝트 ADMIN**(**조회**), **관리**(**삭제**, 내가 속한 프로젝트는 **바로가기**도) 열과 **프로젝트 이름으로 검색** 창이 있음. 프로젝트 삭제에는 `Organization.Project.Delete` 권한 필요 |\n \n <a id=\"org-setting-default-service-deactivate\"></a>\n ##### 조직 서비스 비활성화 { #org-setting-default-service-deactivate }\n@@ -2750,7 +2848,7 @@ Cloud Monitoring 서비스에서 만든 대시보드 가운데 프로젝트에 \n \n | 작업 | 버튼 | 설명 |\n |---|---|---|\n-| URL과 Appkey 확인 | **URL & Appkey** | 서비스의 URL과 Appkey 확인 |\n+| URL과 Appkey 확인 | **URL & Appkey** | 서비스의 URL과 Appkey 확인. [URL & Appkey](#layout-url-appkey) 참고 |\n | 서비스 비활성화 | **비활성화** | 아래 절차로 비활성화. 기본 인프라 서비스는 묶음 전체에 버튼이 하나뿐이고 개별로 비활성화할 수 없음. 프로젝트에 기본으로 활성화되는 서비스(예: Cloud Monitoring)에는 **비활성화** 버튼이 없음 |\n | 마켓플레이스 서비스 비활성화 | **비활성화**(**마켓플레이스** 표) | 마켓플레이스 서비스는 해지하면 자동으로 비활성화됨을 알리고 [마켓플레이스 관리](#project-marketplace-management)로 이동할지 묻는 창이 열림 |\n \n@@ -3520,6 +3618,7 @@ IAM 계정 정보는 [IAM 계정](#term-iam-account)으로 로그인한 사용\n - <a id=\"term-lnb\"></a>**LNB**: 콘솔 화면 왼쪽의 메뉴 영역으로, 보고 있는 조직, 프로젝트, 서비스, 유저 메뉴에 맞는 메뉴를 표시합니다.\n - <a id=\"term-nhn-cloud-account\"></a>**NHN Cloud 계정**: NHN Cloud 이용 약관에 동의한 회원 계정으로, 서비스 이용 책임과 의무를 가지며 조직 관리에 사용됩니다. NHN Cloud 서비스 전체에서 유효하고, 소속된 조직이 삭제되어도 남습니다.\n - <a id=\"term-owner\"></a>**OWNER**: 조직을 만든 회원이 갖는 역할로, 조직 전체의 생성, 조회, 수정, 삭제 권한을 가집니다.\n+- <a id=\"term-secretkey\"></a>**SecretKey**: Appkey와 함께 서비스 API 인증에 사용하는 비밀 키입니다. SecretKey를 사용하는 서비스에만 있습니다.\n - <a id=\"term-user-access-key\"></a>**User Access Key**: NHN Cloud API를 호출할 때 사용자 인증에 사용하는 키입니다. Secret Access Key와 함께 토큰을 발급받아 Public API를 호출합니다.\n - <a id=\"term-governance\"></a>**거버넌스**: 조직 멤버가 지켜야 할 로그인, 접속, 개인정보 보호 같은 조직 공통 정책입니다.\n - <a id=\"term-role-deny\"></a>**거부 설정**: 역할 그룹에 추가한 역할의 연관 역할과 연관 권한 중 일부를 제외하는 설정입니다."
+        },
+        {
+          "filename": "ko/console-guide-ncgn.md",
+          "status": "modified",
+          "additions": 102,
+          "deletions": 3,
+          "patch": "@@ -474,7 +474,7 @@ LNB는 화면 왼쪽의 메뉴 영역입니다. 지금 보고 있는 화면이 \n | 버튼 | 설명 |\n |---|---|\n | 홈 버튼 | 이 서비스가 속한 조직 홈 또는 프로젝트 홈으로 이동 |\n-| **URL & Appkey** | 이 서비스의 **URL**과 [Appkey](#term-appkey)를 표시하는 창을 엶. SecretKey를 쓰는 서비스는 **SecretKey**도 표시 |\n+| **URL & Appkey** | 이 서비스의 **URL**과 [Appkey](#term-appkey)를 표시하는 창을 엶. SecretKey를 사용하는 서비스는 **SecretKey**도 표시하고 SecretKey를 재생성하고 SecretKey 인증을 적용할 수 있음. [URL & Appkey](#layout-url-appkey) 참고 |\n | **사용자 가이드** | 이 서비스의 사용자 가이드를 새 창에서 엶. 가이드가 없는 서비스에는 보이지 않음 |\n \n !!! tip \"알아두기\"\n@@ -535,6 +535,104 @@ LNB 아래쪽 **이용 중인 서비스** 영역에서 이 조직이나 프로\n - [프로젝트](#project)\n - [유저 메뉴](#user-menu)\n \n+<a id=\"layout-url-appkey\"></a>\n+### URL & Appkey\n+\n+**URL & Appkey** 창에서 서비스 API를 호출할 때 사용하는 **URL**, [Appkey](#term-appkey), [SecretKey](#term-secretkey)를 확인합니다. SecretKey를 사용하는 서비스라면 이 창에서 SecretKey를 생성하거나 재생성하고, SecretKey 인증을 적용할 수 있습니다.\n+\n+SecretKey를 재생성할 때 사용 중인 SecretKey를 바로 만료하지 않고 남겨 둘 수 있습니다. 새 SecretKey로 모두 바꾼 뒤 이전 SecretKey를 만료하면, API를 호출하는 애플리케이션을 멈추지 않고 SecretKey를 교체할 수 있습니다. SecretKey 인증을 적용하면 Appkey만으로 호출하던 API도 요청에 SecretKey를 포함해야 호출할 수 있습니다.\n+\n+<a id=\"layout-url-appkey-before-you-start\"></a>\n+#### 시작 전 준비\n+\n+- 들어가는 경로: 서비스 화면 [LNB](#layout-lnb-layout) 프로필 영역의 **URL & Appkey**. 프로젝트 서비스는 [프로젝트 설정 > 이용 중인 서비스](#project-setting-product-in-use)의 **URL & Appkey**로도 엽니다.\n+- 조회 권한이 없으면 **URL & Appkey** 창 대신 필요한 역할을 알리는 창이 나타납니다.\n+- 필요 권한\n+\n+    | 작업 | 권한 |\n+    |---|---|\n+    | URL, Appkey, SecretKey 조회 | 서비스별 `<서비스 권한 이름>:ProductAppKey.Get` |\n+    | SecretKey 생성 / 재생성 / 이전 SecretKey 만료 / SecretKey 인증 적용 | 서비스별 `<서비스 권한 이름>:ProductAppKey.UpdateSecretKey` |\n+\n+<a id=\"layout-url-appkey-layout\"></a>\n+#### 화면 구성\n+\n+창 제목에는 **URL & Appkey** 뒤에 서비스 이름이 함께 표시됩니다. 값이 있는 항목은 옆의 복사 버튼으로 복사합니다.\n+\n+| 항목 | 설명 |\n+|---|---|\n+| **URL** | 서비스 API 주소. 주소가 있는 서비스에만 표시 |\n+| **Appkey** | 서비스의 Appkey |\n+| **SecretKey** | SecretKey를 사용하는 서비스에만 표시. **재생성**으로 새 SecretKey를 발급. SecretKey를 아직 발급받지 않은 Appkey에는 값 대신 **생성**이 표시됨 |\n+| **이전 SecretKey** | **재생성 후 수동 만료**로 재생성한 뒤 아직 만료하지 않은 이전 SecretKey가 있을 때만 표시. **만료**로 만료 |\n+| **SecretKey 인증** | SecretKey를 발급받았고 SecretKey 인증을 아직 적용하지 않은 Appkey에만 표시. **미적용** 배지와 **적용** 버튼이 있음 |\n+\n+!!! tip \"알아두기\"\n+    - `<서비스 권한 이름>:ProductAppKey.UpdateSecretKey` 권한이 없으면 **생성**, **만료** 버튼과 SecretKey 값 옆의 **재생성** 버튼, **SecretKey 인증** 항목이 표시되지 않습니다. 다만 SecretKey를 아직 발급받지 않은 Appkey에는 SecretKey가 생성되지 않았다는 안내와 **재생성**이 표시됩니다. 이 **재생성**을 클릭하면 권한을 다시 확인합니다. 권한이 있으면 바로 SecretKey가 만들어지고, 없으면 필요한 역할을 알리는 창이 나타납니다.\n+    - **재생성**, **만료**, **적용**을 클릭하면 **URL & Appkey** 창이 닫힙니다. 열린 창에서 **취소**를 클릭하거나 SecretKey 인증을 적용한 뒤에는 **URL & Appkey** 창이 다시 열리지 않으므로, 값을 확인하려면 **URL & Appkey**를 다시 클릭합니다.\n+    - Appkey가 외부에 노출되거나 도용됐을 가능성이 있으면 NHN Cloud 고객 센터의 [1:1 문의](https://gncloud.go.kr/kr/support/inquiry)에서 유형을 서비스/기타로 선택하고 Appkey 재발급을 신청합니다.\n+\n+<a id=\"layout-url-appkey-create\"></a>\n+#### SecretKey 생성\n+\n+SecretKey를 사용하는 서비스인데 SecretKey를 아직 발급받지 않은 Appkey에는 **SecretKey** 항목에 값 대신 **생성**이 표시됩니다. **생성**을 클릭하면 확인 창 없이 바로 SecretKey가 만들어지고, 열려 있는 **URL & Appkey** 창에 새 SecretKey가 표시됩니다.\n+\n+<a id=\"layout-url-appkey-regenerate\"></a>\n+#### SecretKey 재생성\n+\n+SecretKey를 새로 발급합니다. 재생성할 때 지금 사용 중인 SecretKey를 바로 만료할지, 직접 만료할 때까지 함께 사용할지 선택합니다.\n+\n+1. **SecretKey** 항목의 **재생성**을 클릭합니다.\n+    - **SecretKey 재생성** 창이 열립니다.\n+2. **이전 SecretKey 만료 방식**을 선택합니다.\n+    - 기본값은 **즉시 만료**입니다.\n+3. **확인**을 클릭합니다.\n+    - SecretKey가 재생성되고 **URL & Appkey** 창이 다시 열려 새 SecretKey가 표시됩니다.\n+    - **재생성 후 수동 만료**를 선택했으면 **이전 SecretKey** 항목에 이전 SecretKey가 함께 표시됩니다.\n+\n+!!! danger \"주의\"\n+    **즉시 만료**로 재생성하면 기존 SecretKey는 바로 사용할 수 없습니다. 기존 SecretKey를 사용하는 곳이 있으면 **재생성 후 수동 만료**를 선택해 새 SecretKey로 바꾼 뒤 이전 SecretKey를 만료하세요.\n+\n+!!! tip \"알아두기\"\n+    이전 SecretKey가 남아 있는 동안에는 **재생성**을 클릭할 수 없습니다. [이전 SecretKey를 만료](#layout-url-appkey-expire)한 뒤 재생성합니다.\n+\n+<a id=\"layout-url-appkey-regenerate-settings\"></a>\n+##### 설정 항목\n+\n+| 항목 | 설명 | 기본값 | 입력 범위 |\n+|---|---|---|---|\n+| 이전 SecretKey 만료 방식 | 재생성할 때 지금 사용 중인 SecretKey를 만료하는 방식<br>**즉시 만료**: 재생성하면 기존 SecretKey를 사용할 수 없음<br>**재생성 후 수동 만료**: 재생성한 뒤에도 직접 만료할 때까지 기존 SecretKey를 계속 사용할 수 있음 | 즉시 만료 | 즉시 만료, 재생성 후 수동 만료 |\n+\n+<a id=\"layout-url-appkey-expire\"></a>\n+#### 이전 SecretKey 만료\n+\n+**재생성 후 수동 만료**로 재생성한 뒤 남아 있는 이전 SecretKey를 만료합니다.\n+\n+1. **이전 SecretKey** 항목의 **만료**를 클릭합니다.\n+    - **이전 SecretKey 만료** 창이 열립니다.\n+2. **만료**를 클릭합니다.\n+    - 이전 SecretKey가 만료되고 **URL & Appkey** 창이 다시 열립니다.\n+    - **이전 SecretKey** 항목이 사라지고 **재생성**을 다시 클릭할 수 있습니다.\n+\n+!!! danger \"주의\"\n+    만료한 SecretKey는 더 이상 사용할 수 없습니다. 이전 SecretKey를 사용하는 곳을 모두 새 SecretKey로 바꾼 뒤 만료하세요.\n+\n+<a id=\"layout-url-appkey-secretkey-verify\"></a>\n+#### SecretKey 인증 적용\n+\n+SecretKey 인증을 적용하면 Appkey만으로 호출하던 API도 SecretKey가 있어야 호출됩니다. SecretKey를 발급받았고 SecretKey 인증을 아직 적용하지 않은 Appkey에만 **SecretKey 인증** 항목이 표시됩니다. SecretKey를 아직 발급받지 않았으면 항목이 표시되지 않으므로 먼저 [SecretKey를 생성](#layout-url-appkey-create)합니다. 이미 적용된 Appkey에도 표시되지 않습니다.\n+\n+1. **SecretKey 인증** 항목의 **적용**을 클릭합니다.\n+    - **SecretKey 인증 적용** 창이 열립니다.\n+2. **적용**을 클릭합니다.\n+    - SecretKey 인증이 바로 적용되고 적용했다는 알림이 표시됩니다.\n+\n+!!! danger \"주의\"\n+    SecretKey 인증은 적용 후에 해제할 수 없습니다. 적용하는 즉시 SecretKey가 포함되지 않은 API 요청은 인증에 실패하므로, 적용하기 전에 Appkey만으로 API를 호출하는 곳이 없는지 확인하세요.\n+\n+!!! tip \"알아두기\"\n+    일부 API(SDK에서 호출하는 API 등)는 SecretKey 인증을 적용한 뒤에도 Appkey만으로 호출할 수 있습니다. 대상 API는 각 서비스 사용자 가이드의 API 가이드를 참고합니다.\n+\n <a id=\"organization-management\"></a>\n <a id=\"org\"></a>\n ## 조직 { #org }\n@@ -1493,7 +1591,7 @@ NHN Cloud가 보내는 알림마다 누가, 어떤 방법(**Email**, **SMS**)으\n | 영역 | 설명 |\n |---|---|\n | **이용 중인 조직 서비스** | 활성화한 조직 서비스 목록. **비활성화**로 서비스 비활성화. 조직을 만들 때 자동으로 활성화되는 서비스(예: CloudTrail, Resource Watcher)에는 **비활성화** 버튼이 없음. 아래 [조직 서비스 비활성화](#org-setting-default-service-deactivate) 참고 |\n-| **이용 중인 프로젝트** | 조직의 프로젝트 목록. **프로젝트 이름 (프로젝트 ID)**, **프로젝트 ADMIN**(**조회**), **프로젝트 관리 역할**, **관리**(**삭제**, 내가 속한 프로젝트는 **바로가기**도) 열과 **프로젝트 이름으로 검색** 창이 있음. 프로젝트 삭제에는 `Organization.Project.Delete` 권한 필요 |\n+| **이용 중인 프로젝트** | 조직의 프로젝트 목록. **프로젝트 이름 (프로젝트 ID)**, **프로젝트 ADMIN**(**조회**), **관리**(**삭제**, 내가 속한 프로젝트는 **바로가기**도) 열과 **프로젝트 이름으로 검색** 창이 있음. 프로젝트 삭제에는 `Organization.Project.Delete` 권한 필요 |\n \n <a id=\"org-setting-default-service-deactivate\"></a>\n ##### 조직 서비스 비활성화 { #org-setting-default-service-deactivate }\n@@ -2489,7 +2587,7 @@ Cloud Monitoring 서비스에서 만든 대시보드 가운데 프로젝트에 \n \n | 작업 | 버튼 | 설명 |\n |---|---|---|\n-| URL과 Appkey 확인 | **URL & Appkey** | 서비스의 URL과 Appkey 확인 |\n+| URL과 Appkey 확인 | **URL & Appkey** | 서비스의 URL과 Appkey 확인. [URL & Appkey](#layout-url-appkey) 참고 |\n | 서비스 비활성화 | **비활성화** | 아래 절차로 비활성화. 기본 인프라 서비스는 묶음 전체에 버튼이 하나뿐이고 개별로 비활성화할 수 없음. 프로젝트에 기본으로 활성화되는 서비스(예: Cloud Monitoring)에는 **비활성화** 버튼이 없음 |\n \n 서비스를 비활성화하려면 다음과 같이 합니다.\n@@ -3051,6 +3149,7 @@ IAM 계정 정보는 [IAM 계정](#term-iam-account)으로 로그인한 사용\n - <a id=\"term-lnb\"></a>**LNB**: 콘솔 화면 왼쪽의 메뉴 영역으로, 보고 있는 조직, 프로젝트, 서비스, 유저 메뉴에 맞는 메뉴를 표시합니다.\n - <a id=\"term-nhn-cloud-account\"></a>**NHN Cloud 계정**: NHN Cloud 이용 약관에 동의한 회원 계정으로, 서비스 이용 책임과 의무를 가지며 조직 관리에 사용됩니다. NHN Cloud 서비스 전체에서 유효하고, 소속된 조직이 삭제되어도 남습니다.\n - <a id=\"term-owner\"></a>**OWNER**: 조직을 만든 회원이 갖는 역할로, 조직 전체의 생성, 조회, 수정, 삭제 권한을 가집니다.\n+- <a id=\"term-secretkey\"></a>**SecretKey**: Appkey와 함께 서비스 API 인증에 사용하는 비밀 키입니다. SecretKey를 사용하는 서비스에만 있습니다.\n - <a id=\"term-user-access-key\"></a>**User Access Key**: NHN Cloud API를 호출할 때 사용자 인증에 사용하는 키입니다. Secret Access Key와 함께 토큰을 발급받아 Public API를 호출합니다.\n - <a id=\"term-governance\"></a>**거버넌스**: 조직 멤버가 지켜야 할 로그인, 접속, 개인정보 보호 같은 조직 공통 정책입니다.\n - <a id=\"term-role-deny\"></a>**거부 설정**: 역할 그룹에 추가한 역할의 연관 역할과 연관 권한 중 일부를 제외하는 설정입니다."
+        },
+        {
+          "filename": "ko/console-guide.md",
+          "status": "modified",
+          "additions": 103,
+          "deletions": 4,
+          "patch": "@@ -1,4 +1,4 @@\n-<!-- pre-align:aligned sig=ee8ed51b0269 -->\n+<!-- pre-align:aligned sig=585c6e0e3dea -->\n \n <a id=\"nhn-cloud-console-guide\"></a>\n # 콘솔 가이드 { #nhn-cloud-console-guide }\n@@ -494,7 +494,7 @@ LNB는 화면 왼쪽의 메뉴 영역입니다. 지금 보고 있는 화면이 \n | 버튼 | 설명 |\n |---|---|\n | 홈 버튼 | 이 서비스가 속한 조직 홈 또는 프로젝트 홈으로 이동 |\n-| **URL & Appkey** | 이 서비스의 **URL**과 [Appkey](#term-appkey)를 표시하는 창을 엶. SecretKey를 쓰는 서비스는 **SecretKey**도 표시 |\n+| **URL & Appkey** | 이 서비스의 **URL**과 [Appkey](#term-appkey)를 표시하는 창을 엶. SecretKey를 사용하는 서비스는 **SecretKey**도 표시하고 SecretKey를 재생성하고 SecretKey 인증을 적용할 수 있음. [URL & Appkey](#layout-url-appkey) 참고 |\n | **사용자 가이드** | 이 서비스의 사용자 가이드를 새 창에서 엶. 가이드가 없는 서비스에는 보이지 않음 |\n \n !!! tip \"알아두기\"\n@@ -556,6 +556,104 @@ LNB 아래쪽 **이용 중인 서비스** 영역에서 이 조직이나 프로\n - [프로젝트](#project)\n - [유저 메뉴](#user-menu)\n \n+<a id=\"layout-url-appkey\"></a>\n+### URL & Appkey\n+\n+**URL & Appkey** 창에서 서비스 API를 호출할 때 사용하는 **URL**, [Appkey](#term-appkey), [SecretKey](#term-secretkey)를 확인합니다. SecretKey를 사용하는 서비스라면 이 창에서 SecretKey를 생성하거나 재생성하고, SecretKey 인증을 적용할 수 있습니다.\n+\n+SecretKey를 재생성할 때 사용 중인 SecretKey를 바로 만료하지 않고 남겨 둘 수 있습니다. 새 SecretKey로 모두 바꾼 뒤 이전 SecretKey를 만료하면, API를 호출하는 애플리케이션을 멈추지 않고 SecretKey를 교체할 수 있습니다. SecretKey 인증을 적용하면 Appkey만으로 호출하던 API도 요청에 SecretKey를 포함해야 호출할 수 있습니다.\n+\n+<a id=\"layout-url-appkey-before-you-start\"></a>\n+#### 시작 전 준비\n+\n+- 들어가는 경로: 서비스 화면 [LNB](#layout-lnb-layout) 프로필 영역의 **URL & Appkey**. 프로젝트 서비스는 [프로젝트 설정 > 이용 중인 서비스](#project-setting-product-in-use)의 **URL & Appkey**로도 엽니다.\n+- 조회 권한이 없으면 **URL & Appkey** 창 대신 필요한 역할을 알리는 창이 나타납니다.\n+- 필요 권한\n+\n+    | 작업 | 권한 |\n+    |---|---|\n+    | URL, Appkey, SecretKey 조회 | 서비스별 `<서비스 권한 이름>:ProductAppKey.Get` |\n+    | SecretKey 생성 / 재생성 / 이전 SecretKey 만료 / SecretKey 인증 적용 | 서비스별 `<서비스 권한 이름>:ProductAppKey.UpdateSecretKey` |\n+\n+<a id=\"layout-url-appkey-layout\"></a>\n+#### 화면 구성\n+\n+창 제목에는 **URL & Appkey** 뒤에 서비스 이름이 함께 표시됩니다. 값이 있는 항목은 옆의 복사 버튼으로 복사합니다.\n+\n+| 항목 | 설명 |\n+|---|---|\n+| **URL** | 서비스 API 주소. 주소가 있는 서비스에만 표시 |\n+| **Appkey** | 서비스의 Appkey |\n+| **SecretKey** | SecretKey를 사용하는 서비스에만 표시. **재생성**으로 새 SecretKey를 발급. SecretKey를 아직 발급받지 않은 Appkey에는 값 대신 **생성**이 표시됨 |\n+| **이전 SecretKey** | **재생성 후 수동 만료**로 재생성한 뒤 아직 만료하지 않은 이전 SecretKey가 있을 때만 표시. **만료**로 만료 |\n+| **SecretKey 인증** | SecretKey를 발급받았고 SecretKey 인증을 아직 적용하지 않은 Appkey에만 표시. **미적용** 배지와 **적용** 버튼이 있음 |\n+\n+!!! tip \"알아두기\"\n+    - `<서비스 권한 이름>:ProductAppKey.UpdateSecretKey` 권한이 없으면 **생성**, **만료** 버튼과 SecretKey 값 옆의 **재생성** 버튼, **SecretKey 인증** 항목이 표시되지 않습니다. 다만 SecretKey를 아직 발급받지 않은 Appkey에는 SecretKey가 생성되지 않았다는 안내와 **재생성**이 표시됩니다. 이 **재생성**을 클릭하면 권한을 다시 확인합니다. 권한이 있으면 바로 SecretKey가 만들어지고, 없으면 필요한 역할을 알리는 창이 나타납니다.\n+    - **재생성**, **만료**, **적용**을 클릭하면 **URL & Appkey** 창이 닫힙니다. 열린 창에서 **취소**를 클릭하거나 SecretKey 인증을 적용한 뒤에는 **URL & Appkey** 창이 다시 열리지 않으므로, 값을 확인하려면 **URL & Appkey**를 다시 클릭합니다.\n+    - Appkey가 외부에 노출되거나 도용됐을 가능성이 있으면 NHN Cloud 고객 센터의 [1:1 문의](https://www.nhncloud.com/kr/support/inquiry)에서 유형을 서비스/기타로 선택하고 Appkey 재발급을 신청합니다.\n+\n+<a id=\"layout-url-appkey-create\"></a>\n+#### SecretKey 생성\n+\n+SecretKey를 사용하는 서비스인데 SecretKey를 아직 발급받지 않은 Appkey에는 **SecretKey** 항목에 값 대신 **생성**이 표시됩니다. **생성**을 클릭하면 확인 창 없이 바로 SecretKey가 만들어지고, 열려 있는 **URL & Appkey** 창에 새 SecretKey가 표시됩니다.\n+\n+<a id=\"layout-url-appkey-regenerate\"></a>\n+#### SecretKey 재생성\n+\n+SecretKey를 새로 발급합니다. 재생성할 때 지금 사용 중인 SecretKey를 바로 만료할지, 직접 만료할 때까지 함께 사용할지 선택합니다.\n+\n+1. **SecretKey** 항목의 **재생성**을 클릭합니다.\n+    - **SecretKey 재생성** 창이 열립니다.\n+2. **이전 SecretKey 만료 방식**을 선택합니다.\n+    - 기본값은 **즉시 만료**입니다.\n+3. **확인**을 클릭합니다.\n+    - SecretKey가 재생성되고 **URL & Appkey** 창이 다시 열려 새 SecretKey가 표시됩니다.\n+    - **재생성 후 수동 만료**를 선택했으면 **이전 SecretKey** 항목에 이전 SecretKey가 함께 표시됩니다.\n+\n+!!! danger \"주의\"\n+    **즉시 만료**로 재생성하면 기존 SecretKey는 바로 사용할 수 없습니다. 기존 SecretKey를 사용하는 곳이 있으면 **재생성 후 수동 만료**를 선택해 새 SecretKey로 바꾼 뒤 이전 SecretKey를 만료하세요.\n+\n+!!! tip \"알아두기\"\n+    이전 SecretKey가 남아 있는 동안에는 **재생성**을 클릭할 수 없습니다. [이전 SecretKey를 만료](#layout-url-appkey-expire)한 뒤 재생성합니다.\n+\n+<a id=\"layout-url-appkey-regenerate-settings\"></a>\n+##### 설정 항목\n+\n+| 항목 | 설명 | 기본값 | 입력 범위 |\n+|---|---|---|---|\n+| 이전 SecretKey 만료 방식 | 재생성할 때 지금 사용 중인 SecretKey를 만료하는 방식<br>**즉시 만료**: 재생성하면 기존 SecretKey를 사용할 수 없음<br>**재생성 후 수동 만료**: 재생성한 뒤에도 직접 만료할 때까지 기존 SecretKey를 계속 사용할 수 있음 | 즉시 만료 | 즉시 만료, 재생성 후 수동 만료 |\n+\n+<a id=\"layout-url-appkey-expire\"></a>\n+#### 이전 SecretKey 만료\n+\n+**재생성 후 수동 만료**로 재생성한 뒤 남아 있는 이전 SecretKey를 만료합니다.\n+\n+1. **이전 SecretKey** 항목의 **만료**를 클릭합니다.\n+    - **이전 SecretKey 만료** 창이 열립니다.\n+2. **만료**를 클릭합니다.\n+    - 이전 SecretKey가 만료되고 **URL & Appkey** 창이 다시 열립니다.\n+    - **이전 SecretKey** 항목이 사라지고 **재생성**을 다시 클릭할 수 있습니다.\n+\n+!!! danger \"주의\"\n+    만료한 SecretKey는 더 이상 사용할 수 없습니다. 이전 SecretKey를 사용하는 곳을 모두 새 SecretKey로 바꾼 뒤 만료하세요.\n+\n+<a id=\"layout-url-appkey-secretkey-verify\"></a>\n+#### SecretKey 인증 적용\n+\n+SecretKey 인증을 적용하면 Appkey만으로 호출하던 API도 SecretKey가 있어야 호출됩니다. SecretKey를 발급받았고 SecretKey 인증을 아직 적용하지 않은 Appkey에만 **SecretKey 인증** 항목이 표시됩니다. SecretKey를 아직 발급받지 않았으면 항목이 표시되지 않으므로 먼저 [SecretKey를 생성](#layout-url-appkey-create)합니다. 이미 적용된 Appkey에도 표시되지 않습니다.\n+\n+1. **SecretKey 인증** 항목의 **적용**을 클릭합니다.\n+    - **SecretKey 인증 적용** 창이 열립니다.\n+2. **적용**을 클릭합니다.\n+    - SecretKey 인증이 바로 적용되고 적용했다는 알림이 표시됩니다.\n+\n+!!! danger \"주의\"\n+    SecretKey 인증은 적용 후에 해제할 수 없습니다. 적용하는 즉시 SecretKey가 포함되지 않은 API 요청은 인증에 실패하므로, 적용하기 전에 Appkey만으로 API를 호출하는 곳이 없는지 확인하세요.\n+\n+!!! tip \"알아두기\"\n+    일부 API(SDK에서 호출하는 API 등)는 SecretKey 인증을 적용한 뒤에도 Appkey만으로 호출할 수 있습니다. 대상 API는 각 서비스 사용자 가이드의 API 가이드를 참고합니다.\n+\n <a id=\"organization-management\"></a>\n <a id=\"org\"></a>\n ## 조직 { #org }\n@@ -1643,7 +1741,7 @@ NHN Cloud가 보내는 알림마다 누가, 어떤 방법(**Email**, **SMS**, **\n | 영역 | 설명 |\n |---|---|\n | **이용 중인 조직 서비스** | 활성화한 조직 서비스 목록. **비활성화**로 서비스 비활성화. 조직을 만들 때 자동으로 활성화되는 서비스(예: CloudTrail, Resource Watcher)에는 **비활성화** 버튼이 없음. 아래 [조직 서비스 비활성화](#org-setting-default-service-deactivate) 참고 |\n-| **이용 중인 프로젝트** | 조직의 프로젝트 목록. **프로젝트 이름 (프로젝트 ID)**, **프로젝트 ADMIN**(**조회**), **프로젝트 관리 역할**, **관리**(**삭제**, 내가 속한 프로젝트는 **바로가기**도) 열과 **프로젝트 이름으로 검색** 창이 있음. 프로젝트 삭제에는 `Organization.Project.Delete` 권한 필요 |\n+| **이용 중인 프로젝트** | 조직의 프로젝트 목록. **프로젝트 이름 (프로젝트 ID)**, **프로젝트 ADMIN**(**조회**), **관리**(**삭제**, 내가 속한 프로젝트는 **바로가기**도) 열과 **프로젝트 이름으로 검색** 창이 있음. 프로젝트 삭제에는 `Organization.Project.Delete` 권한 필요 |\n \n <a id=\"org-setting-default-service-deactivate\"></a>\n ##### 조직 서비스 비활성화 { #org-setting-default-service-deactivate }\n@@ -2792,7 +2890,7 @@ S3 API 자격 증명을 삭제하려면 다음과 같이 합니다.\n \n | 작업 | 버튼 | 설명 |\n |---|---|---|\n-| URL과 Appkey 확인 | **URL & Appkey** | 서비스의 URL과 Appkey 확인 |\n+| URL과 Appkey 확인 | **URL & Appkey** | 서비스의 URL과 Appkey 확인. [URL & Appkey](#layout-url-appkey) 참고 |\n | 서비스 비활성화 | **비활성화** | 아래 절차로 비활성화. 기본 인프라 서비스는 묶음 전체에 버튼이 하나뿐이고 개별로 비활성화할 수 없음. 프로젝트에 기본으로 활성화되는 서비스(예: Cloud Monitoring)에는 **비활성화** 버튼이 없음 |\n | 마켓플레이스 서비스 비활성화 | **비활성화**(**마켓플레이스** 표) | 마켓플레이스 서비스는 해지하면 자동으로 비활성화됨을 알리고 [마켓플레이스 관리](#project-marketplace-management)로 이동할지 묻는 창이 열림 |\n \n@@ -3599,6 +3697,7 @@ IAM 계정 정보는 [IAM 계정](#term-iam-account)으로 로그인한 사용\n - <a id=\"term-lnb\"></a>**LNB**: 콘솔 화면 왼쪽의 메뉴 영역으로, 보고 있는 조직, 프로젝트, 서비스, 유저 메뉴에 맞는 메뉴를 표시합니다.\n - <a id=\"term-nhn-cloud-account\"></a>**NHN Cloud 계정**: NHN Cloud 이용 약관에 동의한 회원 계정으로, 서비스 이용 책임과 의무를 가지며 조직 관리에 사용됩니다. NHN Cloud 서비스 전체에서 유효하고, 소속된 조직이 삭제되어도 남습니다.\n - <a id=\"term-owner\"></a>**OWNER**: 조직을 만든 회원이 갖는 역할로, 조직 전체의 생성, 조회, 수정, 삭제 권한을 가집니다.\n+- <a id=\"term-secretkey\"></a>**SecretKey**: Appkey와 함께 서비스 API 인증에 사용하는 비밀 키입니다. SecretKey를 사용하는 서비스에만 있습니다.\n - <a id=\"term-user-access-key\"></a>**User Access Key**: NHN Cloud API를 호출할 때 사용자 인증에 사용하는 키입니다. Secret Access Key와 함께 토큰을 발급받아 Public API를 호출합니다.\n - <a id=\"term-governance\"></a>**거버넌스**: 조직 멤버가 지켜야 할 로그인, 접속, 개인정보 보호 같은 조직 공통 정책입니다.\n - <a id=\"term-role-deny\"></a>**거부 설정**: 역할 그룹에 추가한 역할의 연관 역할과 연관 권한 중 일부를 제외하는 설정입니다."
+        }
+      ],
+      "affectedGuides": [],
+      "analysisMethod": "repo-mapping",
+      "deployContext": [],
+      "detectedAt": "2026-12-14T00:32:50.374Z"
+    }
+  ],
   "history": [
+    {
+      "pollDate": "2026-12-14T00:32:54.244Z",
+      "changes": [
+        {
+          "id": "ghe-Server-Security-Check-1797208367269",
+          "source": "ghe",
+          "repo": "Server-Security-Check",
+          "previousSha": "9e0a37610fcf77484a692ca662e448602767a4c3",
+          "currentSha": "3c10b331ea1f61ef54294b53106109906a449fa3",
+          "compareUrl": "https://github.nhnent.com/cloud-docs/Server-Security-Check/compare/9e0a37610fcf77484a692ca662e448602767a4c3...3c10b331ea1f61ef54294b53106109906a449fa3",
+          "mdChanges": 3,
+          "files": [
+            {
+              "filename": "ko/api-guide.md",
+              "status": "modified",
+              "additions": 1,
+              "deletions": 1
+            },
+            {
+              "filename": "ko/console-guide.md",
+              "status": "modified",
+              "additions": 7,
+              "deletions": 1
+            },
+            {
+              "filename": "ko/release-notes.md",
+              "status": "modified",
+              "additions": 9,
+              "deletions": 2
+            }
+          ],
+          "affectedGuides": [],
+          "analysisMethod": "repo-mapping",
+          "deployContext": [],
+          "detectedAt": "2026-12-14T00:32:47.269Z"
+        },
+        {
+          "id": "ghe-TOAST-Cloud-1797208370374",
+          "source": "ghe",
+          "repo": "TOAST-Cloud",
+          "previousSha": "b231632343514be80189dfd3a6068bec8be73caa",
+          "currentSha": "7a1fbc75223f405a564dc4732ab90a769e1b9bd6",
+          "compareUrl": "https://github.nhnent.com/cloud-docs/TOAST-Cloud/compare/b231632343514be80189dfd3a6068bec8be73caa...7a1fbc75223f405a564dc4732ab90a769e1b9bd6",
+          "mdChanges": 3,
+          "files": [
+            {
+              "filename": "ko/console-guide-gov.md",
+              "status": "modified",
+              "additions": 102,
+              "deletions": 3
+            },
+            {
+              "filename": "ko/console-guide-ncgn.md",
+              "status": "modified",
+              "additions": 102,
+              "deletions": 3
+            },
+            {
+              "filename": "ko/console-guide.md",
+              "status": "modified",
+              "additions": 103,
+              "deletions": 4
+            }
+          ],
+          "affectedGuides": [],
+          "analysisMethod": "repo-mapping",
+          "deployContext": [],
+          "detectedAt": "2026-12-14T00:32:50.374Z"
+        }
+      ]
+    },
     {
       "pollDate": "2026-12-03T01:30:04.680Z",
       "changes": [
@@ -6983,6 +7127,10 @@
     "ghe-Network-Load-Balancer-1795564293962",
     "ghe-Network-VPC-1795564294291",
     "ghe-Security-Groups-1795564299786",
-    "ghe-Storage-Object-Storage-1795564303043"
+    "ghe-Storage-Object-Storage-1795564303043",
+    "ghe-Compute-1796261377113",
+    "ghe-Compute-Instance-1796261378678",
+    "ghe-Network-Load-Balancer-1796261388960",
+    "ghe-Storage-Object-Storage-1796261397573"
   ]
 }
