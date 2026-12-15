@@ -97,7 +97,7 @@ systemctl enable --now nginx
 
 # 2) CPU 부하 - vCPU 수만큼 무한 루프를 실행하고 900초 뒤 자동 종료
 for i in $(seq $(nproc)); do
-  setsid nohup timeout 900s bash -c 'while :; do :; done' >/dev/null 2>&1 </dev/null &
+  setsid nohup timeout 600s bash -c 'while :; do :; done' >/dev/null 2>&1 </dev/null &
 done
 ```
 
