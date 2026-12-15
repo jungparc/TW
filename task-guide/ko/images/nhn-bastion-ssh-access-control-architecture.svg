@@ -101,7 +101,7 @@
       <path class="st15" d="M236.27,70.8h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
       <text class="st11" transform="translate(233.69 83.8)"><tspan x="0" y="0">1</tspan></text>
     </g>
-    <text class="st14" transform="translate(251.32 76.82)"><tspan x="0" y="0">서비스 활성화</tspan><tspan x="0" y="13.2">/웹 터미널 생성</tspan></text>
+    <text class="st14" transform="translate(251.32 83.42)"><tspan x="0" y="0">웹 터미널 생성</tspan></text>
   </g>
   <circle class="st16" cx="52" cy="137.19" r="28"/>
   <g>
@@ -114,7 +114,7 @@
     <path class="st15" d="M100.15,70.8h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
     <text class="st11" transform="translate(96.54 83.8)"><tspan x="0" y="0">4</tspan></text>
   </g>
-  <text class="st14" transform="translate(115.85 83.42)"><tspan x="0" y="0">SSH 접속</tspan></text>
+  <text class="st14" transform="translate(115.85 83.42)"><tspan x="0" y="0">인스턴스 접속</tspan></text>
   <rect class="st17" x="121.62" y="123.19" width="88" height="28" rx="6" ry="6"/>
   <text class="st4" transform="translate(139.18 140.19)"><tspan x="0" y="0">IP 접근 제어</tspan></text>
   <line class="st18" x1="80" y1="137.19" x2="113.75" y2="137.19"/>
@@ -142,13 +142,13 @@
   <polygon class="st6" points="338 118.19 345 112.19 336 111.19 338 118.19"/>
   <line class="st18" x1="304" y1="150.19" x2="337" y2="152.19"/>
   <polygon class="st6" points="337 148.69 345 152.19 337 155.69 337 148.69"/>
-  <line class="st18" x1="455" y1="112.19" x2="482" y2="112.19"/>
-  <polygon class="st6" points="482 108.69 490 112.19 482 115.69 482 108.69"/>
-  <line class="st18" x1="455" y1="152.19" x2="482" y2="152.19"/>
-  <polygon class="st6" points="482 148.69 490 152.19 482 155.69 482 148.69"/>
-  <path class="st15" d="M489.51,60.19h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
-  <text class="st11" transform="translate(486.15 73.19)"><tspan x="0" y="0">2</tspan></text>
-  <text class="st14" transform="translate(503.18 72.33)"><tspan x="0" y="0">인스턴스 등록</tspan></text>
+  <polyline class="st18" points="455 112.19 468 112.19 468 152.19 455 152.19"/>
+  <line class="st18" x1="468" y1="132.19" x2="482" y2="132.19"/>
+  <polygon class="st6" points="482 128.69 490 132.19 482 135.69 482 128.69"/>
+  <path class="st15" d="M489.51,70.8h0c4.97,0,9,4.03,9,9h0c0,4.97-4.03,9-9,9h0c-4.97,0-9-4.03-9-9h0c0-4.97,4.03-9,9-9Z"/>
+  <text class="st11" transform="translate(486.15 83.8)"><tspan x="0" y="0">2</tspan></text>
+  <text class="st14" transform="translate(503.18 83.42)"><tspan x="0" y="0">인스턴스 등록</tspan></text>
+  <g transform="translate(0 10.61)">
   <rect class="st16" x="490" y="84.19" width="70" height="120" rx="8" ry="8"/>
   <path class="st2" d="M531.2,106.72c.66,0,1.2.54,1.2,1.2v4.8c0,.66-.54,1.2-1.2,1.2h-14.4c-.66,0-1.2-.54-1.2-1.2v-4.8c0-.66.54-1.2,1.2-1.2h14.4ZM525.2,111.52h4.8v-2.4h-4.8v2.4ZM531.2,97.12c.66,0,1.2.54,1.2,1.2v4.8c0,.66-.54,1.2-1.2,1.2h-14.4c-.66,0-1.2-.54-1.2-1.2v-4.8c0-.66.54-1.2,1.2-1.2h14.4ZM525.2,101.92h4.8v-2.4h-4.8v2.4Z"/>
   <text class="st10" transform="translate(498.11 127.81)"><tspan x="0" y="0">Instance A</tspan></text>
@@ -156,16 +156,17 @@
   <text class="st10" transform="translate(498.26 171.86)"><tspan x="0" y="0">Instance B</tspan></text>
   <text class="st7" transform="translate(519 190.41)"><tspan x="0" y="0">⋮</tspan></text>
   <text class="st13" transform="translate(492.46 224.95)"><tspan x="0" y="0">대상 인스턴스</tspan></text>
+  </g>
   <rect class="st16" x="172.41" y="265.27" width="200" height="104" rx="8" ry="8"/>
   <text class="st13" transform="translate(250.24 287.27)"><tspan x="0" y="0">이력 관리</tspan></text>
   <rect class="st19" x="187" y="296.76" width="80" height="24" rx="4" ry="4"/>
-  <text class="st14" transform="translate(206.61 312.76)"><tspan x="0" y="0">접속 이력</tspan></text>
+  <text class="st14" text-anchor="middle" transform="translate(227 312.76)"><tspan x="0" y="0">실시간 세션</tspan></text>
   <rect class="st19" x="277" y="296.76" width="80" height="24" rx="4" ry="4"/>
-  <text class="st14" transform="translate(291.85 312.76)"><tspan x="0" y="0">명령어 이력</tspan></text>
+  <text class="st14" text-anchor="middle" transform="translate(317 312.76)"><tspan x="0" y="0">사용자 접근 이력</tspan></text>
   <rect class="st19" x="187" y="328.76" width="80" height="24" rx="4" ry="4"/>
-  <text class="st14" transform="translate(201.85 344.76)"><tspan x="0" y="0">실시간 세션</tspan></text>
+  <text class="st14" text-anchor="middle" transform="translate(227 344.76)"><tspan x="0" y="0">명령어 사용 이력</tspan></text>
   <rect class="st19" x="277" y="328.76" width="80" height="24" rx="4" ry="4"/>
-  <text class="st14" transform="translate(296.61 344.76)"><tspan x="0" y="0">세션 차단</tspan></text>
+  <text class="st14" text-anchor="middle" transform="translate(317 344.76)"><tspan x="0" y="0">파일 전송 이력</tspan></text>
   <line class="st18" x1="272.41" y1="202.27" x2="272.41" y2="255.27"/>
   <polygon class="st6" points="268.91 255.27 272.41 263.27 275.91 255.27 268.91 255.27"/>
   <text class="st14" transform="translate(284 232.76)"><tspan x="0" y="0">자동 기록</tspan></text>
