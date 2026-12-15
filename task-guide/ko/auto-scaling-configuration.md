@@ -14,7 +14,7 @@ Auto Scale은 인스턴스의 부하를 모니터링해 인스턴스를 자동�
 
 - 인스턴스를 생성할 VPC와 서브넷이 필요합니다. 이 가이드에서는 기본 VPC인 Default Network(192.168.0.0/16)와 기본 서브넷(192.168.0.0/24)을 사용합니다.
 - 로드 밸런서와 인스턴스는 **같은 서브넷**에 생성해야 합니다.
-- 인스턴스에 사용할 이미지, 인스턴스 타입, 키페어를 준비합니다. 이 가이드는 Ubuntu Server 22.04 LTS 이미지와 `m2.c1m2`(1vCPU, 2GB)를 사용합니다.
+- 인스턴스에 사용할 이미지, 인스턴스 타입을 준비합니다. 이 가이드는 Ubuntu Server 22.04 LTS 이미지와 `m2.c1m2`(1vCPU, 2GB)를 사용합니다.
 - 스케일링 그룹에 로드 밸런서를 연결하려면 Infrastructure Load Balancer ADMIN 또는 Infrastructure ADMIN 권한이 필요합니다.
 
 > [!NOTE]
