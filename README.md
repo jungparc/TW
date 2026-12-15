@@ -10,7 +10,6 @@ NHN Cloud 테크니컬 라이팅(TW) 파트의 작업 저장소입니다. 문서
 | `ko/` `en/` `ja/` `zh/` | 사용자 가이드 사이트 배포용 디렉터리 구조 | |
 | `user-guide-templates/` | 가이드 작성 템플릿 | |
 | `task-guide/` | 트러블슈팅·How-to 가이드 원본 | [task-guide/README.md](task-guide/README.md) |
-| `review/` | 월별 사후 검수 대시보드와 원본(샘플) | [review/src/README.md](review/src/README.md) |
 | `report/` | 검수 자동화 성과 보고서 | [report/README.md](report/README.md) |
 | `meetup/` | NHN Cloud Meetup! 게시 콘텐츠 | [meetup/README.md](meetup/README.md) |
 
