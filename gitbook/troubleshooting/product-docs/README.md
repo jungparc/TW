@@ -2,12 +2,11 @@
 description: >-
   NHN Cloud를 사용하다 막혔을 때 증상에서 출발해 원인을 좁혀 나가는 가이드입니다. 콘솔 화면과 로그에서 무엇을 확인해야 하는지,
   원인별로 어떤 조치를 취해야 하는지를 단계별로 안내합니다.
-icon: wrench
 ---
 
 # 문제 해결
 
-<figure><img src=".gitbook/assets/스크린샷 2026-11-04 092538.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/guide_cover_troubleshooting_light.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
