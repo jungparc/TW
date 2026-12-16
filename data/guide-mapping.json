@@ -1,6 +1,6 @@
 {
   "_comment": "GHE cloud-docs 리포지터리 ↔ task-guide/ko/ 가이드 파일 매핑",
-  "_updated": "2026-12-02",
+  "_updated": "2026-12-16",
   "mappings": [
     {
       "guide": "task-guide/ko/cloud-functions-serverless-deploy.md",
@@ -253,6 +253,15 @@
       "assignee": "박선영",
       "publishedAt": "2026-12-02",
       "_autoAdded": "2026-12-02"
+    },
+    {
+      "guide": "task-guide/ko/auto-scaling-configuration.md",
+      "title": "부하에 따라 인스턴스 수 자동 조정하기",
+      "service": "미분류",
+      "repos": [],
+      "assignee": "박정현",
+      "publishedAt": "2026-12-16",
+      "_autoAdded": "2026-12-16"
     }
   ]
 }

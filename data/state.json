@@ -101,8 +101,8 @@
       "firstSeen": "2026-09-04T08:28:09.978Z"
     },
     "SMS": {
-      "lastSha": "a9635a1177ba503d249ee8ebbb99fb7c5d6b8d34",
-      "lastChecked": "2026-11-19T02:54:45.193Z",
+      "lastSha": "38eacd157a56ab28bca92cc512741ff2bee95735",
+      "lastChecked": "2026-12-16T00:13:07.033Z",
       "firstSeen": "2026-09-04T08:28:10.264Z"
     },
     "E-mail": {
@@ -766,8 +766,8 @@
       "firstSeen": "2026-09-04T08:28:58.329Z"
     },
     "RDS-FOR-POSTGRESQL": {
-      "lastSha": "d8c860521dedf38c3996b248642b52fd373c356a",
-      "lastChecked": "2026-10-14T02:20:56.335Z",
+      "lastSha": "8abf60d64a1c98684829fbd2bc8ec69d1a5a84e0",
+      "lastChecked": "2026-12-16T00:13:04.299Z",
       "firstSeen": "2026-09-04T08:29:01.570Z"
     },
     "Monitoring-Cloud-Monitoring": {
@@ -781,8 +781,8 @@
       "firstSeen": "2026-09-04T08:29:02.296Z"
     },
     "NHNBastion": {
-      "lastSha": "9438f17f4ee93b319368ce7358af66f8111676bc",
-      "lastChecked": "2026-09-04T08:29:02.704Z",
+      "lastSha": "c92e07ce96167905d3dc6e2b1d798c885a2a12a9",
+      "lastChecked": "2026-12-16T00:13:01.661Z",
       "firstSeen": "2026-09-04T08:29:02.704Z"
     },
     "Network-Flow-Log": {
@@ -796,8 +796,8 @@
       "firstSeen": "2026-09-04T08:29:03.447Z"
     },
     "notification-hub": {
-      "lastSha": "d28594e2c4326d2bd01f644417e007c239646e36",
-      "lastChecked": "2026-11-19T02:54:41.270Z",
+      "lastSha": "6ceaef2a213e75d2c9d186cdac6464c79c220107",
+      "lastChecked": "2026-12-16T00:13:02.461Z",
       "firstSeen": "2026-09-04T08:29:03.723Z"
     },
     "Cloud-Scheduler": {
@@ -816,8 +816,8 @@
       "firstSeen": "2026-09-04T08:29:04.791Z"
     },
     "Cloud-Access": {
-      "lastSha": "3d3c2a53a33e7d538758f94d1b4b2c50dc19a304",
-      "lastChecked": "2026-11-23T22:42:00.837Z",
+      "lastSha": "3088172dba2126c51ceda36ba0a5ef37962af927",
+      "lastChecked": "2026-12-16T00:12:50.861Z",
       "firstSeen": "2026-09-04T08:29:05.119Z"
     },
     "Quickstarts": {
@@ -866,8 +866,8 @@
       "firstSeen": "2026-09-04T08:29:08.235Z"
     },
     "NHNCloud-SDK": {
-      "lastSha": "a13bb12112b9e223a73f642e7e11dc78d33fd180",
-      "lastChecked": "2026-10-14T02:21:07.446Z",
+      "lastSha": "324c3e49a2d7cdea11ade4a4c13b5f1847a57be1",
+      "lastChecked": "2026-12-16T00:13:02.076Z",
       "firstSeen": "2026-09-04T08:29:08.591Z"
     },
     "Agent-Test": {

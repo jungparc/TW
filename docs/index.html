@@ -191,19 +191,19 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
 
   <!-- 요약 바 -->
   <div class="global-summary">
-    <div class="gs-item">전체 진행 중인 작업 <span class="gs-value">35</span>건<span class="gs-sub">(완료율 <strong class="success">63%</strong> · 22/35)</span><span class="gs-progress"><span class="gs-progress-fill" style="width:63%;background-color:var(--success)"></span></span></div>
+    <div class="gs-item">전체 진행 중인 작업 <span class="gs-value">35</span>건<span class="gs-sub">(완료율 <strong class="success">66%</strong> · 23/35)</span><span class="gs-progress"><span class="gs-progress-fill" style="width:66%;background-color:var(--success)"></span></span></div>
     <div class="gs-divider"></div>
     
-    <div class="gs-item">2026년 하반기 타깃 작업 <span class="gs-value">25</span>건<span class="gs-sub">(완료율 <strong class="success">88%</strong> · 22/25)</span><span class="gs-progress"><span class="gs-progress-fill" style="width:88%;background-color:var(--success)"></span></span></div>
+    <div class="gs-item">2026년 하반기 타깃 작업 <span class="gs-value">25</span>건<span class="gs-sub">(완료율 <strong class="success">92%</strong> · 23/25)</span><span class="gs-progress"><span class="gs-progress-fill" style="width:92%;background-color:var(--success)"></span></span></div>
     <div class="gs-divider"></div>
     
-    <div class="gs-item">변경 관리 <span class="gs-value success">0</span>건 확인 필요</div>
+    <div class="gs-item">변경 관리 <span class="gs-value danger">1</span>건 확인 필요</div>
   </div>
 
   <!-- 탭 -->
   <div class="tab-bar">
     <button class="tab-btn active" data-tab="production">제작 작업 현황 <span class="tab-badge" style="background:var(--primary)">35</span></button>
-    <button class="tab-btn" data-tab="maintenance">변경 관리</button>
+    <button class="tab-btn" data-tab="maintenance">변경 관리 <span class="tab-badge">1</span></button>
   </div>
 
   <!-- 탭 1: 제작 현황 -->
@@ -288,7 +288,7 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
       <div class="kanban-col-header">
         <span class="dot" style="background:var(--stage-review)"></span>
         기술검토
-        <span class="count" data-stage="기술검토">6</span>
+        <span class="count" data-stage="기술검토">5</span>
       </div>
       
       
@@ -297,13 +297,6 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
         <div class="meta">
           <span class="type-badge type-troubleshooting">Troubleshooting</span>
           <span>박선영</span>
-        </div>
-      </div>
-      <div class="kanban-card" data-task-id="4423516258002344299" data-task-url="https://nhncorp.dooray.com/project/tasks/4423516258002344299" data-assignees="박정현" data-milestone="2026년 하반기" data-type="How-to">
-        <div class="title">부하에 따라 인스턴스 수 자동 조정하기</div>
-        <div class="meta">
-          <span class="type-badge type-howto">How-to</span>
-          <span>박정현</span>
         </div>
       </div>
       <div class="kanban-card" data-task-id="4423559613467800784" data-task-url="https://nhncorp.dooray.com/project/tasks/4423559613467800784" data-assignees="이종민" data-milestone="2027년 상반기" data-type="How-to">
@@ -344,11 +337,11 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
       </div>
       
       
-      <div class="kanban-card" data-task-id="4426362206120666258" data-task-url="https://nhncorp.dooray.com/project/tasks/4426362206120666258" data-assignees="박선영" data-milestone="2026년 하반기" data-type="How-to">
-        <div class="title">NHN Bastion으로 SSH 접근 통제 구성하기</div>
+      <div class="kanban-card" data-task-id="4423516258002344299" data-task-url="https://nhncorp.dooray.com/project/tasks/4423516258002344299" data-assignees="박정현" data-milestone="2026년 하반기" data-type="How-to">
+        <div class="title">부하에 따라 인스턴스 수 자동 조정하기</div>
         <div class="meta">
           <span class="type-badge type-howto">How-to</span>
-          <span>박선영</span>
+          <span>박정현</span>
         </div>
       </div>
       <div class="kanban-card" data-task-id="4422767174258964149" data-task-url="https://nhncorp.dooray.com/project/tasks/4422767174258964149" data-assignees="박선영" data-milestone="2026년 하반기" data-type="How-to">
@@ -364,14 +357,14 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
       <div class="kanban-col-header">
         <span class="dot" style="background:var(--stage-done)"></span>
         완료
-        <span class="count" data-stage="완료">22</span>
+        <span class="count" data-stage="완료">23</span>
       </div>
       
       
       <div class="year-group">
         <button class="year-toggle" data-year="2026">
           <span class="year-label">2026년</span>
-          <span class="year-count">22건</span>
+          <span class="year-count">23건</span>
           <span class="year-arrow">&#9654;</span>
         </button>
         <div class="year-cards" style="display:none;">
@@ -395,6 +388,13 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
             <div class="meta">
               <span class="type-badge type-howto">How-to</span>
               <span>이종민</span>
+            </div>
+          </div>
+          <div class="kanban-card" data-task-id="4426362206120666258" data-task-url="https://nhncorp.dooray.com/project/tasks/4426362206120666258" data-assignees="박선영" data-milestone="2026년 하반기" data-type="How-to">
+            <div class="title">NHN Bastion으로 SSH 접근 통제 구성하기</div>
+            <div class="meta">
+              <span class="type-badge type-howto">How-to</span>
+              <span>박선영</span>
             </div>
           </div>
           <div class="kanban-card" data-task-id="4431416489037175225" data-task-url="https://nhncorp.dooray.com/project/tasks/4431416489037175225" data-assignees="박선영" data-milestone="2026년 하반기" data-type="Troubleshooting">
@@ -541,12 +541,29 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
   <div class="tab-panel" id="tab-maintenance">
 
   
-  <div class="empty-state">
-    <div class="icon">&#10003;</div>
-    <p>변경 관리가 필요한 항목이 없습니다.</p>
-  </div>
 
   
+  <div class="maint-section">
+    
+    <div class="maint-card" data-update-id="ghe-NHNBastion-1797379981661" data-assignees="박선영">
+      <div><span class="source ghe">cloud-docs</span><span class="repo">NHNBastion</span></div>
+      <div class="changes">ko/console-guide-gov.md, ko/console-guide-ngoic.md, ko/console-guide-ngovc.md, ko/console-guide-ngsc.md, ko/console-guide-ninc.md, ko/console-guide.md, ko/overview-gov.md, ko/overview-ngoic.md, ko/overview-ngovc.md, ko/overview-ngsc.md, ko/overview-ninc.md, ko/overview.md, ko/release-notes-gov.md, ko/release-notes-gov/2024.md, ko/release-notes-gov/2025.md, ko/release-notes-gov/2026.md, ko/release-notes-ngoic.md, ko/release-notes-ngoic/2026.md, ko/release-notes-ngovc.md, ko/release-notes-ngovc/2026.md, ko/release-notes-ngsc.md, ko/release-notes-ngsc/2026.md, ko/release-notes-ninc.md, ko/release-notes-ninc/2026.md, ko/release-notes.md, ko/release-notes/2024.md, ko/release-notes/2025.md, ko/release-notes/2026.md</div>
+      
+      <div class="affected"><strong>확인이 필요한 가이드:</strong>
+        
+        <div class="guide-check">
+          <input type="checkbox" id="chk-ghe-NHNBastion-1797379981661::task-guide/ko/nhn-bastion-ssh-access-control.md" data-update-id="ghe-NHNBastion-1797379981661" data-guide="task-guide/ko/nhn-bastion-ssh-access-control.md" onchange="onGuideCheck(this)">
+          <label for="chk-ghe-NHNBastion-1797379981661::task-guide/ko/nhn-bastion-ssh-access-control.md">
+            NHN Bastion으로 SSH 접근 통제 구성하기 <span style="color:var(--text-muted)">(박선영)</span>
+            <div class="check-info">변경 diff에서 [Bastion, Bastion을, 이용, Cloud, 접근] 키워드가 확인되었으며, 해당 가이드에서도 동일 키워드를 포함하고 있어 변경 필요 여부를 확인해 주세요.</div>
+          </label>
+          <button class="btn btn-primary btn-sm" onclick="onStartUpdate(this)" data-source="ghe" data-service="NHNBastion" data-summary="ko/console-guide-gov.md, ko/console-guide-ngoic.md, ko/console-guide-ngovc.md, ko/console-guide-ngsc.md, ko/console-guide-ninc.md, ko/console-guide.md, ko/overview-gov.md, ko/overview-ngoic.md, ko/overview-ngovc.md, ko/overview-ngsc.md, ko/overview-ninc.md, ko/overview.md, ko/release-notes-gov.md, ko/release-notes-gov/2024.md, ko/release-notes-gov/2025.md, ko/release-notes-gov/2026.md, ko/release-notes-ngoic.md, ko/release-notes-ngoic/2026.md, ko/release-notes-ngovc.md, ko/release-notes-ngovc/2026.md, ko/release-notes-ngsc.md, ko/release-notes-ngsc/2026.md, ko/release-notes-ninc.md, ko/release-notes-ninc/2026.md, ko/release-notes.md, ko/release-notes/2024.md, ko/release-notes/2025.md, ko/release-notes/2026.md" data-patches="[{&quot;filename&quot;:&quot;ko/console-guide-gov.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/console-guide-ngoic.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/console-guide-ngovc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/console-guide-ngsc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/console-guide-ninc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/console-guide.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/overview-gov.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/overview-ngoic.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/overview-ngovc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/overview-ngsc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/overview-ninc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/overview.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-gov.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-gov/2024.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-gov/2025.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-gov/2026.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ngoic.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ngoic/2026.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ngovc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ngovc/2026.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ngsc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ngsc/2026.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ninc.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes-ninc/2026.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes/2024.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes/2025.md&quot;,&quot;patch&quot;:&quot;&quot;},{&quot;filename&quot;:&quot;ko/release-notes/2026.md&quot;,&quot;patch&quot;:&quot;&quot;}]" data-diff-url="https://github.nhnent.com/cloud-docs/NHNBastion/compare/9438f17f4ee93b319368ce7358af66f8111676bc...c92e07ce96167905d3dc6e2b1d798c885a2a12a9" data-keywords="Bastion, Bastion을, 이용, Cloud, 접근" data-deploy-context="[]" data-update-id="ghe-NHNBastion-1797379981661" data-guide="task-guide/ko/nhn-bastion-ssh-access-control.md" data-guide-title="NHN Bastion으로 SSH 접근 통제 구성하기" data-guide-assignee="박선영">현행화 프롬프트 복사</button>
+        </div>
+      </div>
+      <div style="margin-top:8px;"><a href="https://github.nhnent.com/cloud-docs/NHNBastion/compare/9438f17f4ee93b319368ce7358af66f8111676bc...c92e07ce96167905d3dc6e2b1d798c885a2a12a9" target="_blank" class="btn">diff 보기</a></div>
+      <div class="card-status"></div>
+    </div>
+  </div>
 
   <div class="gh-setup" id="gh-setup" style="display:none;">
     <strong>GitHub 연결</strong> — 확인 완료 처리를 위해 GitHub 토큰이 필요합니다. (최초 1회)
@@ -559,7 +576,7 @@ footer { margin-top: 32px; text-align: center; font-size: 14px; color: var(--tex
 
   </div><!-- /tab-maintenance -->
 
-  <footer><span id="gh-footer-status"></span> · 평일 09:00 KST 자동 갱신 · 마지막 갱신: 2026. 12. 15. AM 08:27</footer>
+  <footer><span id="gh-footer-status"></span> · 평일 09:00 KST 자동 갱신 · 마지막 갱신: 2026. 12. 16. AM 09:12</footer>
 </div>
 
 <script>
