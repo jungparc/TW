@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 600 498" font-family="'Pretendard', sans-serif">
+  <rect y="10" width="600" height="498" rx="12" fill="#F7F7F7"/>
+  <g transform="translate(0, 40)">
+    <!-- ===== VPC 영역 ===== -->
+    <rect x="20" y="122" width="560" height="326" rx="8" fill="#E7F2FF"/>
+    <text x="36" y="146" dominant-baseline="central" fill="#125DE6" font-size="14" font-weight="700">VPC</text>
+    <!-- ===== 서브넷 5개 ===== -->
+    <rect x="40" y="168" width="160" height="108" rx="8" fill="#FFFFFF"/>
+  <text x="54" y="186" dominant-baseline="central" fill="#125DE6" font-size="13" font-weight="700">NAT 서브넷</text>
+    <rect x="220" y="168" width="160" height="108" rx="8" fill="#FFFFFF"/>
+  <text x="234" y="186" dominant-baseline="central" fill="#125DE6" font-size="13" font-weight="700">트래픽 서브넷</text>
+    <rect x="400" y="168" width="160" height="108" rx="8" fill="#FFFFFF"/>
+  <text x="414" y="186" dominant-baseline="central" fill="#125DE6" font-size="13" font-weight="700">외부 전송 서브넷</text>
+    <rect x="40" y="334" width="230" height="98" rx="8" fill="#FFFFFF"/>
+  <text x="54" y="352" dominant-baseline="central" fill="#125DE6" font-size="13" font-weight="700">웹 서브넷</text>
+    <g transform="translate(141, 356) scale(0.7)">
+    <path d="M32 22C33.1046 22 34 22.8954 34 24V32C34 33.1046 33.1046 34 32 34H8C6.89543 34 6 33.1046 6 32V24C6 22.8954 6.89543 22 8 22H32ZM22 30H30V26H22V30ZM32 6C33.1046 6 34 6.89543 34 8V16C34 17.1046 33.1046 18 32 18H8C6.89543 18 6 17.1046 6 16V8C6 6.89543 6.89543 6 8 6H32ZM22 14H30V10H22V14Z" fill="#125DE6"/>
+  </g>
+  <text x="155" y="398" text-anchor="middle" dominant-baseline="central" fill="#2D2D2D" font-size="13">웹 인스턴스</text>
+  <text x="155" y="416" text-anchor="middle" dominant-baseline="central" fill="#8B8B8B" font-size="12">(출발지)</text>
+    <rect x="330" y="334" width="230" height="98" rx="8" fill="#FFFFFF"/>
+  <text x="344" y="352" dominant-baseline="central" fill="#125DE6" font-size="13" font-weight="700">DB 서브넷</text>
+    <g transform="translate(431, 356) scale(0.7)">
+    <path d="M32 22C33.1046 22 34 22.8954 34 24V32C34 33.1046 33.1046 34 32 34H8C6.89543 34 6 33.1046 6 32V24C6 22.8954 6.89543 22 8 22H32ZM22 30H30V26H22V30ZM32 6C33.1046 6 34 6.89543 34 8V16C34 17.1046 33.1046 18 32 18H8C6.89543 18 6 17.1046 6 16V8C6 6.89543 6.89543 6 8 6H32ZM22 14H30V10H22V14Z" fill="#125DE6"/>
+  </g>
+  <text x="445" y="398" text-anchor="middle" dominant-baseline="central" fill="#2D2D2D" font-size="13">DB 인스턴스</text>
+  <text x="445" y="416" text-anchor="middle" dominant-baseline="central" fill="#8B8B8B" font-size="12">(목적지, MySQL)</text>
+    <!-- ===== Network Firewall (서브넷 3개에 걸쳐 생성) ===== -->
+    <rect x="56" y="200" width="488" height="60" rx="6" fill="#125DE6"/>
+    <g transform="translate(228, 205) scale(0.55)"><path fill-rule="evenodd" clip-rule="evenodd" d="M14.0001 21V24.4285H21.7143V21H14.0001ZM14 25.2859V28.7144H25.9998V25.2859H14ZM22.5715 24.4285V21H26V24.4285H22.5715ZM14 29.5715V33H17.4285V29.5715H14ZM18.2859 32.9998V29.5713H26V32.9998H18.2859Z" fill="#FFFFFF"/><path fill-rule="evenodd" clip-rule="evenodd" d="M10.2222 28.9998L10.2706 28.9996H12.7L12.7001 23.9859V19.7H27.3L27.2997 25.7285L27.3 28.2713V28.9996H27.9161C27.944 28.9999 27.972 29 28 29C32.4183 29 36 25.4355 36 21.0384C36 16.736 32.5707 13.2306 28.284 13.0818C26.821 8.95626 22.8687 6 18.2225 6C12.3315 6 7.55585 10.7527 7.55585 16.6154C7.55585 16.8127 7.56126 17.0087 7.57193 17.2033C5.46093 18.1938 4 20.3308 4 22.8074C4 26.2274 6.78578 28.9998 10.2222 28.9998ZM21.7142 24.4285H14.0001V21H21.7142V24.4285ZM25.9997 24.4285H22.5715V21H26L25.9997 24.4285ZM14 28.7144L14.0001 25.2859H25.9997V28.7144H14Z" fill="#FFFFFF"/></g>
+    <text x="256" y="216" dominant-baseline="central" fill="#FFFFFF" font-size="14" font-weight="700">Network Firewall</text>
+    <rect x="255" y="231" width="90" height="23" rx="6" fill="#FFFFFF"/>
+    <text x="300" y="242.5" text-anchor="middle" dominant-baseline="central" fill="#125DE6" font-size="12" font-weight="600">ACL 정책</text>
+    <!-- ===== 흐름 1 (VPC 안): Internet Gateway → Network Firewall → 웹 인스턴스 ===== -->
+    <polyline points="160,164 160,200" fill="none" stroke="#8B8B8B" stroke-width="1.5" stroke-linejoin="round"/>
+    <polyline points="160,200 160,243 230,243 230,260" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+    <polyline points="230,260 230,364 183,364" fill="none" stroke="#8B8B8B" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="183,360.5 175,364 183,367.5" fill="#8B8B8B"/>
+    <!-- Internet Gateway -->
+    <circle cx="160" cy="118" r="22" fill="#FFFFFF"/>
+    <g transform="translate(148, 106) scale(0.6)"><path fill-rule="evenodd" clip-rule="evenodd" d="M2 5C2 3.34315 3.34315 2 5 2C6.65685 2 8 3.34315 8 5C8 5.46315 7.89505 5.90178 7.70763 6.29342L9.41538 8.00117C12.2361 5.51102 15.9416 4 20 4C24.0573 4 27.7618 5.51017 30.5822 7.99907L32.2909 6.29039C32.1044 5.89952 32 5.46196 32 5C32 3.34315 33.3431 2 35 2C36.6569 2 38 3.34315 38 5C38 6.65685 36.6569 8 35 8C34.5357 8 34.096 7.89451 33.7036 7.70618L31.9967 9.41301C34.4881 12.234 36 15.9404 36 20C36 24.0593 34.4883 27.7656 31.9972 30.5865L33.7042 32.2935C34.0964 32.1054 34.5359 32 35 32C36.6569 32 38 33.3431 38 35C38 36.6569 36.6569 38 35 38C33.3431 38 32 36.6569 32 35C32 34.5378 32.1045 34.1 32.2912 33.709L30.5827 32.0005C27.7623 34.4897 24.0575 36 20 36C15.9402 36 12.2336 34.488 9.41252 31.9963L7.70589 33.7029C7.8944 34.0955 8 34.5354 8 35C8 36.6569 6.65685 38 5 38C3.34315 38 2 36.6569 2 35C2 33.3431 3.34315 32 5 32C5.46171 32 5.89906 32.1043 6.28978 32.2906L7.99864 30.5818C5.51 27.7614 4 24.057 4 20C4 15.9416 5.51102 12.2361 8.00117 9.41538L6.29342 7.70763C5.90178 7.89505 5.46315 8 5 8C3.34315 8 2 6.65685 2 5ZM7.2 20C7.2 12.9308 12.9308 7.2 20 7.2C27.0692 7.2 32.8 12.9308 32.8 20C32.8 27.0692 27.0692 32.8 20 32.8C12.9308 32.8 7.2 27.0692 7.2 20ZM29 20C29 15.0294 24.9706 11 20 11C15.0294 11 11 15.0294 11 20C11 24.9706 15.0294 29 20 29C24.9706 29 29 24.9706 29 20ZM26.8389 21.5C26.9444 21.0168 27 20.5149 27 20C27 19.4851 26.9444 18.9832 26.8389 18.5H24.4378C24.4787 18.9878 24.5 19.4889 24.5 20C24.5 20.5111 24.4787 21.0122 24.4378 21.5H26.8389ZM26.0635 23.5H24.147C23.935 24.5039 23.6344 25.4147 23.265 26.1935C24.4322 25.5769 25.404 24.6401 26.0635 23.5ZM22.4263 21.5C22.4747 21.0132 22.5 20.5113 22.5 20C22.5 19.4887 22.4747 18.9868 22.4263 18.5H17.5737C17.5253 18.9868 17.5 19.4887 17.5 20C17.5 20.5113 17.5253 21.0132 17.5737 21.5H22.4263ZM17.9231 23.5H22.0769C21.8783 24.2705 21.6153 24.9667 21.2995 25.5562C20.7475 26.5865 20.2238 27 20 27C19.7762 27 19.2525 26.5865 18.7005 25.5562C18.3847 24.9667 18.1217 24.2705 17.9231 23.5ZM15.5622 21.5C15.5213 21.0122 15.5 20.5111 15.5 20C15.5 19.4889 15.5213 18.9878 15.5622 18.5H13.1611C13.0556 18.9832 13 19.4851 13 20C13 20.5149 13.0556 21.0168 13.1611 21.5H15.5622ZM13.9365 23.5H15.853C16.065 24.5039 16.3656 25.4147 16.735 26.1935C15.5678 25.5769 14.596 24.6401 13.9365 23.5ZM23.265 13.8065C24.4322 14.4231 25.404 15.3599 26.0635 16.5H24.147C23.935 15.4961 23.6344 14.5853 23.265 13.8065ZM21.2995 14.4438C21.6153 15.0333 21.8783 15.7295 22.0769 16.5H17.9231C18.1217 15.7295 18.3847 15.0333 18.7005 14.4438C19.2525 13.4135 19.7762 13 20 13C20.2238 13 20.7475 13.4135 21.2995 14.4438ZM16.735 13.8065C16.3656 14.5853 16.065 15.4961 15.853 16.5H13.9365C14.596 15.3599 15.5678 14.4231 16.735 13.8065Z" fill="#125DE6"/></g>
+    <text x="160" y="152" text-anchor="middle" dominant-baseline="central" fill="#2D2D2D" font-size="13">Internet Gateway</text>
+    <!-- ===== 흐름 2: 웹 인스턴스 → Network Firewall (경유 라우팅) ===== -->
+    <polyline points="175,378 246,378 246,268" fill="none" stroke="#8B8B8B" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="242.5,268 246,260 249.5,268" fill="#8B8B8B"/>
+    <rect x="251" y="300" width="18" height="18" rx="9" fill="#2D2D2D"/>
+  <text x="260" y="309" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF" font-size="11" font-weight="700">2</text>
+    <text x="274" y="309" dominant-baseline="central" fill="#444444" font-size="12">경유 라우팅</text>
+    <!-- ===== 흐름 3: Network Firewall → DB 인스턴스 (허용) / 차단 ===== -->
+    <polyline points="354,260 354,322 445,322 445,346" fill="none" stroke="#125DE6" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="441.5,346 445,354 448.5,346" fill="#125DE6"/>
+    <polyline points="370,260 370,282" fill="none" stroke="#D94141" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6,4"/>
+    <path d="M366 284L374 292M374 284L366 292" stroke="#D94141" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="360" y="300" width="18" height="18" rx="9" fill="#2D2D2D"/>
+  <text x="369" y="309" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF" font-size="11" font-weight="700">3</text>
+    <text x="383" y="309" dominant-baseline="central" fill="#444444" font-size="12">MySQL 허용, 그 외 차단</text>
+  </g>
+  <!-- ===== 흐름 1 (VPC 밖): 사용자 → Internet Gateway ===== -->
+  <polyline points="160,92 160,136" fill="none" stroke="#8B8B8B" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="165" y="105" width="18" height="18" rx="9" fill="#2D2D2D"/>
+  <text x="174" y="114" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF" font-size="11" font-weight="700">1</text>
+  <text x="188" y="106" dominant-baseline="central" fill="#444444" font-size="12">플로팅 IP로 접속</text>
+  <text x="188" y="122" dominant-baseline="central" fill="#444444" font-size="12">(목적지 NAT)</text>
+  <!-- 사용자 -->
+  <circle cx="160" cy="46" r="24" fill="#FFFFFF"/>
+  <g transform="translate(142.6, 28.6) scale(0.6)"><circle cx="29" cy="17" r="10" fill="#C8CCD4"/><path fill-rule="evenodd" clip-rule="evenodd" d="M50 50C50 37.2174 40.598 29 29 29C17.402 29 8 37.2174 8 50H50Z" fill="#C8CCD4"/></g>
+  <text x="160" y="82" text-anchor="middle" dominant-baseline="central" fill="#2D2D2D" font-size="13">사용자</text>
+  <!-- ===== 흐름 4: Network Firewall → Log & Crash Search ===== -->
+  <polyline points="510,240 510,161" fill="none" stroke="#8B8B8B" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="506.5,161 510,153 513.5,161" fill="#8B8B8B"/>
+  <rect x="434" y="176" width="18" height="18" rx="9" fill="#2D2D2D"/>
+  <text x="443" y="185" text-anchor="middle" dominant-baseline="central" fill="#FFFFFF" font-size="11" font-weight="700">4</text>
+  <text x="457" y="185" dominant-baseline="central" fill="#444444" font-size="12">로그 전송</text>
+  <circle cx="510" cy="104" r="26" fill="#FFFFFF"/>
+  <g transform="translate(498, 92) scale(0.6)"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.725 6.73489C21.5492 6.43012 21.2962 6.17709 20.9914 6.00135C20.0346 5.44959 18.8116 5.77801 18.2598 6.73489L4.2674 31.0009C4.09222 31.3048 4 31.6493 4 32C4 33.1046 4.89543 34 6 34H33.9848C34.3355 34 34.68 33.9078 34.9838 33.7326C35.9407 33.1808 36.2691 31.9578 35.7174 31.0009L21.725 6.73489ZM17.9926 16V24H21.9926V16H17.9926ZM17.9926 30V26H21.9926V30H17.9926Z" fill="#125DE6"/></g>
+  <text x="510" y="142" text-anchor="middle" dominant-baseline="central" fill="#2D2D2D" font-size="13">Log &amp; Crash Search</text>
+</svg>
