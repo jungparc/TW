@@ -19,13 +19,13 @@ site:
             language: ko
     - type: section
       key: section-2
-      title: How-to
+      title: 활용하기
       path: how-to
       description: ""
       children:
         - type: space
           key: space-2
-          title: How-to
+          title: 활용하기
           path: product-docs
           default: true
           content:
