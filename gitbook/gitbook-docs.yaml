@@ -5,7 +5,7 @@ site:
     - type: section
       key: section-1
       title: Home
-      path: nhn-cloud-task-guides
+      path: home
       description: ""
       default: true
       children:
