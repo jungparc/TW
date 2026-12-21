@@ -32,12 +32,13 @@ site:
             directory: ./how-to/product-docs
     - type: section
       key: section-3
-      title: Troubleshooting
+      title: 문제 해결
       path: troubleshooting
+      description: ""
       children:
         - type: space
           key: space-1
-          title: Product Docs
+          title: 문제 해결
           path: product-docs
           default: true
           content:
