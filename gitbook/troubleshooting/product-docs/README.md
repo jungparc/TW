@@ -1,7 +1,7 @@
 ---
 description: >-
-  NHN Cloud를 사용하다 막혔을 때 증상에서 출발해 원인을 좁혀 나가는 가이드입니다. 콘솔 화면과 로그에서 무엇을 확인해야 하는지,
-  원인별로 어떤 조치를 취해야 하는지를 단계별로 안내합니다.
+  NHN Cloud를 사용하며 발생할 수 있는 문제를 증상에서 출발해 원인을 좁혀 나가는 과정을 단계별로 안내하는 가이드입니다. 콘솔 화면과
+  로그에서 확인해야 할 항목과 원인에 따른 조치 방법을 다룹니다.
 ---
 
 # 문제 해결
@@ -9,6 +9,10 @@ description: >-
 <figure><img src=".gitbook/assets/guide_cover_troubleshooting_light.png" alt=""><figcaption></figcaption></figure>
 
 ***
+
+{% hint style="info" %}
+**문제 해결**은 퍼블릭 클라우드 환경에서 확인된 사례를 기준으로 하며, 모든 문제를 다루지는 않습니다. 가이드에 없는증상이거나 안내된 방법으로 해결되지 않는 경우 [문의하기](https://www.nhncloud.com/kr/support/inquiry)로 문의하세요.&#x20;
+{% endhint %}
 
 ## 자주 찾는 증상
 
