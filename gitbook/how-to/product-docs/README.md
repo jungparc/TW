@@ -10,6 +10,10 @@ description: >-
 
 ***
 
+{% hint style="info" %}
+**활용하기**는NHN Cloud에서 자주 사용하는 구성 작업을 단계별로 안내합니다. 퍼블릭 클라우드 환경을 기준으로 하며, 가이드에 포함된 설정값, 코드, 명령어는 특정 시나리오에 맞춘 예시입니다. 사용하는 OS, 프로그래밍 언어, 서비스 버전 등에 따라 절차가 다를 수 있으므로, 실제 환경에 적용할 때는 사용자 가이드를 함께 참고하세요.
+{% endhint %}
+
 ### 자주 찾는 콘텐츠
 
 <table data-view="cards"><thead><tr><th><select><option value="O31bDqC6wwRm" label="Game" color="blue"></option></select></th><th></th><th></th></tr></thead><tbody><tr><td><span data-option="O31bDqC6wwRm">Game</span></td><td><h4><a href="game/gamebase-push-message.md">Gamebase 연동 후 푸시 메시지 발송까지 완료하기</a></h4></td><td>Gamebase 로그인 기능을 구현한 게임에 Push를 연동해 로그인한 사용자에게 직접 알림을 보낼 수 있도록 구성하는 방법을 살펴봅니다.</td></tr></tbody></table>
