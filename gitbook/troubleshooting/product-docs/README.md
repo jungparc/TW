@@ -11,14 +11,14 @@ description: >-
 ***
 
 {% hint style="info" %}
-**문제 해결**은 퍼블릭 클라우드 환경에서 확인된 사례를 기준으로 하며, 모든 문제를 다루지는 않습니다. 가이드에 없는증상이거나 안내된 방법으로 해결되지 않는 경우 [문의하기](https://www.nhncloud.com/kr/support/inquiry)로 문의하세요.&#x20;
+**문제 해결**은 퍼블릭 클라우드 환경에서 확인된 사례를 기준으로 하며, 모든 문제를 다루지는 않습니다. 가이드에 없는 증상이거나 안내된 방법으로 해결되지 않는 경우 [문의하기](https://www.nhncloud.com/kr/support/inquiry)로 문의하세요.&#x20;
 {% endhint %}
 
 ## 자주 찾는 증상
 
-지금 겪고 있는증상과 같은 제목을 찾아 문제를 해결하세요.
+지금 겪고 있는 증상과 같은 제목을 찾아 문제를 해결하세요.
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td>인스턴스에 생성이 실패합니다</td><td></td></tr><tr><td>인스턴스 간 내부 통신에 실패합니다</td><td></td></tr><tr><td>인스턴스에 SSH로 접속되지 않습니다</td><td></td></tr><tr><td>Load Balancer 멤버가 INACTIVE로 표시됩니다</td><td></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>인스턴스 생성이 실패합니다</td><td><a href="compute/instance-creation-failed.md">compute/instance-creation-failed.md</a></td></tr><tr><td>인스턴스 간 내부 통신에 실패합니다</td><td><a href="network/instance-internal-communication-failure.md">network/instance-internal-communication-failure.md</a></td></tr><tr><td>인스턴스에 SSH로 접속되지 않습니다</td><td><a href="compute/instance-ssh-connection-failed.md">compute/instance-ssh-connection-failed.md</a></td></tr><tr><td>Load Balancer 멤버가 INACTIVE로 표시됩니다</td><td><a href="network/lb-healthcheck-inactive-member-troubleshooting.md">network/lb-healthcheck-inactive-member-troubleshooting.md</a></td></tr></tbody></table>
 
 ## 찾는 증상이 없다면
 
