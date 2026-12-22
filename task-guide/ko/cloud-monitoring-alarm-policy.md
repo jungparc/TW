@@ -6,6 +6,8 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
 
 여기에서는 인스턴스의 CPU 사용률에 임계치 기반 알림을 설정하고, 임계치를 초과하면 등록된 알림 수신 그룹에 이메일이나 SMS로 알림을 받을 수 있도록 구성하는 방법을 살펴봅니다.
 
+![Cloud Monitoring 알림 설정 구성도](images/cloud-monitoring-alarm-policy-architecture.svg)
+
 ## 사전 준비하기
 
 - Cloud Monitoring은 프로젝트 생성 시 기본으로 제공되는 서비스이므로 별도 활성화가 필요하지 않습니다.

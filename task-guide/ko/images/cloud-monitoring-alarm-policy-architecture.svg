@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" font-family="'Pretendard', sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8B8B8B"/>
+    </marker>
+  </defs>
+  <rect width="600" height="332" rx="12" fill="#F7F7F7"/>
+  <g transform="translate(2, 0)">
+    <!-- NHN Cloud 영역 -->
+    <rect x="16" y="16" width="464" height="300" rx="8" fill="#E7F2FF"/>
+    <text x="248" y="40" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="700" fill="#125DE6">NHN Cloud</text>
+
+    <!-- Instance -->
+    <circle cx="62" cy="171" r="26" fill="#FFFFFF"/>
+    <g transform="translate(48, 157) scale(0.7)">
+      <path d="M32 22C33.1046 22 34 22.8954 34 24V32C34 33.1046 33.1046 34 32 34H8C6.89543 34 6 33.1046 6 32V24C6 22.8954 6.89543 22 8 22H32ZM22 30H30V26H22V30ZM32 6C33.1046 6 34 6.89543 34 8V16C34 17.1046 33.1046 18 32 18H8C6.89543 18 6 17.1046 6 16V8C6 6.89543 6.89543 6 8 6H32ZM22 14H30V10H22V14Z" fill="#125DE6"/>
+    </g>
+    <text x="62" y="213" text-anchor="middle" font-size="13" font-weight="600" fill="#2D2D2D">Instance</text>
+    <text x="62" y="229" text-anchor="middle" font-size="12" fill="#8B8B8B">모니터링 Agent</text>
+
+    <!-- 지표 전송 -->
+    <line x1="90" y1="171" x2="146" y2="171" stroke="#8B8B8B" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="111" y="162" text-anchor="middle" font-size="11" fill="#444444">지표 전송</text>
+
+    <!-- Cloud Monitoring 영역 -->
+    <rect x="148" y="62" width="316" height="228" rx="8" fill="#FFFFFF"/>
+    <g transform="translate(192, 143) scale(0.7)">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M32 6H8C6.89543 6 6 6.89543 6 8V28C6 29.1046 6.89543 30 8 30H18V32H14V34H18H22H23.7578C23.3666 33.4156 23.1087 32.7344 23.0275 32H22V30H23.2561C23.6706 28.8271 24.5577 27.8773 25.6885 27.3795C26.4196 24.2948 29.1918 22 32.5 22C33.015 22 33.5168 22.0556 34 22.161V8C34 6.89543 33.1046 6 32 6ZM14.9237 20.0556L16.8951 16.1442L21.0729 24.5H23.0716L26.8716 17.8333H30V14.8333H25.1284L22.18 20.006L17.9271 11.5H15.8763L13.0763 17.0556H10V20.0556H14.9237ZM37 34C38.6569 34 40 32.6569 40 31C40 29.4806 38.8705 28.2251 37.4054 28.0272C36.9527 25.7314 34.9285 24 32.5 24C29.7386 24 27.5 26.2386 27.5 29C26.1193 29 25 30.1193 25 31.5C25 32.8807 26.1193 34 27.5 34H32.5H37Z" fill="#125DE6"/>
+    </g>
+    <text x="206" y="193" text-anchor="middle" font-size="13" font-weight="600" fill="#2D2D2D">Cloud Monitoring</text>
+
+    <!-- ① 알림 생성하기 -->
+    <circle cx="275" cy="80" r="9" fill="#2D2D2D"/>
+    <text x="275" y="80" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="289" y="80" dominant-baseline="central" font-size="11" fill="#444444">알림 생성하기</text>
+
+    <!-- 알림 -->
+    <rect x="266" y="96" width="190" height="28" rx="6" fill="#125DE6"/>
+    <text x="361" y="110" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="700" fill="#FFFFFF">알림</text>
+    <rect x="266" y="128" width="190" height="26" rx="6" fill="#F7F7F7"/>
+    <text x="361" y="141" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#2D2D2D">CPU 사용률 80% 이상, 5분 지속</text>
+    <rect x="266" y="158" width="190" height="26" rx="6" fill="#F7F7F7"/>
+    <text x="361" y="171" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#2D2D2D">알림 수신 그룹</text>
+
+    <!-- 이력 기록 -->
+    <line x1="432" y1="184" x2="432" y2="242" stroke="#8B8B8B" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="424" y="201" text-anchor="end" dominant-baseline="central" font-size="11" fill="#444444">조건 충족 시 기록</text>
+
+    <!-- ② 동작 확인하기 -->
+    <circle cx="275" cy="228" r="9" fill="#2D2D2D"/>
+    <text x="275" y="228" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="289" y="228" dominant-baseline="central" font-size="11" fill="#444444">동작 확인하기</text>
+
+    <!-- 알림 발생 이력 -->
+    <rect x="266" y="244" width="190" height="30" rx="6" fill="none" stroke="#125DE6" stroke-width="1.5"/>
+    <text x="361" y="259" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="600" fill="#125DE6">알림 발생 이력</text>
+
+    <!-- 알림 발송 -->
+    <line x1="456" y1="171" x2="520" y2="171" stroke="#8B8B8B" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="482" y="162" text-anchor="middle" font-size="11" fill="#444444">알림 발송</text>
+
+    <!-- 알림 수신자 -->
+    <circle cx="548" cy="171" r="26" fill="#FFFFFF"/>
+    <g transform="translate(530.6, 153.6) scale(0.6)">
+      <circle cx="29" cy="17" r="10" fill="#C8CCD4"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M50 50C50 37.2174 40.598 29 29 29C17.402 29 8 37.2174 8 50H50Z" fill="#C8CCD4"/>
+    </g>
+    <text x="548" y="213" text-anchor="middle" font-size="13" font-weight="600" fill="#2D2D2D">알림 수신자</text>
+    <text x="548" y="229" text-anchor="middle" font-size="12" fill="#8B8B8B">이메일·SMS</text>
+  </g>
+</svg>
