@@ -330,8 +330,30 @@ Standalone이나 WebGL 플랫폼에서는 `GamebaseAuthProviderCredential.REDIRE
 
 ## 응용하기
 
-- **다중 IdP 연결**: Apple 등 다른 IdP를 인증 정보에 등록하고 같은 계정에 매핑합니다. [Unity SDK 사용 가이드 > 인증](https://docs.nhncloud.com/ko/Game/Gamebase/ko/unity-authentication/)
-- **서버에서 토큰 검증**: 게임 서버에서 Gamebase 액세스 토큰을 REST API로 다시 검증합니다. [Gamebase API 가이드 > 인증](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#authentication)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-user-plus">:user-plus:</i></h4></td>
+      <td><strong>다중 IdP 연결</strong></td>
+      <td>Apple 등 다른 IdP를 인증 정보에 등록하고 같은 계정에 매핑합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/unity-authentication/">https://docs.nhncloud.com/ko/Game/Gamebase/ko/unity-authentication/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-shield">:shield:</i></h4></td>
+      <td><strong>서버에서 토큰 검증</strong></td>
+      <td>게임 서버에서 Gamebase 액세스 토큰을 REST API로 다시 검증합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#authentication">https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#authentication</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 용어 알아보기
 

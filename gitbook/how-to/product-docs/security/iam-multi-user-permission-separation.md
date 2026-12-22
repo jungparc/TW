@@ -96,9 +96,36 @@ IAM 콘솔의 접속 URL은 `https://{조직 도메인}.console.nhncloud.com` �
 
 ## 응용하기
 
-- **여러 프로젝트에서 재사용**: 조직 관리에서 만든 공통 역할 그룹을 모든 프로젝트에 지정할 수 있습니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-setting-project-role-group)
-- **조건으로 접근 제한**: 역할·권한에 요일, 시간, IP 주소 같은 조건을 걸어 접근을 제한합니다. [콘솔 사용 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-member-management-condition)
-- **API로 자동화**: 역할 그룹 생성과 멤버 연결을 Public API로 자동화할 수 있습니다. [프레임워크 API 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/public-api/framework-api/#create-a-project-role-group)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-sitemap">:sitemap:</i></h4></td>
+      <td><strong>여러 프로젝트에서 재사용</strong></td>
+      <td>조직 관리에서 만든 공통 역할 그룹을 모든 프로젝트에 지정할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-setting-project-role-group">https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-setting-project-role-group</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-filter">:filter:</i></h4></td>
+      <td><strong>조건으로 접근 제한</strong></td>
+      <td>역할·권한에 요일, 시간, IP 주소 같은 조건을 걸어 접근을 제한합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-member-management-condition">https://docs.nhncloud.com/ko/nhncloud/ko/console-guide/#org-member-management-condition</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-gears">:gears:</i></h4></td>
+      <td><strong>API로 자동화</strong></td>
+      <td>역할 그룹 생성과 멤버 연결을 Public API로 자동화할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/nhncloud/ko/public-api/framework-api/#create-a-project-role-group">https://docs.nhncloud.com/ko/nhncloud/ko/public-api/framework-api/#create-a-project-role-group</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

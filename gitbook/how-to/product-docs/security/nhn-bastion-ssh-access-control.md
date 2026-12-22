@@ -222,9 +222,36 @@ NHN Bastion은 모든 접속과 명령어 사용을 자동으로 기록합니다
 
 ## 응용하기
 
-- **명령어 통제 강화**: 허용(화이트리스트) 방식으로 필요한 명령어만 등록하면 최소 권한 원칙을 적용할 수 있습니다. 자세한 내용은 [NHN Bastion 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/)의 정책 생성 항목을 참고하세요.
-- **자동 등록 활용**: 자동 등록을 활성화하면 인스턴스 변경 사항이 자동으로 반영되어 등록 누락을 방지합니다. 자세한 내용은 [NHN Bastion 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/)의 인스턴스 관리 항목을 참고하세요.
-- **사용자 그룹 활용**: 역할이나 부서별 사용자 그룹을 만들면 그룹 단위로 접근 주체를 등록할 수 있습니다. 자세한 내용은 [NHN Bastion 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/)의 그룹 항목을 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-terminal">:terminal:</i></h4></td>
+      <td><strong>명령어 통제 강화</strong></td>
+      <td>허용(화이트리스트) 방식으로 필요한 명령어만 등록하면 최소 권한 원칙을 적용할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/">https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-arrows-rotate">:arrows-rotate:</i></h4></td>
+      <td><strong>자동 등록 활용</strong></td>
+      <td>자동 등록을 활성화하면 인스턴스 변경 사항이 자동으로 반영되어 등록 누락을 방지합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/">https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-users">:users:</i></h4></td>
+      <td><strong>사용자 그룹 활용</strong></td>
+      <td>역할이나 부서별 사용자 그룹을 만들면 그룹 단위로 접근 주체를 등록할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/">https://docs.nhncloud.com/ko/Security/NHN%20Bastion/ko/console-guide/</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

@@ -123,9 +123,36 @@ POST /tcgb-inapp/v1.3/apps/{appId}/consume
 
 ## 응용하기
 
-- **고객 지원용 운영 도구 구성**: 문의한 사용자의 미소비 건을 서버 API로 직접 조회하고 재처리합니다. [Gamebase API 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-consumables)
-- **콘솔에서 소비 상태 확인**: **구매(IAP) > 결제 정보**에서 결제 건별 소비 상태를 확인합니다. [Gamebase 콘솔 결제 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-purchase/#view-transaction-list)
-- **구독 상품 상태 확인**: 순수 구독 상품은 List Active Subscriptions API로 확인합니다. [Gamebase API 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-active-subscriptions)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-headset">:headset:</i></h4></td>
+      <td><strong>고객 지원용 운영 도구 구성</strong></td>
+      <td>문의한 사용자의 미소비 건을 서버 API로 직접 조회하고 재처리합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-consumables">https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-consumables</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-receipt">:receipt:</i></h4></td>
+      <td><strong>콘솔에서 소비 상태 확인</strong></td>
+      <td><strong>구매(IAP) &gt; 결제 정보</strong>에서 결제 건별 소비 상태를 확인합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-purchase/#view-transaction-list">https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-purchase/#view-transaction-list</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-repeat">:repeat:</i></h4></td>
+      <td><strong>구독 상품 상태 확인</strong></td>
+      <td>순수 구독 상품은 List Active Subscriptions API로 확인합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-active-subscriptions">https://docs.nhncloud.com/ko/Game/Gamebase/ko/api-guide/#list-active-subscriptions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 용어 알아보기
 

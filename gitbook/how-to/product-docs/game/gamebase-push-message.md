@@ -125,8 +125,30 @@ Android에서는 로그인 전에 호출하면 5101 오류(상세 코드 102)가
 
 ## 응용하기
 
-- **예약·반복 발송**: 발송 타입을 예약·반복 발송으로 바꿔 이벤트 시각에 맞춰 보냅니다. [Gamebase 콘솔 사용 가이드 > 푸시](https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-push/#register-push-1-send-type)
-- **광고성 푸시 동의 관리**: 광고·야간 광고 동의값을 갱신해 미동의자를 발송에서 제외합니다. [Android 푸시 가이드](https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-push/#register-push)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-clock">:clock:</i></h4></td>
+      <td><strong>예약·반복 발송</strong></td>
+      <td>발송 타입을 예약·반복 발송으로 바꿔 이벤트 시각에 맞춰 보냅니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-push/#register-push-1-send-type">https://docs.nhncloud.com/ko/Game/Gamebase/ko/oper-push/#register-push-1-send-type</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-bell">:bell:</i></h4></td>
+      <td><strong>광고성 푸시 동의 관리</strong></td>
+      <td>광고·야간 광고 동의값을 갱신해 미동의자를 발송에서 제외합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-push/#register-push">https://docs.nhncloud.com/ko/Game/Gamebase/ko/aos-push/#register-push</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 용어 알아보기
 

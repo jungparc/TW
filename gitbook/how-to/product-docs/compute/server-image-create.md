@@ -86,9 +86,36 @@ tags:
 
 ## 응용하기
 
-- **다른 리전이나 다른 프로젝트에서 사용**: **다른 리전으로 복제**나 **다른 프로젝트로 공유**로 이미지를 다른 리전과 프로젝트에서 사용합니다. 자세한 내용은 [Image 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Compute/Image/ko/console-guide/#copy-to-another-region)를 참고하세요.
-- **추가 블록 스토리지의 데이터 보관**: 이미지는 루트 블록 스토리지만 포함하므로 추가 블록 스토리지는 스냅숏으로 따로 보관합니다. 자세한 내용은 [Block Storage 콘솔 사용 가이드의 스냅숏 생성](https://docs.nhncloud.com/ko/Storage/Block%20Storage/ko/console-guide/#create-snapshots)을 참고하세요.
-- **외부에서 만든 이미지 가져오기**: 외부에서 만든 이미지 파일은 콘솔에서는 업로드할 수 없고 Image API로만 등록할 수 있습니다. 자세한 내용은 [Image API로 외부 이미지 파일 등록하기](image-upload-via-api.md)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-globe">:globe:</i></h4></td>
+      <td><strong>다른 리전이나 다른 프로젝트에서 사용</strong></td>
+      <td><strong>다른 리전으로 복제</strong>나 <strong>다른 프로젝트로 공유</strong>로 이미지를 다른 리전과 프로젝트에서 사용합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Image/ko/console-guide/#copy-to-another-region">https://docs.nhncloud.com/ko/Compute/Image/ko/console-guide/#copy-to-another-region</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-camera">:camera:</i></h4></td>
+      <td><strong>추가 블록 스토리지의 데이터 보관</strong></td>
+      <td>이미지는 루트 블록 스토리지만 포함하므로 추가 블록 스토리지는 스냅숏으로 따로 보관합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Storage/Block%20Storage/ko/console-guide/#create-snapshots">https://docs.nhncloud.com/ko/Storage/Block%20Storage/ko/console-guide/#create-snapshots</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-file-import">:file-import:</i></h4></td>
+      <td><strong>외부에서 만든 이미지 가져오기</strong></td>
+      <td>외부에서 만든 이미지 파일은 콘솔에서는 업로드할 수 없고 Image API로만 등록할 수 있습니다.</td>
+      <td><a href="image-upload-via-api.md">image-upload-via-api.md</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

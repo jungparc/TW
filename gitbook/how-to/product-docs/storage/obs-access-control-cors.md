@@ -116,9 +116,36 @@ PRIVATE 컨테이너라면 `fetch`의 `X-Auth-Token` 헤더에 발급받은 토�
 
 ## 응용하기
 
-- **오브젝트 하나만 한시적으로 공개**: 컨테이너 전체를 공개하지 않고 서명된 URL로 특정 오브젝트만 유효 기간 동안 공유할 수 있습니다. 자세한 내용은 [서명된 URL 사용 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/presigned-url-guide/)를 참고하세요.
-- **콘솔 대신 API로 설정**: 컨테이너를 여러 개 운영한다면 API로 동일한 CORS 설정을 한 번에 적용할 수 있습니다. 자세한 내용은 [API 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/api-guide/#set-container-cors-policy)를 참고하세요.
-- **접근 위치를 IP로 제한**: 접근하는 위치가 고정되어 있다면 컨테이너에 IP ACL을 설정해 그 밖의 접근을 제한할 수 있습니다. 자세한 내용은 [접근 정책 설정 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/#ip-based-access-policies)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-link">:link:</i></h4></td>
+      <td><strong>오브젝트 하나만 한시적으로 공개</strong></td>
+      <td>컨테이너 전체를 공개하지 않고 서명된 URL로 특정 오브젝트만 유효 기간 동안 공유할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/presigned-url-guide/">https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/presigned-url-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-code">:code:</i></h4></td>
+      <td><strong>콘솔 대신 API로 설정</strong></td>
+      <td>컨테이너를 여러 개 운영한다면 API로 동일한 CORS 설정을 한 번에 적용할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/api-guide/#set-container-cors-policy">https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/api-guide/#set-container-cors-policy</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-filter">:filter:</i></h4></td>
+      <td><strong>접근 위치를 IP로 제한</strong></td>
+      <td>접근하는 위치가 고정되어 있다면 컨테이너에 IP ACL을 설정해 그 밖의 접근을 제한할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/#ip-based-access-policies">https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/acl-guide/#ip-based-access-policies</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 
