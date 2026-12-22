@@ -1,6 +1,6 @@
 ---
 tags:
-  - compute
+  - GPU Instance
 ---
 
 # GPU 인스턴스를 만들고 AI/ML 실행 환경 준비하기

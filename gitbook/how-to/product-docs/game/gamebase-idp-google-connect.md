@@ -1,6 +1,6 @@
 ---
 tags:
-  - gamebase
+  - Gamebase
 ---
 
 # Gamebase에 Google IdP를 연동해 소셜 로그인 구현하기

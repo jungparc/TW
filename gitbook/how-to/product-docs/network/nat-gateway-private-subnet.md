@@ -1,6 +1,6 @@
 ---
 tags:
-  - network
+  - NAT Gateway
 ---
 
 # NAT Gateway로 프라이빗 서브넷 인터넷 연결 구성하기

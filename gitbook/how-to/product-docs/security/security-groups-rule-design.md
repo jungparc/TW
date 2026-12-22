@@ -1,6 +1,6 @@
 ---
 tags:
-  - security
+  - Security Groups
 ---
 
 # 3티어 아키텍처에 맞는 Security Groups 규칙 설계하기

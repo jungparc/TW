@@ -1,6 +1,6 @@
 ---
 tags:
-  - gamebase
+  - Gamebase
 ---
 
 # Gamebase 미소비 결제 건 조회하고 재처리하기
