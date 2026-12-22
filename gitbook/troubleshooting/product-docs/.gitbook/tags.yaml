@@ -4,6 +4,12 @@
 - tag: network
   label: Network
   color: purple
+- tag: database
+  label: Database
+  color: violet
+- tag: content-delivery
+  label: Content Delivery
+  color: green
 - tag: beta
   label: Beta
   color: $primary
