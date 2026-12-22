@@ -113,9 +113,36 @@ Cloud Functions는 서버를 직접 준비하지 않고 함수 단위로 코드�
 
 ## 응용하기
 
-- **일정 주기로 실행**: Timer 트리거를 추가하면 크론 표현식으로 지정한 주기마다 함수를 실행할 수 있습니다. 자세한 내용은 [트리거 가이드](https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/trigger-guide/#timer-trigger)를 참고하세요.
-- **설정값을 코드와 분리**: 외부 서비스 인증 정보나 접속 정보를 코드에 넣지 않고 환경 변수로 등록할 수 있습니다. 자세한 내용은 [Cloud Functions 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/console-guide/#function-environment-variables)를 참고하세요.
-- **로컬에서 작성한 코드 올리기**: 폴더 구조가 있는 코드는 **사용자 로컬 환경**을 선택해 ZIP 파일로 업로드합니다. 자세한 내용은 [Cloud Functions 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/console-guide/#create-functions-code-writing)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-clock">:clock:</i></h4></td>
+      <td><strong>일정 주기로 실행</strong></td>
+      <td>Timer 트리거를 추가하면 크론 표현식으로 지정한 주기마다 함수를 실행할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/trigger-guide/#timer-trigger">https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/trigger-guide/#timer-trigger</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-key">:key:</i></h4></td>
+      <td><strong>설정값을 코드와 분리</strong></td>
+      <td>외부 서비스 인증 정보나 접속 정보를 코드에 넣지 않고 환경 변수로 등록할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/console-guide/#function-environment-variables">https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/console-guide/#function-environment-variables</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-upload">:upload:</i></h4></td>
+      <td><strong>로컬에서 작성한 코드 올리기</strong></td>
+      <td>폴더 구조가 있는 코드는 <strong>사용자 로컬 환경</strong>을 선택해 ZIP 파일로 업로드합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/console-guide/#create-functions-code-writing">https://docs.nhncloud.com/ko/Compute/Cloud%20Functions/ko/console-guide/#create-functions-code-writing</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

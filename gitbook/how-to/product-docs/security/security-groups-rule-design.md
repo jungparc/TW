@@ -262,9 +262,36 @@ SSH 원격 값에 `0.0.0.0/0`을 입력하면 모든 IP에서 SSH 접속이 가�
 
 ## 응용하기
 
-- **인스턴스 추가**: 같은 티어에 인스턴스를 추가할 때는 해당 보안 그룹만 연결하면 됩니다. 규칙을 다시 만들 필요가 없습니다. 예를 들어 웹 서버를 2대로 늘린다면 새 인스턴스에 `sg-web`을 연결하기만 하면 동일한 규칙이 적용됩니다. 보안 그룹의 전체 필드와 옵션은 [Security Groups 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/Security%20Groups/ko/console-guide/)를 참고하세요.
-- **포트 변경**: 앱 서버 포트를 8080에서 다른 포트로 변경한다면, `sg-app`의 인바운드 규칙에서 포트 값만 수정합니다. 보안 그룹 참조 방식이므로 `sg-web` 쪽은 수정할 필요가 없습니다. 보안 그룹의 동작 원리와 상세 개념은 [Security Groups 개요](https://docs.nhncloud.com/ko/Network/Security%20Groups/ko/overview/)를 참고하세요.
-- **4티어 이상 확장**: 캐시 서버나 메시지 큐 같은 티어가 추가되는 경우에도 같은 패턴을 적용합니다. 새 보안 그룹(예: `sg-cache`)을 만들고, 해당 티어에 접근이 필요한 보안 그룹만 원격으로 지정합니다. VPC 네트워크 구성에 대한 자세한 내용은 [VPC 개요](https://docs.nhncloud.com/ko/Network/VPC/ko/overview/)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-server">:server:</i></h4></td>
+      <td><strong>인스턴스 추가</strong></td>
+      <td>같은 티어에 인스턴스를 추가할 때는 해당 보안 그룹만 연결하면 됩니다. 규칙을 다시 만들 필요가 없습니다. 예를 들어 웹 서버를 2대로 늘린다면 새 인스턴스에 <code>sg-web</code>을 연결하기만 하면 동일한 규칙이 적용됩니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/Security%20Groups/ko/console-guide/">https://docs.nhncloud.com/ko/Network/Security%20Groups/ko/console-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-plug">:plug:</i></h4></td>
+      <td><strong>포트 변경</strong></td>
+      <td>앱 서버 포트를 8080에서 다른 포트로 변경한다면, <code>sg-app</code>의 인바운드 규칙에서 포트 값만 수정합니다. 보안 그룹 참조 방식이므로 <code>sg-web</code> 쪽은 수정할 필요가 없습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/Security%20Groups/ko/overview/">https://docs.nhncloud.com/ko/Network/Security%20Groups/ko/overview/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-layer-group">:layer-group:</i></h4></td>
+      <td><strong>4티어 이상 확장</strong></td>
+      <td>캐시 서버나 메시지 큐 같은 티어가 추가되는 경우에도 같은 패턴을 적용합니다. 새 보안 그룹(예: <code>sg-cache</code>)을 만들고, 해당 티어에 접근이 필요한 보안 그룹만 원격으로 지정합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/VPC/ko/overview/">https://docs.nhncloud.com/ko/Network/VPC/ko/overview/</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

@@ -226,9 +226,36 @@ tags:
 
 ## 응용하기
 
-- **호스트 기반 라우팅**: L7 규칙의 조건 유형을 호스트명으로 설정하면 도메인별로 트래픽을 분산할 수 있습니다. [L7 규칙 설정](https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#l7)
-- **HTTPS 적용**: 리스너 프로토콜을 TERMINATED_HTTPS로 설정하면 로드 밸런서에서 SSL을 종료합니다. [리스너 설정](https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#create-loadbalancers)
-- **특정 경로 차단**: L7 규칙의 작업 유형을 차단으로 설정하면 특정 경로에 대한 외부 접근을 거부할 수 있습니다. [L7 규칙 설정](https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#l7)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-globe">:globe:</i></h4></td>
+      <td><strong>호스트 기반 라우팅</strong></td>
+      <td>L7 규칙의 조건 유형을 호스트명으로 설정하면 도메인별로 트래픽을 분산할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#l7">https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#l7</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-lock">:lock:</i></h4></td>
+      <td><strong>HTTPS 적용</strong></td>
+      <td>리스너 프로토콜을 TERMINATED_HTTPS로 설정하면 로드 밸런서에서 SSL을 종료합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#create-loadbalancers">https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#create-loadbalancers</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-ban">:ban:</i></h4></td>
+      <td><strong>특정 경로 차단</strong></td>
+      <td>L7 규칙의 작업 유형을 차단으로 설정하면 특정 경로에 대한 외부 접근을 거부할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#l7">https://docs.nhncloud.com/ko/Network/Load%20Balancer/ko/console-guide/#l7</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

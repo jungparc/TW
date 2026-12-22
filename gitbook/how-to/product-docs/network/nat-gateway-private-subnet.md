@@ -102,9 +102,36 @@ NAT Gateway를 만들었다고 해서 프라이빗 서브넷의 트래픽이 자
 
 ## 응용하기
 
-- **목적지별 경로 분리**: 대상 CIDR을 좁혀 특정 대역의 트래픽만 NAT Gateway로 보냅니다. [NAT Gateway 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#configure-a-route)
-- **NAT Instance로 전환**: 스푸핑 방지를 해제한 NAT Instance로 아웃바운드를 세밀하게 제어합니다. [Network Interface 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/Network%20Interface/ko/console-guide/)
-- **여러 NAT Gateway로 확장**: 쿼터(3개)와 라우팅 테이블당 라우트 한도(10개)를 고려해 설계합니다. [NAT Gateway 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#create-an-nat-gateway)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-route">:route:</i></h4></td>
+      <td><strong>목적지별 경로 분리</strong></td>
+      <td>대상 CIDR을 좁혀 특정 대역의 트래픽만 NAT Gateway로 보냅니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#configure-a-route">https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#configure-a-route</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-network-wired">:network-wired:</i></h4></td>
+      <td><strong>NAT Instance로 전환</strong></td>
+      <td>스푸핑 방지를 해제한 NAT Instance로 아웃바운드를 세밀하게 제어합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/Network%20Interface/ko/console-guide/">https://docs.nhncloud.com/ko/Network/Network%20Interface/ko/console-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-diagram-project">:diagram-project:</i></h4></td>
+      <td><strong>여러 NAT Gateway로 확장</strong></td>
+      <td>쿼터(3개)와 라우팅 테이블당 라우트 한도(10개)를 고려해 설계합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#create-an-nat-gateway">https://docs.nhncloud.com/ko/Network/NAT%20Gateway/ko/console-guide/#create-an-nat-gateway</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

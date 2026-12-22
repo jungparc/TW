@@ -149,9 +149,36 @@ Object Storage는 데이터를 오브젝트 단위로 저장하는 스토리지 
 
 ## 응용하기
 
-- **CDN으로 전송 성능 개선**: 이 컨테이너를 원본 서버로 삼아 CDN을 연동하면 가까운 캐시 서버가 파일을 전송합니다. 자세한 내용은 [CDN 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Contents%20Delivery/CDN/ko/console-guide/#cdn)를 참고하세요.
-- **사용자 도메인으로 서비스**: CDN을 연동한 뒤 CDN의 **도메인 별칭**에 소유한 도메인을 등록하고 CNAME 레코드를 추가합니다. 자세한 내용은 [CDN 콘솔 사용 가이드](https://docs.nhncloud.com/ko/Contents%20Delivery/CDN/ko/console-guide/#alias_domain)를 참고하세요.
-- **배포 자동화**: Object Storage API나 S3 호환 API로 업로드하면 CI 파이프라인에서 배포할 수 있습니다. 자세한 내용은 [Amazon S3 호환 API 가이드](https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/s3-api-guide/)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-gauge-high">:gauge-high:</i></h4></td>
+      <td><strong>CDN으로 전송 성능 개선</strong></td>
+      <td>이 컨테이너를 원본 서버로 삼아 CDN을 연동하면 가까운 캐시 서버가 파일을 전송합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Contents%20Delivery/CDN/ko/console-guide/#cdn">https://docs.nhncloud.com/ko/Contents%20Delivery/CDN/ko/console-guide/#cdn</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-globe">:globe:</i></h4></td>
+      <td><strong>사용자 도메인으로 서비스</strong></td>
+      <td>CDN을 연동한 뒤 CDN의 <strong>도메인 별칭</strong>에 소유한 도메인을 등록하고 CNAME 레코드를 추가합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Contents%20Delivery/CDN/ko/console-guide/#alias_domain">https://docs.nhncloud.com/ko/Contents%20Delivery/CDN/ko/console-guide/#alias_domain</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-gears">:gears:</i></h4></td>
+      <td><strong>배포 자동화</strong></td>
+      <td>Object Storage API나 S3 호환 API로 업로드하면 CI 파이프라인에서 배포할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/s3-api-guide/">https://docs.nhncloud.com/ko/Storage/Object%20Storage/ko/s3-api-guide/</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

@@ -180,8 +180,30 @@ Secure Key Manager API의 전체 파라미터 명세는 [Secure Key Manager API 
 
 ## 응용하기
 
-- **다른 인증 방법 사용**: MAC 주소나 클라이언트 인증서를 인증 방법으로 선택해 환경에 맞게 접근을 제어할 수 있습니다. [인증 정보 등록](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#register-authentication-information)
-- **인증 방법 조합**: 인증 방법을 여러 개 선택하고 AND로 결합하면 이중 인증으로 보안을 강화할 수 있습니다. [키 저장소 생성](https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#create-a-key-store)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-fingerprint">:fingerprint:</i></h4></td>
+      <td><strong>다른 인증 방법 사용</strong></td>
+      <td>MAC 주소나 클라이언트 인증서를 인증 방법으로 선택해 환경에 맞게 접근을 제어할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#register-authentication-information">https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#register-authentication-information</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-lock">:lock:</i></h4></td>
+      <td><strong>인증 방법 조합</strong></td>
+      <td>인증 방법을 여러 개 선택하고 AND로 결합하면 이중 인증으로 보안을 강화할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#create-a-key-store">https://docs.nhncloud.com/ko/Security/Secure%20Key%20Manager/ko/getting-started/#create-a-key-store</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

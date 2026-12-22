@@ -351,9 +351,36 @@ Network Firewall 콘솔의 **로그** 탭은 단기 조회에 적합합니다. �
 
 ## 응용하기
 
-- **정책 일괄 등록**: 템플릿을 다운로드해 작성한 뒤 업로드하면 여러 정책을 한 번에 추가할 수 있습니다. [정책 일괄 등록](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/policy/#batch-register-policies)
-- **인스턴스 객체 활용**: 프로젝트 내 인스턴스의 IP를 자동으로 가져와 객체로 등록할 수 있습니다. [인스턴스 객체 추가](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/object/#additional-features)
-- **인터페이스 분리**: 용도별 인터페이스를 추가 등록하면 더 세분화된 정책을 구성할 수 있습니다. [인터페이스](https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/interface/)
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-table-list">:table-list:</i></h4></td>
+      <td><strong>정책 일괄 등록</strong></td>
+      <td>템플릿을 다운로드해 작성한 뒤 업로드하면 여러 정책을 한 번에 추가할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/policy/#batch-register-policies">https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/policy/#batch-register-policies</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-server">:server:</i></h4></td>
+      <td><strong>인스턴스 객체 활용</strong></td>
+      <td>프로젝트 내 인스턴스의 IP를 자동으로 가져와 객체로 등록할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/object/#additional-features">https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/object/#additional-features</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-network-wired">:network-wired:</i></h4></td>
+      <td><strong>인터페이스 분리</strong></td>
+      <td>용도별 인터페이스를 추가 등록하면 더 세분화된 정책을 구성할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/interface/">https://docs.nhncloud.com/ko/Security/Network-Firewall/ko/console-user-guide/interface/</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

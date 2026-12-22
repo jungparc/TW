@@ -277,9 +277,36 @@ curl http://{플로팅 IP}/
 
 ## 응용하기
 
-- **증설된 인스턴스에 애플리케이션 배포하기**: 이 가이드는 사용자 스크립트로 nginx 기본 페이지만 띄웠습니다. 스케일링 그룹의 추가 설정에서 Deploy 연계를 사용하면 증설된 인스턴스에 Deploy 서비스로 애플리케이션을 배포할 수 있습니다. 자세한 내용은 [Deploy 콘솔 가이드](https://docs.nhncloud.com/ko/Dev%20Tools/Deploy/ko/console-guide/)를 참고하세요.
-- **조건을 두 개 이상 조합하기**: 정책 생성 창에서 조건을 추가하고 **AND** 또는 **OR**로 묶으면 복합 조건으로 증설·감축을 판단할 수 있습니다. 자세한 내용은 [Auto Scale 콘솔 가이드](https://docs.nhncloud.com/ko/Compute/Auto%20Scale/ko/console-guide/)를 참고하세요.
-- **예정된 트래픽에 미리 대비하기**: 정책 타입을 **스케줄**로 선택하면 Cron 표현식으로 정해진 시각에 증설하거나 감축할 수 있습니다. 자세한 내용은 [Auto Scale 콘솔 가이드](https://docs.nhncloud.com/ko/Compute/Auto%20Scale/ko/console-guide/)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-rocket">:rocket:</i></h4></td>
+      <td><strong>증설된 인스턴스에 애플리케이션 배포하기</strong></td>
+      <td>이 가이드는 사용자 스크립트로 nginx 기본 페이지만 띄웠습니다. 스케일링 그룹의 추가 설정에서 Deploy 연계를 사용하면 증설된 인스턴스에 Deploy 서비스로 애플리케이션을 배포할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Dev%20Tools/Deploy/ko/console-guide/">https://docs.nhncloud.com/ko/Dev%20Tools/Deploy/ko/console-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-sliders">:sliders:</i></h4></td>
+      <td><strong>조건을 두 개 이상 조합하기</strong></td>
+      <td>정책 생성 창에서 조건을 추가하고 <strong>AND</strong> 또는 <strong>OR</strong>로 묶으면 복합 조건으로 증설·감축을 판단할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Auto%20Scale/ko/console-guide/">https://docs.nhncloud.com/ko/Compute/Auto%20Scale/ko/console-guide/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-clock">:clock:</i></h4></td>
+      <td><strong>예정된 트래픽에 미리 대비하기</strong></td>
+      <td>정책 타입을 <strong>스케줄</strong>로 선택하면 Cron 표현식으로 정해진 시각에 증설하거나 감축할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Auto%20Scale/ko/console-guide/">https://docs.nhncloud.com/ko/Compute/Auto%20Scale/ko/console-guide/</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 

@@ -130,9 +130,36 @@ NVIDIA 드라이버와 CUDA 버전은 별도 공지 없이 업데이트됩니다
 
 ## 응용하기
 
-- **프레임워크가 설치된 이미지 사용하기**: `for Deep Learning` 이미지에는 TensorFlow와 PyTorch가 설치되어 있습니다. 자세한 내용은 [Deep Learning Instance 개요](https://docs.nhncloud.com/ko/Machine%20Learning/Deep%20Learning%20Instance/ko/overview/)를 참고하세요.
-- **학습 작업을 관리형으로 운영하기**: 학습, 모델, 엔드포인트를 서비스로 관리하려면 AI EasyMaker를 사용합니다. 자세한 내용은 [AI EasyMaker 개요](https://docs.nhncloud.com/ko/Machine%20Learning/AI%20EasyMaker/ko/overview/)를 참고하세요.
-- **설정한 환경을 이미지로 복제하기**: 설정을 마친 인스턴스를 이미지로 만들면 동일한 GPU 인스턴스를 반복해서 생성할 수 있습니다. 자세한 내용은 [Image 개요](https://docs.nhncloud.com/ko/Compute/Image/ko/overview/)를 참고하세요.
+<table data-view="cards">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th data-hidden data-card-target data-type="content-ref"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><h4><i class="fa-layer-group">:layer-group:</i></h4></td>
+      <td><strong>프레임워크가 설치된 이미지 사용하기</strong></td>
+      <td><code>for Deep Learning</code> 이미지에는 TensorFlow와 PyTorch가 설치되어 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Machine%20Learning/Deep%20Learning%20Instance/ko/overview/">https://docs.nhncloud.com/ko/Machine%20Learning/Deep%20Learning%20Instance/ko/overview/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-brain">:brain:</i></h4></td>
+      <td><strong>학습 작업을 관리형으로 운영하기</strong></td>
+      <td>학습, 모델, 엔드포인트를 서비스로 관리하려면 AI EasyMaker를 사용합니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Machine%20Learning/AI%20EasyMaker/ko/overview/">https://docs.nhncloud.com/ko/Machine%20Learning/AI%20EasyMaker/ko/overview/</a></td>
+    </tr>
+    <tr>
+      <td><h4><i class="fa-clone">:clone:</i></h4></td>
+      <td><strong>설정한 환경을 이미지로 복제하기</strong></td>
+      <td>설정을 마친 인스턴스를 이미지로 만들면 동일한 GPU 인스턴스를 반복해서 생성할 수 있습니다.</td>
+      <td><a href="https://docs.nhncloud.com/ko/Compute/Image/ko/overview/">https://docs.nhncloud.com/ko/Compute/Image/ko/overview/</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 리소스 정리하기
 
