@@ -336,3 +336,9 @@ Standalone이나 WebGL 플랫폼에서는 `GamebaseAuthProviderCredential.REDIRE
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>IdP</td><td>사용자 식별 정보를 생성, 유지 및 관리하고 인증 서비스를 제공하는 시스템</td></tr><tr><td>OAuth 2.0</td><td>사용자 비밀번호를 공유하지 않고 제3자 애플리케이션에 리소스 접근 권한을 위임하는 인가 프레임워크</td></tr><tr><td>OIDC</td><td>OAuth 2.0 프레임워크를 기반으로 한 상호 운용 가능한 인증 프로토콜</td></tr><tr><td>SHA-1 인증서 지문</td><td>앱 서명 키스토어 인증서를 SHA-1 해시로 나타낸 값으로, Google이 로그인을 요청한 Android 앱을 식별하는 데 사용</td></tr><tr><td>매핑</td><td>하나의 Gamebase 계정에 여러 IdP 계정을 연결하는 기능</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

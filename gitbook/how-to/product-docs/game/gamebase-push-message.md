@@ -131,3 +131,9 @@ Android에서는 로그인 전에 호출하면 5101 오류(상세 코드 102)가
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>FCM</td><td>Android·iOS·웹 애플리케이션으로 메시지와 알림을 보낼 수 있도록 지원하는 크로스 플랫폼 클라우드 서비스</td></tr><tr><td>APNs</td><td>타사 앱 개발자가 Apple 디바이스에 설치된 앱으로 알림을 보낼 수 있도록 지원하는 Apple의 플랫폼 알림 서비스</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

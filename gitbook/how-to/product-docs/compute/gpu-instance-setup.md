@@ -150,3 +150,9 @@ NVIDIA 드라이버와 CUDA 버전은 별도 공지 없이 업데이트됩니다
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>GPU instance</td><td>인스턴스에 GPU(graphics processing unit)가 추가로 구성된 가상 서버</td></tr><tr><td>이미지</td><td>애플리케이션을 실행하기 위해 필요한 모든 소프트웨어 및 설정이 패키징된 가상 디스크</td></tr><tr><td>CUDA</td><td>NVIDIA GPU에서 범용 연산을 수행하기 위한 병렬 컴퓨팅 플랫폼</td></tr><tr><td>컨테이너</td><td>애플리케이션이 다양한 컴퓨팅 환경에서 빠르고 안정적으로 실행되도록 코드와 모든 종속성을 패키지화한 것</td></tr><tr><td>NVIDIA Container Toolkit</td><td>컨테이너에서 호스트의 NVIDIA GPU를 사용할 수 있도록 컨테이너 런타임을 구성하는 도구 모음</td></tr><tr><td>Docker</td><td>가상화된 애플리케이션 컨테이너들을 생성, 배포, 관리하기 위한 오픈소스 소프트웨어 플랫폼</td></tr><tr><td>VPC</td><td>가상 사설 클라우드. 논리적으로 분리된 가상의 네트워크</td></tr><tr><td>서브넷</td><td>IP 네트워크를 더 작은 단위로 세분화한 IP 주소 영역</td></tr><tr><td>키페어</td><td>공개 키 기반 구조(PKI, public key infrastructure)를 바탕으로 한 SSH 공개 키, 개인 키 쌍으로, 인스턴스 접속 수단으로 사용됨</td></tr><tr><td>플로팅 IP</td><td>외부 네트워크와 통신할 수 있도록 별도 요청을 통해 지정된 네트워크로부터 할당 받는 IP 주소</td></tr><tr><td>보안 그룹</td><td>인스턴스의 송수신 트래픽을 제어하는 기능</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

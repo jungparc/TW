@@ -225,3 +225,9 @@ NHN Cloud 계정과 IAM 계정 모두 같은 방법으로 발급받습니다. Us
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>이미지</td><td>애플리케이션을 실행하기 위해 필요한 모든 소프트웨어 및 설정이 패키징된 가상 디스크</td></tr><tr><td>qcow2</td><td>QEMU/KVM 가상화에서 사용하는 가상 디스크 이미지 파일 형식으로, 실제 기록한 데이터만큼만 파일 크기가 늘어나며 OpenStack 기반 클라우드의 기본 이미지 형식</td></tr><tr><td>cloud-init</td><td>클라우드 인스턴스가 처음 부팅될 때 키페어, 네트워크, 사용자 스크립트 같은 초기 설정을 적용하는 초기화 도구</td></tr><tr><td>인스턴스</td><td>가상의 CPU, 메모리, 기본 디스크로 구성된 가상 서버</td></tr><tr><td>블록 스토리지</td><td>데이터를 블록 단위로 나눠서 저장하는 블록 수준 데이터 스토리지로, 인스턴스 기본 디스크 외에 추가로 연결하여 사용할 수 있음</td></tr><tr><td>공용 이미지</td><td>NHN Cloud에서 미리 생성하여 기본 제공하는 이미지</td></tr><tr><td>개인 이미지</td><td>사용자가 인스턴스로 만든 이미지 또는 Image API로 직접 등록한 이미지</td></tr><tr><td>IaaS</td><td>CPU, 서버, 스토리지 등의 IT 인프라 자원을 네트워크를 통해 제공하는 클라우드 컴퓨팅 형태</td></tr><tr><td>토큰</td><td>API와 상호 작용을 위해 사용자를 인증하고 권한을 부여하는 데 사용되는 식별 정보</td></tr><tr><td>User Access Key</td><td>NHN Cloud 계정 또는 IAM 계정이 API 인증에 사용하도록 발급하는 키로, User Access Key ID와 Secret Access Key 한 쌍으로 구성되며 토큰 발급에 사용됨</td></tr><tr><td>Appkey</td><td>NHN Cloud의 각 서비스별로 발급되는 고유 인증 키로, API 요청 시 서비스 식별과 유효성 검증에 사용됨</td></tr><tr><td>키페어</td><td>공개 키 기반 구조(PKI, public key infrastructure)를 바탕으로 한 SSH 공개 키, 개인 키 쌍으로, 인스턴스 접속 수단으로 사용됨</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

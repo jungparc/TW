@@ -113,3 +113,9 @@ IAM 콘솔의 접속 URL은 `https://{조직 도메인}.console.nhncloud.com` �
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>IAM(Identity and Access Management)</td><td>조직과 프로젝트에 소속된 멤버의 계정과 서비스 접근 권한을 관리하는 기능</td></tr><tr><td>조직</td><td>NHN Cloud 서비스를 효율적으로 사용하고 관리하기 위해 생성하는 그룹</td></tr><tr><td>프로젝트</td><td>조직 내에서 일정 단위로 서비스 이용을 관리하기 위해 생성하는 그룹</td></tr><tr><td>멤버</td><td>조직 또는 프로젝트에 소속된 구성원</td></tr><tr><td>권한</td><td>사용자 또는 사용자 그룹이 클라우드 서비스에서 행할 수 있는 기능의 범위</td></tr><tr><td>역할 그룹</td><td>역할, 권한, 조건을 조합하여 멤버 또는 멤버 그룹에 지정하는 권한의 모음</td></tr><tr><td>IAM 계정</td><td>조직 내에서만 유효한 계정으로, 소속된 조직이 삭제되면 삭제됨</td></tr><tr><td>NHN Cloud 계정</td><td>NHN Cloud 이용 약관에 동의한 회원으로, 소속된 조직이 삭제되어도 유지됨</td></tr><tr><td>역할</td><td>서비스 또는 프로젝트 관리 기능 단위로 미리 정의되어 제공되는 권한 묶음</td></tr><tr><td>RBAC(역할 기반 접근 제어)</td><td>역할에 따라 자원 접근 권한을 결정하는 접근 제어 방식</td></tr><tr><td>조건</td><td>역할·권한 항목에 추가로 걸 수 있는 접근 제어 조건. 요일, 시간, IP 주소 등의 유형을 지원함</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}
