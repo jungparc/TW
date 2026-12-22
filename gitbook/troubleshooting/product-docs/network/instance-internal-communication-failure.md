@@ -206,3 +206,9 @@ PING {대상 인스턴스 IP} ({대상 인스턴스 IP}) 56(84) bytes of data.
 - OS 방화벽 상태(`sudo iptables -L -n` 또는 `sudo firewall-cmd --list-all` 출력)
 - `tcpdump` 결과(패킷 도달 여부)
 - 같은 서브넷의 다른 인스턴스에서는 통신이 되는지 여부
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

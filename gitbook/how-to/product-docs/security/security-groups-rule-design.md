@@ -281,3 +281,9 @@ SSH 원격 값에 `0.0.0.0/0`을 입력하면 모든 IP에서 SSH 접속이 가�
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>보안 그룹</td><td>인스턴스의 송수신 트래픽을 제어하는 기능</td></tr><tr><td>VPC</td><td>가상 사설 클라우드(Virtual Private Cloud). 논리적으로 분리된 가상의 네트워크</td></tr><tr><td>서브넷</td><td>Subnetwork를 의미하며, IP 네트워크를 더 작은 단위로 세분화한 IP 주소 영역</td></tr><tr><td>CIDR</td><td>클래스 없는 도메인 간 라우팅(Classless Inter-Domain Routing)의 약어로, IP 주소를 효율적으로 할당하기 위한 IP 주소 할당 방식</td></tr><tr><td>인스턴스</td><td>가상의 CPU, 메모리, 기본 디스크로 구성된 가상 서버</td></tr><tr><td>방화벽</td><td>미리 정의된 보안 규칙에 따라 들어오는 네트워크 트래픽을 모니터링하고 제어하는 네트워크 보안 시스템</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}

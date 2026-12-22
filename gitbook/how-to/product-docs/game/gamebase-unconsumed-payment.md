@@ -130,3 +130,9 @@ POST /tcgb-inapp/v1.3/apps/{appId}/consume
 ## 용어 알아보기
 
 <table data-full-width="false"><thead><tr><th width="168">용어</th><th width="600">설명</th></tr></thead><tbody><tr><td>인앱 결제</td><td>모바일 앱 내 결제 시스템을 통해 결제가 이루어지는 방식</td></tr><tr><td>시크릿</td><td>사용자 이름, 비밀번호, API 키와 같은 민감한 데이터를 안전하게 저장하고 관리하는 데 사용하는 객체</td></tr><tr><td>구독</td><td>상품이나 서비스를 일시불로 구매하지 않고 정기적으로 사용료를 지급하는 방식</td></tr></tbody></table>
+
+***
+
+{% hint style="info" %}
+이 문서는 작성 시점을 기준으로 한 참고용 정보입니다. 실제 서비스 화면·기능 및 공식 [NHN Cloud 사용자 가이드](https://docs.nhncloud.com/ko/nhncloud/ko/overview/)의 내용과 다를 수 있으므로, 최신 정보는 공식 사용자 가이드에서 확인하세요.
+{% endhint %}
