@@ -1,6 +1,6 @@
 ---
 tags:
-  - Object Storage
+  - object-storage
 ---
 
 # Object Storage에 정적 웹사이트 호스팅하기

@@ -20,7 +20,7 @@ layout:
   anchors:
     visible: true
 tags:
-  - Cloud Monitoring
+  - cloud-monitoring
 ---
 
 # Cloud Monitoring에서 임계치 기반 알림 설정하기
