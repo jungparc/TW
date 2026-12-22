@@ -18,7 +18,7 @@ description: >-
 
 지금 겪고 있는증상과 같은 제목을 찾아 문제를 해결하세요.
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td>인스턴스에 생성이 실패합니다</td><td></td></tr><tr><td>인스턴스 간 내부 통신에 실패합니다</td><td></td></tr><tr><td>인스턴스에 SSH로 접속되지 않습니다</td><td></td></tr><tr><td>Load Balancer 멤버가 INACTIVE로 표시됩니다</td><td></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>인스턴스에 생성이 실패합니다</td><td><a href="compute/instance-creation-failed.md">compute/instance-creation-failed.md</a></td></tr><tr><td>인스턴스 간 내부 통신에 실패합니다</td><td><a href="network/instance-internal-communication-failure.md">network/instance-internal-communication-failure.md</a></td></tr><tr><td>인스턴스에 SSH로 접속되지 않습니다</td><td><a href="compute/instance-ssh-connection-failed.md">compute/instance-ssh-connection-failed.md</a></td></tr><tr><td>Load Balancer 멤버가 INACTIVE로 표시됩니다</td><td><a href="network/lb-healthcheck-inactive-member-troubleshooting.md">network/lb-healthcheck-inactive-member-troubleshooting.md</a></td></tr></tbody></table>
 
 ## 찾는 증상이 없다면
 
