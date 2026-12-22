@@ -6,6 +6,9 @@
 
 * [Image로 인스턴스 복제하기](compute/server-image-create.md)
 * [Cloud Functions로 HTTP 함수 배포하기](compute/cloud-functions-serverless-deploy.md)
+* [Auto Scale로 부하에 따라 인스턴스 수 자동 조정하기](compute/auto-scaling-configuration.md)
+* [GPU 인스턴스를 만들고 AI/ML 실행 환경 준비하기](compute/gpu-instance-setup.md)
+* [Image API로 외부 이미지 파일 등록하기](compute/image-upload-via-api.md)
 
 ## Network
 
@@ -24,6 +27,8 @@
 ## Game
 
 * [Gamebase 연동 후 푸시 메시지 발송까지 완료하기](game/gamebase-push-message.md)
+* [Gamebase에 Google IdP를 연동해 소셜 로그인 구현하기](game/gamebase-idp-google-connect.md)
+* [Gamebase 미소비 결제 건 조회하고 재처리하기](game/gamebase-unconsumed-payment.md)
 
 ## Security
 
@@ -31,3 +36,5 @@
 * [User Access Key 토큰으로 Secure Key Manager API 호출하기](security/skm-api-call-with-user-access-key-token.md)
 * [Network Firewall 정책 구성 및 로그 전송 설정하기](security/network-firewall-policy-configuration.md)
 * [NHN Bastion으로 SSH 접근 통제 구성하기](security/nhn-bastion-ssh-access-control.md)
+* [IAM으로 멀티 사용자 권한 분리 구성하기](security/iam-multi-user-permission-separation.md)
+* [3티어 아키텍처에 맞는 Security Groups 규칙 설계하기](security/security-groups-rule-design.md)

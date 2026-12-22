@@ -142,10 +142,7 @@ site:
 
 | 카테고리 | 주제 |
 | --- | --- |
-| Network | 인스턴스 간 내부 통신에 실패합니다 |
-| Database | RDS 고가용성이 중단되거나 예기치 않은 장애 조치가 발생합니다 |
 | Monitoring | Cloud Monitoring에 인스턴스 지표가 표시되지 않습니다 |
-| Content Delivery | CDN 인증서 발급·갱신이 실패할 때 |
 
 ## 여러 명이 함께 쓰는 규칙
 
