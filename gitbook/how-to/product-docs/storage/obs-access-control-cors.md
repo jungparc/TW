@@ -1,6 +1,6 @@
 ---
 tags:
-  - Object Storage
+  - object-storage
 ---
 
 # Object Storage 컨테이너에 CORS 설정하기

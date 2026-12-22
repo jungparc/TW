@@ -1,6 +1,6 @@
 ---
 tags:
-  - Secure Key Manager
+  - secure-key-manager
 ---
 
 # Secure Key Manager로 암호화 키 관리하기

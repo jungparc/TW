@@ -1,6 +1,6 @@
 ---
 tags:
-  - Cloud Functions
+  - cloud-functions
 ---
 
 # Cloud Functions로 HTTP 함수 배포하기

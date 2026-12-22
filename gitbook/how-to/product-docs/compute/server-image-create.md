@@ -1,6 +1,6 @@
 ---
 tags:
-  - Image
+  - image
 ---
 
 # Image로 인스턴스 복제하기

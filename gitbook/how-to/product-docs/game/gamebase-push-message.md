@@ -1,6 +1,6 @@
 ---
 tags:
-  - Gamebase
+  - gamebase
 ---
 
 # Gamebase 연동 후 푸시 메시지 발송까지 완료하기

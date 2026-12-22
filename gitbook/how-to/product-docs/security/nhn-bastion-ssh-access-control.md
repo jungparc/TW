@@ -1,6 +1,6 @@
 ---
 tags:
-  - NHN Bastion
+  - nhn-bastion
 ---
 
 # NHN Bastion으로 SSH 접근 통제 구성하기

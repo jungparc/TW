@@ -1,7 +1,7 @@
 ---
 tags:
-  - Auto Scale
-  - Load Balancer
+  - auto-scale
+  - load-balancer
 ---
 
 # Auto Scale로 부하에 따라 인스턴스 수 자동 조정하기

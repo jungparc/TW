@@ -1,6 +1,6 @@
 ---
 tags:
-  - Load Balancer
+  - load-balancer
 ---
 
 # URL 경로 기반으로 트래픽을 분산하는 L7 로드 밸런서 구성하기

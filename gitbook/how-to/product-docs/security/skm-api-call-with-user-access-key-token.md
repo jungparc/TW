@@ -1,6 +1,6 @@
 ---
 tags:
-  - Secure Key Manager
+  - secure-key-manager
 ---
 
 # User Access Key 토큰으로 Secure Key Manager API 호출하기
