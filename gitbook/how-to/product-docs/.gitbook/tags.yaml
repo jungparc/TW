@@ -21,3 +21,45 @@
 - tag: beta
   label: Beta
   color: $primary
+- tag: auto-scale
+  label: Auto Scale
+  color: red
+- tag: cloud-functions
+  label: Cloud Functions
+  color: red
+- tag: gpu-instance
+  label: GPU Instance
+  color: red
+- tag: image
+  label: Image
+  color: red
+- tag: load-balancer
+  label: Load Balancer
+  color: purple
+- tag: nat-gateway
+  label: NAT Gateway
+  color: purple
+- tag: iam
+  label: IAM
+  color: green
+- tag: network-firewall
+  label: Network Firewall
+  color: green
+- tag: nhn-bastion
+  label: NHN Bastion
+  color: green
+- tag: security-groups
+  label: Security Groups
+  color: green
+- tag: secure-key-manager
+  label: Secure Key Manager
+  color: green
+- tag: object-storage
+  label: Object Storage
+  color: yellow
+- tag: cloud-monitoring
+  label: Cloud Monitoring
+  color: purple
+- tag: log-crash-search
+  label: Log & Crash Search
+  color: purple
