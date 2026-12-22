@@ -1,7 +1,6 @@
 ---
 tags:
-  - storage
-  - container
+  - Object Storage
 ---
 
 # Object Storage에 정적 웹사이트 호스팅하기

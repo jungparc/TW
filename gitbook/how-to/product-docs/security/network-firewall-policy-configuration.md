@@ -20,8 +20,8 @@ layout:
   anchors:
     visible: true
 tags:
-  - security
-  - network
+  - Network Firewall
+  - Log & Crash Search
 ---
 
 # Network Firewall 생성, 정책 구성 및 로그 전송 설정하기

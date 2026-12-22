@@ -1,6 +1,6 @@
 ---
 tags:
-  - security
+  - IAM
 ---
 
 # IAM으로 멀티 사용자 권한 분리 구성하기

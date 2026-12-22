@@ -1,6 +1,6 @@
 ---
 tags:
-  - compute
+  - Cloud Functions
 ---
 
 # Cloud Functions로 HTTP 함수 배포하기
