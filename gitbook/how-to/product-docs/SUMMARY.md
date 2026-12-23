@@ -14,6 +14,7 @@
 
 * [URL 경로 기반으로 트래픽을 분산하는 L7 로드 밸런서 구성하기](network/l7-load-balancer-configuration.md)
 * [NAT Gateway로 프라이빗 서브넷 인터넷 연결 구성하기](network/nat-gateway-private-subnet.md)
+* [3티어 아키텍처에 맞는 Security Groups 규칙 설계하기](network/security-groups-rule-design.md)
 
 ## Storage
 
@@ -37,4 +38,3 @@
 * [Network Firewall 정책 구성 및 로그 전송 설정하기](security/network-firewall-policy-configuration.md)
 * [NHN Bastion으로 SSH 접근 통제 구성하기](security/nhn-bastion-ssh-access-control.md)
 * [IAM으로 멀티 사용자 권한 분리 구성하기](security/iam-multi-user-permission-separation.md)
-* [3티어 아키텍처에 맞는 Security Groups 규칙 설계하기](security/security-groups-rule-design.md)
