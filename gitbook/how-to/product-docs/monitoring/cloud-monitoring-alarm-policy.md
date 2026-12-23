@@ -31,6 +31,8 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
 
 여기에서는 인스턴스의 CPU 사용률에 임계치 기반 알림을 설정하고, 임계치를 초과하면 등록된 알림 수신 그룹에 이메일이나 SMS로 알림을 받을 수 있도록 구성하는 방법을 살펴봅니다.
 
+<img src="../.gitbook/assets/cloud-monitoring-alarm-policy-architecture.svg" alt="인스턴스의 모니터링 Agent가 수집한 지표를 Cloud Monitoring으로 전송하고, CPU 사용률 80% 이상이 5분 지속되는 조건을 충족하면 알림 발생 이력에 기록된 뒤 알림 수신 그룹의 수신자에게 이메일·SMS로 발송되는 구성" width="100%">
+
 ## 사전 준비하기
 
 - Cloud Monitoring은 프로젝트 생성 시 기본으로 제공되는 서비스이므로 별도 활성화가 필요하지 않습니다.
@@ -59,13 +61,22 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
 
 **알림 설정** 영역에서 어떤 지표가 어떤 조건을 충족하면 알림을 발생시킬지 정합니다.
 
-1. **유형** 목록에서 **CPU** 또는 **CPU (New)**를 선택하세요. 인스턴스에 설치된 모니터링 Agent에 따라 선택할 유형이 다릅니다.
+1. **유형** 목록에서 **CPU** 또는 <strong>CPU (New)</strong>를 선택하세요. 인스턴스에 설치된 모니터링 Agent에 따라 선택할 유형이 다릅니다.
    - 기존 Agent(`toast-sysmon`): **CPU**
    - 신규 Agent(`nhncloud-telegraf`): **CPU (New)**
 
    Instance 서비스의 유형에는 CPU, Memory, Disk, Network, System, Process, Swap 등이 있으며, 신규 Agent가 설치된 인스턴스의 경우 CPU (New), Memory (New) 등 "(New)" 유형도 표시됩니다.
 
-2. **지표** 목록에서 **CPU 사용률**을 선택하세요. **유형**을 **CPU (New)**로 선택한 경우 **CPU 사용률 (%)**로 표시됩니다.
+{% hint style="info" %}
+인스턴스에 설치된 모니터링 Agent를 확인하려면 인스턴스에 접속해 다음 명령어를 실행하세요.
+
+* Linux: `sudo systemctl status nhncloud-telegraf`(신규 Agent) 또는 `sudo systemctl status toast-sysmon`(기존 Agent)
+* Windows: `Get-Service -Name "nhncloud-telegraf"`(신규 Agent) 또는 `Get-Process -Name "toastmon"`(기존 Agent)
+
+실행 결과가 `active (running)` 또는 `Running`이면 해당 Agent가 설치되어 동작 중입니다. 두 Agent가 동시에 실행 중일 수 있으며, 이 경우 두 유형의 지표가 모두 수집됩니다. 자세한 내용은 [Instance 신규 지표 연동 가이드](https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/new-instance-metric/)를 참고하세요.
+{% endhint %}
+
+2. **지표** 목록에서 **CPU 사용률**을 선택하세요. **유형**을 <strong>CPU (New)</strong>로 선택한 경우 <strong>CPU 사용률 (%)</strong>로 표시됩니다.
 
    지표를 선택하면 하단에 필터와 조건을 설정하는 영역이 나타납니다. **CPU (New)** 유형을 선택한 경우 **집계** 항목이 추가로 표시됩니다. 기본값(**사용 안 함**)을 그대로 두세요.
 
@@ -120,7 +131,7 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
 {% hint style="info" %}
 * 테스트를 위해 임계치를 낮게(예: CPU 사용률 0% 이상, 지속 시간 1분) 설정하면 알림이 빠르게 발생하므로 동작을 확인한 뒤 원래 값으로 수정하세요.
 * 조건이 충족되는데도 알림 발생 이력에 기록이 추가되지 않으면 인스턴스의 지표가 수집되고 있는지 확인하세요. 지표는 인스턴스에 설치된 모니터링 Agent가 수집해 Cloud Monitoring으로 전송합니다.
-  * 알림을 수정하는 화면에서 **필터**의 **조건**에 **선택할 수 있는 값이 없습니다.**가 표시되면 선택한 유형의 지표가 수집되지 않는 것입니다. 기존 Agent는 CPU, Memory 등의 유형을, 신규 Agent는 CPU (New), Memory (New) 등 (New) 유형의 지표를 수집하므로 다른 쪽 유형을 선택해 보세요.
+  * 알림을 수정하는 화면에서 **필터**의 **조건**에 <strong>선택할 수 있는 값이 없습니다.</strong>가 표시되면 선택한 유형의 지표가 수집되지 않는 것입니다. 기존 Agent는 CPU, Memory 등의 유형을, 신규 Agent는 CPU (New), Memory (New) 등 (New) 유형의 지표를 수집하므로 다른 쪽 유형을 선택해 보세요.
   * 인스턴스에 접속해 모니터링 Agent가 실행 중인지 확인합니다. Linux에서는 `systemctl status nhncloud-telegraf`(신규 Agent) 또는 `systemctl status toast-sysmon`(기존 Agent), Windows에서는 `Get-Service -Name "nhncloud-telegraf"` 또는 `Get-Service -Name "toastmon"`으로 확인할 수 있습니다.
   * 신규 Agent의 설치 방법과 Agent별 지원 지표는 [Instance 신규 지표 연동 가이드](https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/new-instance-metric/)를 참고하세요.
 {% endhint %}
@@ -141,7 +152,7 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
       <td><h4><i class="fa-memory">:memory:</i></h4></td>
       <td><strong>메모리·디스크 알림 추가</strong></td>
       <td>같은 방법으로 리소스 유형을 <strong>Memory</strong>나 <strong>Disk</strong>로 변경하면 메모리 사용률, 디스크 사용률에 대한 알림도 설정할 수 있습니다.</td>
-      <td><a href="https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/console-guide/">https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/console-guide/</a></td>
+      <td><a href="https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/console-guide/#_12">https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/console-guide/#_12</a></td>
     </tr>
     <tr>
       <td><h4><i class="fa-sliders">:sliders:</i></h4></td>
@@ -152,7 +163,7 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
     <tr>
       <td><h4><i class="fa-chart-line">:chart-line:</i></h4></td>
       <td><strong>위젯에서 빠르게 알림 만들기</strong></td>
-      <td>대시보드 위젯의 더 보기 메뉴에서 <strong>알림 생성</strong>을 클릭하면 해당 위젯의 서비스, 지표, 필터 정보가 미리 입력된 상태로 알림을 생성할 수 있습니다.</td>
+      <td>대시보드 위젯의 더 보기 메뉴에서 서비스, 지표, 필터가 미리 입력된 상태로 알림을 생성할 수 있습니다.</td>
       <td><a href="https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/console-guide/#_10">https://docs.nhncloud.com/ko/Monitoring/Cloud%20Monitoring/ko/console-guide/#_10</a></td>
     </tr>
   </tbody>
