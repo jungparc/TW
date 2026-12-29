@@ -18,7 +18,7 @@ NHN Cloud 콘솔 또는 API로 인스턴스를 생성했는데 다음 중 하나
 
 다음 흐름에 따라 원인을 좁힐 수 있습니다.
 
-<div data-with-frame="true"><img src="../.gitbook/assets/instance-creation-failed-flow.svg" alt="인스턴스 생성 실패 진단 흐름: 쿼터가 부족하면 원인 1, 개인 이미지에서만 실패하면 원인 2, 오류 메시지가 가용량 부족이면 원인 3, 그 외에는 원인 4" width="100%"></div>
+<img src="../.gitbook/assets/instance-creation-failed-flow.svg" alt="" width="100%">
 
 ## 빠른 확인
 

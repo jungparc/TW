@@ -11,7 +11,7 @@ Gamebase Purchase(IAP)는 Google Play, App Store, ONE Store 등 여러 스토어
 
 여기에서는 클라이언트와 게임 서버 양쪽에서 미소비 결제 건을 조회하고, 위조·중복 지급 없이 아이템을 재지급한 뒤 소비 처리까지 완료하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/gamebase-unconsumed-payment-flow-diagram.svg" alt="Gamebase 미소비 결제 건 조회·재처리 흐름" width="100%">
+<img src="../.gitbook/assets/gamebase-unconsumed-payment-flow-diagram.svg" alt="" width="100%">
 
 ## 사전 준비하기
 

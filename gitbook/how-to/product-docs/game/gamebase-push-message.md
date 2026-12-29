@@ -1,6 +1,7 @@
 ---
 tags:
   - gamebase
+  - push
 ---
 
 # Gamebase 연동 후 푸시 메시지 발송까지 완료하기
@@ -13,7 +14,7 @@ Gamebase는 게임 개발에 필요한 로그인, 결제, 푸시 등 공통 기�
 
 여기에서는 Gamebase로 로그인 기능까지 구현한 게임에 푸시를 연동해 이벤트 공지나 복귀 유도 메시지처럼 로그인한 사용자에게 직접 알림을 보낼 수 있도록 구성하고, 테스트 발송으로 정상 동작 여부까지 확인하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/gamebase-push-flow-diagram.svg" alt="운영자가 Gamebase 콘솔에서 인증 정보를 등록하고 게임 클라이언트가 푸시 토큰을 등록한 뒤, 콘솔에서 발송한 메시지가 Gamebase와 NHN Cloud Push를 거쳐 FCM·APNs로 Android·iOS 디바이스에 전달되는 흐름" width="100%">
+<img src="../.gitbook/assets/gamebase-push-flow-diagram.svg" alt="" width="100%">
 
 ## 사전 준비하기
 

@@ -35,7 +35,7 @@ Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
 | `Connection refused` | 인스턴스가 SSH 연결을 거부함 | 원인 3, 원인 4 |
 | `Permission denied (publickey)` | 키페어 인증에 실패함 | 원인 2, 원인 3 |
 
-<div data-with-frame="true"><img src="../.gitbook/assets/instance-ssh-connection-failed-flow.svg" alt="SSH 접속 실패 원인 판단 흐름" width="100%"></div>
+<img src="../.gitbook/assets/instance-ssh-connection-failed-flow.svg" alt="" width="100%">
 
 ## 빠른 확인
 

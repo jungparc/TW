@@ -20,7 +20,7 @@ Load Balancer 콘솔에서 정상 운영 중이던 멤버의 상태가 `INACTIVE
 
 아래와 같은 흐름으로 진단하여 원인을 파악해 볼 수 있습니다.
 
-<div data-with-frame="true"><img src="../.gitbook/assets/load-balancer-member-inactive-flow.svg" alt="Load Balancer 멤버 INACTIVE 원인 판단 흐름: 보안 그룹, IP 접근 제어 그룹, 서비스 상태, 상태 확인 설정, 응답 시간, 멤버 등록 포트를 차례로 확인하고, 모두 정상이면 고객지원에 문의합니다." width="100%"></div>
+<img src="../.gitbook/assets/load-balancer-member-inactive-flow.svg" alt="" width="100%">
 
 ## 빠른 확인
 

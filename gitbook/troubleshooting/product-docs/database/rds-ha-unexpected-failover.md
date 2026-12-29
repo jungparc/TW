@@ -13,7 +13,7 @@ tags:
 
 ## 진단 흐름도
 
-<div data-with-frame="true"><img src="../.gitbook/assets/rds-ha-unexpected-failover-diagnosis-flow.svg" alt="예기치 않은 장애 조치 발생 시 진단 흐름도" width="100%"></div>
+<img src="../.gitbook/assets/rds-ha-unexpected-failover-diagnosis-flow.svg" alt="" width="100%">
 
 ## 원인 확인 전 알아두기
 

@@ -11,7 +11,7 @@ GPU Instance는 가상 서버에 NVIDIA GPU를 추가로 구성해 제공하는 
 
 여기에서는 T4 GPU 인스턴스를 생성한 뒤, 인스턴스에 접속해 GPU가 정상적으로 인식되는지 확인하고, 컨테이너에서 GPU를 사용할 수 있도록 NVIDIA Container Toolkit까지 구성하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/gpu-instance-setup-flow.svg" alt="GPU 인스턴스 준비 흐름도" width="100%">
+<img src="../.gitbook/assets/gpu-instance-setup-flow.svg" alt="" width="100%">
 
 GPU 인스턴스를 생성하고 GPU 인식을 확인한 뒤, 컨테이너에서 GPU를 사용하도록 설정하는 흐름입니다. NVIDIA 드라이버와 CUDA Toolkit은 이미지에 사전 설치되어 제공되며, Docker와 NVIDIA Container Toolkit은 접속한 뒤 직접 설치합니다.
 

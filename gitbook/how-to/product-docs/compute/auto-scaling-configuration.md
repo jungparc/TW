@@ -2,6 +2,8 @@
 tags:
   - auto-scale
   - load-balancer
+  - floating-ip
+  - instance-template
 ---
 
 # Auto Scale로 인스턴스 수 자동 조정하기
@@ -14,7 +16,7 @@ Auto Scale은 인스턴스의 부하를 모니터링해 인스턴스를 자동�
 
 여기에서는 로드 밸런서 뒤에 웹 서버 인스턴스를 두고, 평균 CPU 사용률에 따라 인스턴스가 자동으로 늘어나고 줄어들도록 스케일링 그룹을 구성하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/auto-scaling-configuration-flow.svg" alt="사용자 트래픽이 플로팅 IP와 로드 밸런서를 거쳐 스케일링 그룹의 인스턴스로 분산되고, Auto Scale이 평균 CPU 사용률에 따라 인스턴스를 증설·감축하는 구성" width="100%">
+<img src="../.gitbook/assets/auto-scaling-configuration-flow.svg" alt="" width="100%">
 
 ## 사전 준비하기
 

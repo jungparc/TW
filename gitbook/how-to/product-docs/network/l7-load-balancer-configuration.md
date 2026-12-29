@@ -1,6 +1,7 @@
 ---
 tags:
   - load-balancer
+  - floating-ip
 ---
 
 # URL 경로 기반으로 트래픽을 분산하는 L7 로드 밸런서 구성하기
@@ -20,7 +21,7 @@ tags:
 
 여기에서는 L7 로드 밸런서가 지원하는 다양한 조건 중 **URL 경로 기반 라우팅**을 사용해 트래픽을 서로 다른 서버 그룹으로 분산하는 로드 밸런서를 구성하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/l7-load-balancer-configuration-flow.svg" alt="L7 로드 밸런서가 URL 경로에 따라 요청을 api-pool, default-web-pool, static-pool 멤버 그룹으로 분산하는 구성도" width="100%">
+<img src="../.gitbook/assets/l7-load-balancer-configuration-flow.svg" alt="" width="100%">
 
 ## 사전 준비하기
 

@@ -11,7 +11,7 @@ Gamebase는 게임 개발에 필요한 로그인, 결제, 푸시 등 공통 기�
 
 여기에서는 Google Cloud Console에서 OAuth 클라이언트를 발급하고 Gamebase 콘솔과 Unity SDK에 연결해, Android 게임 사용자가 Google 계정으로 로그인하고 기존 게스트 계정을 Google 계정에 매핑할 수 있도록 구성하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/gamebase-idp-google-connect-flow.svg" alt="Google Cloud Console에서 OAuth 클라이언트를 발급하고, Gamebase 콘솔에 인증 정보를 등록한 뒤, Unity SDK로 로그인 API를 호출하고, Gamebase 콘솔의 멤버 조회로 연동을 확인하는 4단계 흐름" width="100%">
+<img src="../.gitbook/assets/gamebase-idp-google-connect-flow.svg" alt="" width="100%">
 
 ## 사전 준비하기
 
@@ -246,7 +246,7 @@ Standalone이나 WebGL 플랫폼에서는 `GamebaseAuthProviderCredential.REDIRE
 
 많은 게임이 처음 실행할 때 게스트로 플레이하게 하고, 나중에 Google 계정에 연결해 게임 데이터를 이어받게 합니다. Gamebase에서는 이를 매핑(mapping, 하나의 Gamebase 계정에 여러 IdP 계정을 연결하는 기능)이라고 합니다. 매핑을 마치면 Google 계정으로 로그인해도 기존 게스트 `userId`와 게임 데이터가 그대로 유지됩니다.
 
-<img src="../.gitbook/assets/gamebase-idp-google-connect-mapping-flow.svg" alt="게스트로 로그인한 상태에서 AddMapping을 호출했을 때, 매핑에 성공하면 게스트 userId를 유지하고, Google 계정이 이미 다른 계정에 매핑되어 있으면 ForcingMappingTicket으로 강제 매핑, 로그인 전환, 매핑 포기 중 하나를 선택하는 흐름" width="100%">
+<img src="../.gitbook/assets/gamebase-idp-google-connect-mapping-flow.svg" alt="" width="100%">
 
 1. 게스트로 로그인한 상태에서 매핑 API를 호출하세요.
 
