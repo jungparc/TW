@@ -4,7 +4,7 @@
 
 ## Compute
 
-* [Auto Scale로 부하에 따라 인스턴스 수 자동 조정하기](compute/auto-scaling-configuration.md)
+* [Auto Scale로 인스턴스 수 자동 조정하기](compute/auto-scaling-configuration.md)
 * [GPU 인스턴스를 만들고 AI/ML 실행 환경 준비하기](compute/gpu-instance-setup.md)
 * [Cloud Functions로 HTTP 함수 배포하기](compute/cloud-functions-serverless-deploy.md)
 * [Image로 인스턴스 복제하기](compute/server-image-create.md)

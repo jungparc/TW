@@ -50,7 +50,7 @@
   <text class="lbl node-ttl" x="435" y="176" text-anchor="middle" dominant-baseline="central">Load Balancer</text>
 
   <line x1="512" y1="152" x2="562" y2="152" stroke="#8B8B8B" stroke-width="2" marker-end="url(#ar-gray)"/>
-  <text class="lbl edge-lbl" x="537" y="136" text-anchor="middle">트래픽 분산</text>
+  <text class="lbl edge-lbl" x="540" y="136" text-anchor="middle">트래픽 분산</text>
 
   <!-- 스케일링 그룹 컨테이너 -->
   <rect x="570" y="60" width="320" height="196" rx="6" fill="#E7F2FF"/>
