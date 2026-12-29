@@ -2,6 +2,8 @@
 tags:
   - auto-scale
   - load-balancer
+  - floating-ip
+  - instance-template
 ---
 
 # Auto Scale로 부하에 따라 인스턴스 수 자동 조정하기

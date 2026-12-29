@@ -1,6 +1,7 @@
 ---
 tags:
   - image
+  - instance
 ---
 
 # Image API로 외부 이미지 파일 등록하기

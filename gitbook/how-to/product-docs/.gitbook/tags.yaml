@@ -63,3 +63,20 @@
 - tag: log-crash-search
   label: Log & Crash Search
   color: purple
+- tag: floating-ip
+  label: Floating IP
+  color: purple
+- tag: instance-template
+  label: Instance Template
+  color: red
+- tag: instance
+  label: Instance
+  color: red
+- tag: routing
+  label: Routing
+  color: purple
+- tag: push
+  label: Push
+- tag: subnet
+  label: Subnet
+  color: purple
