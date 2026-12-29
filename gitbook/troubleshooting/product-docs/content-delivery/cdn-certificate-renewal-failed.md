@@ -40,7 +40,7 @@ tags:
 | 발급 취소(도메인 검증 기간 초과) | [원인 1](#원인-1-도메인-검증-레코드가-없거나-검증-기한이-지남) |
 | 인증서 만료 | [원인 4](#원인-4-자동-갱신-조건이-충족되지-않아-인증서가-만료됨) |
 
-<div data-with-frame="true"><img src="../.gitbook/assets/cdn-certificate-renewal-failed-diagnosis-flow.svg" alt="CDN 인증서 발급·갱신 실패 진단 흐름도" width="100%"></div>
+<img src="../.gitbook/assets/cdn-certificate-renewal-failed-diagnosis-flow.svg" alt="CDN 인증서 발급·갱신 실패 진단 흐름도" width="100%">
 
 ## 빠른 확인
 
