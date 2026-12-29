@@ -2,6 +2,11 @@
 
 * [활용하기](README.md)
 
+## <i class="fa-layer-group">:layer-group:</i> Platform
+
+* [IAM으로 멀티 사용자 권한 분리 구성하기](platform/iam-multi-user-permission-separation.md)
+* [User Access Key 토큰으로 Secure Key Manager API 호출하기](platform/skm-api-call-with-user-access-key-token.md)
+
 ## Compute
 
 * [Auto Scale로 인스턴스 수 자동 조정하기](compute/auto-scaling-configuration.md)
@@ -33,8 +38,6 @@
 
 ## Security
 
-* [IAM으로 멀티 사용자 권한 분리 구성하기](security/iam-multi-user-permission-separation.md)
 * [Network Firewall 정책 구성 및 로그 전송 설정하기](security/network-firewall-policy-configuration.md)
 * [Secure Key Manager로 암호화 키 관리하기](security/skm-key-management.md)
 * [NHN Bastion으로 SSH 접근 통제 구성하기](security/nhn-bastion-ssh-access-control.md)
-* [User Access Key 토큰으로 Secure Key Manager API 호출하기](security/skm-api-call-with-user-access-key-token.md)
