@@ -32,7 +32,7 @@ Network Firewall은 NHN Cloud에서 사용하는 인프라 자산을 안전하�
 
 이 가이드에서는 Network Firewall을 생성하고 서브넷 간 트래픽이 Network Firewall을 경유하도록 라우팅을 설정한 뒤 허용 정책을 구성하는 방법을 살펴봅니다. **정책**은 Network Firewall에서 트래픽을 제어하는 단위로, 출발지/목적지 인터페이스, 출발지, 목적지, 목적지 포트, 동작(허용 또는 차단)으로 구성된 ACL입니다. 정책 구성을 마치면 허용되거나 차단된 트래픽 로그를 외부로 전송하는 방법도 함께 다루며, 여기에서는 NHN Cloud의 Log & Crash Search로 전송하는 시나리오를 예시로 다룹니다.
 
-<img src="../.gitbook/assets/network-firewall-policy-configuration-architecture.svg" alt="사용자의 접속이 Internet Gateway와 Network Firewall을 거쳐 웹 인스턴스에 도달하고, 웹 인스턴스에서 DB 인스턴스로 가는 트래픽은 Network Firewall의 ACL 정책에 따라 MySQL만 허용되며, 로그는 Log & Crash Search로 전송되는 구성" width="100%">
+<img src="../.gitbook/assets/network-firewall-policy-configuration-architecture.svg" alt="" width="100%">
 
 {% hint style="info" %}
 **Security Groups, Network ACL과의 역할 분담**

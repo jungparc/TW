@@ -13,7 +13,7 @@ tags:
 
 여기에서는 qcow2 형식의 이미지 파일을 Image API로 등록하고, 콘솔에서 인스턴스 생성에 필요한 이미지 속성을 설정한 다음, 등록한 이미지로 인스턴스를 생성해 정상적으로 부팅되는지 확인하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/image-upload-via-api-flow.svg" alt="Image API로 외부 이미지 파일을 등록하고 콘솔에서 속성을 설정한 뒤 인스턴스를 생성해 부팅을 확인하는 흐름" width="100%">
+<img src="../.gitbook/assets/image-upload-via-api-flow.svg" alt="" width="100%">
 
 {% hint style="warning" %}
 사용자가 업로드한 이미지로 생성한 인스턴스는 정상적으로 동작하지 않을 수 있으며, 이에 따른 결과에 대한 책임은 사용자에게 있습니다.

@@ -31,7 +31,7 @@ Cloud Monitoring은 인스턴스를 비롯한 NHN Cloud 리소스의 시스템 �
 
 여기에서는 인스턴스의 CPU 사용률에 임계치 기반 알림을 설정하고, 임계치를 초과하면 등록된 알림 수신 그룹에 이메일이나 SMS로 알림을 받을 수 있도록 구성하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/cloud-monitoring-alarm-policy-architecture.svg" alt="인스턴스의 모니터링 Agent가 수집한 지표를 Cloud Monitoring으로 전송하고, CPU 사용률 80% 이상이 5분 지속되는 조건을 충족하면 알림 발생 이력에 기록된 뒤 알림 수신 그룹의 수신자에게 이메일·SMS로 발송되는 구성" width="100%">
+<img src="../.gitbook/assets/cloud-monitoring-alarm-policy-architecture.svg" alt="" width="100%">
 
 ## 사전 준비하기
 

@@ -13,7 +13,7 @@ Cloud Functions는 서버를 직접 준비하지 않고 함수 단위로 코드�
 
 여기에서는 콘솔에서 함수를 만들고 코드를 빌드해 배포한 다음, 발급된 엔드포인트 URL을 호출해 응답을 확인하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/cloud-functions-serverless-deploy-flow.svg" alt="클라이언트의 요청이 함수 엔드포인트를 거쳐 함수 인스턴스에서 실행된 뒤 응답으로 돌아오고, 호출이 없으면 인스턴스가 제거되는 구성" width="100%">
+<img src="../.gitbook/assets/cloud-functions-serverless-deploy-flow.svg" alt="" width="100%">
 
 ## 사전 준비하기
 

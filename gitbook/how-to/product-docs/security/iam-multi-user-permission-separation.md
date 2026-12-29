@@ -11,7 +11,7 @@ IAM(Identity and Access Management)은 NHN Cloud 조직과 프로젝트에서 �
 
 여기에서는 운영자, 개발자, 조회 전용처럼 업무 단위로 역할 그룹을 만들고 각 역할 그룹에 멤버를 연결해, 하나의 프로젝트 안에서 멤버별 권한을 분리하는 방법을 살펴봅니다.
 
-<img src="../.gitbook/assets/iam-role-group-hierarchy.svg" alt="프로젝트 안에 운영자, 개발자, 조회 전용 역할 그룹을 만들고 각 역할 그룹에 멤버를 연결하는 계층 구조" width="100%">
+<img src="../.gitbook/assets/iam-role-group-hierarchy.svg" alt="" width="100%">
 
 ## 사전 준비하기
 
